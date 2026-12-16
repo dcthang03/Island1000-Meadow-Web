@@ -1,0 +1,128 @@
+#berthCard {
+  position: fixed;
+  left: 50%;
+  bottom: max(16px,env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  width: min(460px,95vw);
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fffaec;
+  z-index: 8;
+  padding: 14px 15px;
+  background: linear-gradient(148deg,#103638f7,#0e2733fa);
+  box-shadow: 0 8px 24px #051e29a3;
+  border-radius: 15px;
+  border: 1px solid #d3b27199;
+}
+
+#berthCard svg {
+  width: 32px;
+  height: 32px;
+  stroke: #f2d490;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+
+#berthCard h2 {
+  margin: 0;
+  font: 600 21px/1.17 Georgia,serif;
+  color: #fff5dc;
+}
+
+#berthCard div {
+  flex: 1;
+}
+
+#berthCard small {
+  color: #ddeae1;
+  font-weight: 500;
+  margin-top: 5px;
+  line-height: 1.32;
+}
+
+#berthCard button {
+  font-size: 13px;
+  min-height: 42px;
+  white-space: nowrap;
+  padding: 8px 12px;
+}
+
+#berthCard #castOff {
+  background: #f6d995;
+  color: #122e30;
+  border: 1px solid #ffe0a2;
+  min-width: 95px;
+}
+
+#berthCard button:last-child {
+  min-width: 38px;
+  color: #f9e7c6;
+}
+
+#berthCard i {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: #9ce8aa;
+  border-radius: 50%;
+  margin: 0 6px 1px 0;
+}
+
+#berthCard.moving i {
+  background: #eab972;
+}
+
+#portJump {
+  color: #f6d995;
+  padding-block: 7px;
+}
+
+#portJump svg {
+  display: block;
+  width: 20px;
+  height: 22px;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  fill: none;
+}
+
+@media(max-width:500px) {
+  #berthCard {
+    gap: 7px;
+    padding: 12px 9px;
+  }
+  #berthCard svg {
+    display: none;
+  }
+  #berthCard h2 {
+    font-size: 17px;
+  }
+  #berthCard #castOff {
+    min-width: 78px;
+  }
+  #berthCard button {
+    padding: 8px;
+  }
+  #berthCard small {
+    font-size: 11px;
+  }
+}
+
+@media(max-height:480px) {
+  #berthCard {
+    padding: 7px 12px;
+    bottom: 6px;
+  }
+  #berthCard h2 {
+    font-size: 17px;
+  }
+  #berthCard small {
+    margin-top: 1px;
+  }
+}

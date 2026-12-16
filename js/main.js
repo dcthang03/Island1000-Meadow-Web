@@ -1,0 +1,89 @@
+// Khởi động sau khi trình duyệt đã nạp cấu hình và các nhóm chức năng.
+
+function animate(now) {
+  moveCamera(now)
+  construction()
+  let dt = Math.min(.06, (now - lastTime) / 1000);
+  advanceShip(Math.max(0, Math.min(.25, (now - lastTime) / 1000)));
+  lastTime = now
+  if (!ground.hidden) {
+    if (carsOn) advance(dt)
+    let old = c;
+    c = traffic.getContext('2d')
+    c.resetTransform()
+    c.clearRect(0, 0, traffic.width, traffic.height)
+    c.save();
+    c.setTransform(ground.getContext('2d').getTransform())
+    waterLight(now);
+    reflections(now);
+    packet(now)
+    if (carsOn) fleet.map(pose).filter(({x, y}) => Math.abs((x - y) * s + X) < innerWidth / 2 + 32 * s && Math.abs((x + y) * .53 * s + Y) < innerHeight / 2 + 32 * s).sort((a, b) => a.x + a.y - b.x - b.y).forEach(automobile)
+    c.restore();
+    c = old
+  }
+  requestAnimationFrame(animate)
+}
+
+onresize = () => {
+  if (monumentID >= 0) {
+    readPlace(monumentID);
+    return
+  }
+  if (visit) {
+    if (flight?.exit) {
+      moveCamera(flight.time + 3000);
+      return
+    }
+    finishCamera({to: destination(openLot)})
+    if (!streamPanel.hidden) sizeComposer()
+  } else constrain()
+  render()
+};
+
+function startIsland() {
+  bindControls();
+  portArt.push(...wharfFiles.map(loadPlate));
+  props[0] = loadPlate(propFiles[0]);
+  mapStarted = true;
+  draw();
+  restoreWork();
+
+  if (!Object.keys(personal).length && !localStorageSeen()) {
+    showcase();
+  } else {
+    overview = true;
+    constrain();
+    render();
+  }
+
+  sheet.onload = async () => {
+    if (sheet.naturalWidth !== 2240 || sheet.naturalHeight !== 3240) {
+      console.warn("Atlas nhà cần có kích thước 2240 × 3240.");
+      return;
+    }
+    sheet = await applyHouseUpdates(sheet);
+    atlasReady = true;
+    initRenderer();
+    render();
+    if (selected && !choices.hidden) {
+      const pos = choices.scrollTop;
+      menu(false);
+      choices.scrollTop = pos;
+    }
+  };
+  sheet.onerror = () => console.warn("Không tải được bộ ảnh nhà", houseAtlas);
+  sheet.src = houseAtlas;
+  terrain.onload = () => {
+    terrainReady = true;
+    render();
+  };
+  terrain.onerror = () => {
+    hint.hidden = false;
+    hint.textContent = "Thiếu ảnh địa hình. Kiểm tra thư mục assets/world.";
+  };
+  terrain.src = terrainFile;
+  radioUI();
+  radioPlay();
+}
+
+startIsland();

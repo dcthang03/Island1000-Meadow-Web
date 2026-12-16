@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>Island 1000 · Thương cảng Meadow</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/navigation.css">
+  <link rel="stylesheet" href="css/harbor.css">
+  <link rel="stylesheet" href="css/wall.css">
+  <link rel="stylesheet" href="css/radio.css">
+
+  <!-- Các script dùng chung phạm vi toàn trang. defer giữ đúng thứ tự khi tải song song. -->
+  <script defer src="vendor/pixi-8.6.6.min.js"></script>
+  <script defer src="data/settings.js"></script>
+  <script defer src="data/world.js"></script>
+  <script defer src="data/map.js"></script>
+  <script defer src="data/water.js"></script>
+  <script defer src="data/landmarks.js"></script>
+  <script defer src="data/houses.js"></script>
+  <script defer src="data/music.js"></script>
+  <script defer src="js/core/images.js"></script>
+  <script defer src="js/core/geometry.js"></script>
+  <script defer src="js/render/sprites.js"></script>
+  <script defer src="js/world/landmarks.js"></script>
+  <script defer src="js/world/gardens.js"></script>
+  <script defer src="js/world/harbor.js"></script>
+  <script defer src="js/world/terrain.js"></script>
+  <script defer src="js/render/lighting.js"></script>
+  <script defer src="js/homes/plots.js"></script>
+  <script defer src="js/homes/exterior.js"></script>
+  <script defer src="js/homes/interior.js"></script>
+  <script defer src="js/homes/construction.js"></script>
+  <script defer src="js/homes/visit.js"></script>
+  <script defer src="js/homes/selection.js"></script>
+  <script defer src="js/social/wall.js"></script>
+  <script defer src="js/social/mail.js"></script>
+  <script defer src="js/social/markers.js"></script>
+  <script defer src="js/audio/effects.js"></script>
+  <script defer src="js/audio/radio.js"></script>
+  <script defer src="js/world/traffic.js"></script>
+  <script defer src="js/render/scene.js"></script>
+  <script defer src="js/core/camera.js"></script>
+  <script defer src="js/core/controls.js"></script>
+  <script defer src="js/core/actions.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <div id="bootNotice">Đang mở Island 1000…<br>Nếu màn hình này đứng yên, hãy mở đường dẫn web bằng Safari. Trình xem trước tệp có thể chặn JavaScript.
+  </div>
+  <canvas id="ground"></canvas>
+  <canvas id="traffic"></canvas>
+  <canvas id="residences" hidden></canvas>
+  <canvas id="houses"></canvas>
+  <canvas id="dust" hidden></canvas>
+  <canvas id="skyLight"></canvas>
+  <nav>
+    <b>MEADOW · 100</b>
+    <button aria-pressed="true" data-action="showTerrain">Nền</button>
+    <button aria-pressed="true" data-action="showHomes">Nhà</button>
+    <button aria-pressed="true" data-action="showTraffic">Xe</button>
+    <button aria-label="Âm thanh" aria-pressed="true" data-action="switchSound">🔊</button>
+    <button id="tour" data-action="showcase">Khu mẫu</button>
+    <button aria-pressed="false" data-action="showLots">Đất</button>
+    <button data-action="exportTerrain">Nền ↓</button>
+    <button data-action="exportHomes">Nhà ↓</button>
+  </nav>
+  <div id="compass">
+    <button data-action="parliament"><svg viewBox="0 0 24 24"><path d="M2 21h20M4 18h16M6 16v-4m4 4v-4m4 4v-4m4 4v-4M3 10h18M6 10a6 6 0 0 1 12 0M12 4V1.5"/></svg>Quốc hội</button>
+    <button data-action="institutions"><svg viewBox="0 0 24 24"><path d="M12 6Q6 3 2 5v14q4-2 10 1 5-3 10-1V5q-4-2-10 1v14"/></svg>9 trí thông minh</button>
+    <button data-action="mountainView"><svg viewBox="0 0 24 24"><path d="M1 20 10 3l6 11 3-5 4 11zM7 9l2 2 2-2 3 2"/></svg>Núi đá</button>
+  </div>
+  <button id="look" class="sunMode" data-action="nextSun">☀ Sáng</button>
+  <div id="berthCard" hidden><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 18l12-5 12 5-5 8M4 18l5 8M16 13v11M8 16V9h16v7M13 9V4h6v5M3 27q3 3 6 0t7 0t7 0t6 0"/></svg>
+    <div>
+      <h2>Thương cảng Meadow</h2>
+      <small><i></i>
+      <span id="sailingState" aria-live="polite">Tàu đang neo tại bến</span></small>
+    </div>
+    <button id="castOff" data-action="sailPacket">Rời bến</button>
+    <button data-action="leavePlace" aria-label="Đóng thương cảng">✕</button>
+  </div>
+  <div id="museum" hidden>
+    <div>
+      <button aria-label="Công trình trước" data-action="previousPlace">‹</button>
+      <div aria-live="polite">
+        <small id="subject"></small>
+        <h2 id="moname"></h2>
+      </div>
+      <button aria-label="Công trình sau" data-action="nextPlace">›</button>
+      <button id="mclose" aria-label="Đóng" data-action="leavePlace">✕</button>
+    </div>
+    <p id="monote"></p>
+  </div>
+  <aside>
+    <output id="pct" hidden>100%</output>
+    <button id="wide" data-action="wideMap">Toàn cảnh</button>
+    <button class="sunMode" data-action="nextSun" title="Đổi thời điểm trong ngày">☀ Sáng</button>
+    <button data-action="districtView" title="Xem trọn khu trung tâm">Tâm</button>
+    <button id="gateJump" data-action="gateView" title="Cổng đảo" aria-label="Cổng đảo"><svg width="19" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M2 21h20M4 21V8h16v13M2 8l10-5 10 5H2ZM9 21v-6a3 3 0 0 1 6 0v6"/></svg></button>
+    <button id="portJump" data-action="harborView" title="Thương cảng Meadow" aria-label="Thương cảng Meadow"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="3"/><path d="M12 8v14M6 11h12M2 14c0 4 5 8 10 8s10-4 10-8m-20 0 3.5 2M22 14l-3.5 2"/></svg></button>
+  </aside>
+  <footer id="hint">Bấm biển Land for sale để xây nhà
+  </footer>
+  <section id="panel" hidden>
+    <header>
+      <div id="info">
+      </div>
+      <button id="enterBtn" data-action="startVisit">Ghé thăm</button>
+      <button id="action" data-action="menu">Build</button>
+      <button id="removeHome" data-action="removeHouse">Dỡ nhà</button>
+      <button data-action="closeLot" aria-label="Đóng">✕</button>
+    </header>
+    <div id="choices" hidden>
+    </div>
+  </section>
+  <div id="visitUI">
+    <button hidden id="yardMail" class="yard" aria-label="Hộp thư" data-action="openMail"></button>
+    <button hidden id="yardWall" class="yard" aria-label="Wall" data-action="openWall"></button>
+    <div id="visitTop">
+      <button data-action="leaveVisit">← Quay lại</button>
+      <span id="tourName"></span>
+      <button class="sunMode" data-action="nextSun" title="Đổi thời điểm trong ngày">☀ Sáng</button>
+    </div>
+    <div id="levels">
+    </div>
+  </div>
+  <div id="stream" hidden role="region" aria-labelledby="wallTitle">
+    <header>
+      <h2 id="wallTitle"></h2>
+      <span id="porchName"></span>
+    </header>
+    <form id="composeWall">
+      <textarea rows="1" placeholder="Viết lên Wall…" aria-label="Nội dung bài viết" maxlength="1500" required></textarea>
+      <button type="submit">Đăng<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l19 9-19 9 4-9zM7 12h15"/></svg></button>
+    </form>
+    <small id="saveInfo" role="status"></small>
+    <div id="inkBody">
+      <div id="stories" tabindex="0" role="feed" aria-label="Bài viết trên tường">
+      </div>
+      <div id="wallTrack" role="scrollbar" aria-orientation="vertical" aria-label="Cuộn bài viết" tabindex="0" aria-controls="stories" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i>
+      </div>
+    </div>
+  </div>
+  <div id="porchTools" hidden>
+    <button data-action="leaveVisit" aria-label="Quay lại đảo"><svg viewBox="0 0 24 24"><path d="m10 5-7 7 7 7M4 12h17"/></svg>
+    <span>Về đảo</span></button>
+    <button id="inspectHouse" data-action="inspectHouse" aria-label="Xem nhà và các tầng"><svg viewBox="0 0 24 24"><path d="M2 11 12 3l10 8m-17-2v12h5v-7h4v7h5V9"/></svg>Xem nhà</button>
+    <button id="porchMail" aria-label="Hộp thư" data-action="openMail"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+    <span>Hộp thư</span></button>
+    <button class="sunMode" data-action="nextSun" aria-label="Đổi thời điểm trong ngày">☀ Sáng</button>
+    <button id="porchAudio" aria-label="Nhạc nền" data-action="openRadio"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13M9 9l12-2"/><ellipse cx="6" cy="18" rx="3" ry="2.5"/><ellipse cx="18" cy="16" rx="3" ry="2.5"/></svg></button>
+  </div>
+  <button id="restoreWall" hidden data-action="showWall">↩ Wall</button>
+  <button id="musicSwitch" aria-label="Nhạc nền" aria-expanded="false">♫ Nhạc</button>
+  <div id="radio" hidden>
+    <header>
+      <strong>MEADOW RADIO</strong>
+      <button id="radioClose" aria-label="Đóng">×</button>
+    </header>
+    <div id="trackList">
+    </div>
+    <div class="line">
+      <button id="musicPlay">Bật nhạc</button>
+      <button id="musicNext" aria-label="Bài kế tiếp">⏭</button>
+      <input id="musicVol" aria-label="Âm lượng nhạc" type="range" min="0" max="100" value="35">
+    </div>
+    <div id="radioState" role="status">
+    </div>
+    <small id="songCredit"></small>
+  </div>
+  <dialog id="social" aria-labelledby="socialTitle">
+    <header>
+      <strong id="socialTitle"></strong>
+      <button data-action="closeMail" aria-label="Đóng">✕</button>
+    </header>
+    <div id="tabs">
+      <button id="mailTab" data-action="mailTab">✉ Hộp thư</button>
+      <button id="wallTab" data-action="wallTab">Wall</button>
+    </div>
+    <div id="feed">
+    </div>
+    <form id="writeNote">
+      <textarea id="note" maxlength="400" required></textarea>
+      <footer id="noteActions">
+        <span id="storageLabel">Chỉ lưu trên trình duyệt này</span>
+        <button id="submitNote"></button>
+      </footer>
+    </form>
+  </dialog>
+</body>
+</html>

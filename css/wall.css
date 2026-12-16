@@ -1,0 +1,697 @@
+@font-face {
+  font-family: BoardInter;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/inter-regular.woff") format("woff");
+}
+
+@font-face {
+  font-family: BoardInter;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/inter-bold.woff") format("woff");
+}
+
+/* Visit controls stay independent of the scrolling feed. */
+.wallOn :is(#visitTop,#levels,#musicSwitch,#puffLayer,.yard) {
+  display: none!important;
+}
+
+#porchTools {
+  position: fixed;
+  z-index: 6;
+  top: max(16px,env(safe-area-inset-top));
+  left: max(20px,env(safe-area-inset-left));
+  right: max(20px,env(safe-area-inset-right));
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+}
+
+#porchTools button,#restoreWall {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 15px;
+  color: #fff;
+  background: rgba(5,10,13,.69);
+  border-radius: 13px;
+  border: 1px solid #ffffff36;
+  font: 400 14px BoardInter,system-ui,sans-serif;
+  pointer-events: auto;
+  box-shadow: 0 3px 14px #0002;
+  -webkit-backdrop-filter: blur(7px);
+  backdrop-filter: blur(7px);
+}
+
+#porchTools button:hover,#restoreWall:hover {
+  background: #0b1316de;
+}
+
+#porchTools #porchMail {
+  margin-left: auto;
+}
+
+#porchTools #porchAudio {
+  padding: 0;
+  width: 43px;
+}
+
+#restoreWall {
+  position: fixed;
+  z-index: 5;
+  right: 12px;
+  top: 74px;
+}
+
+#porchTools svg,#stream svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+.wallOn #radio {
+  left: auto;
+  right: 14px;
+  top: 68px;
+}
+
+#stream {
+  --marginY: max(24px,4vh);
+  --gap: clamp(18px,2vw,29px);
+  --type: clamp(16px,1.22vw,18px);
+  --muted: #e0e4e6;
+  --mint: #b0f0d7;
+  --line: #ffffff38;
+  position: fixed;
+  z-index: 5;
+  top: max(82px,calc(50% - 380px),calc(env(safe-area-inset-top) + 59px));
+  bottom: max(var(--marginY),calc(50% - 432px));
+  right: max(4.8vw,calc(50vw - 610px),env(safe-area-inset-right));
+  width: clamp(390px,42vw,558px);
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow: hidden;
+  touch-action: pan-y;
+  text-align: left;
+  font: 400 var(--type)/1.5 BoardInter,system-ui,sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: rgba(3,5,7,.65);
+  border: 1px solid #ffffff3d;
+  border-radius: 22px;
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+  color: white;
+  box-shadow: 0 12px 40px #0003;
+}
+
+@media(prefers-reduced-motion:no-preference) {
+  #stream,#porchTools {
+    animation: enterWall .22s ease-out;
+  }
+  @keyframes enterWall {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
+
+#stream * {
+  box-sizing: border-box;
+}
+
+#stream :is(input,textarea,button) {
+  font-family: inherit;
+}
+
+#stream header {
+  padding: clamp(18px,2.7vh,28px) var(--gap) 0;
+  flex: none;
+}
+
+#wallTitle {
+  font-size: clamp(22px,1.85vw,28px);
+  letter-spacing: -.04em;
+  line-height: 1.23;
+  color: white;
+  margin: 0;
+}
+
+#porchName {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.35;
+  text-align: right;
+}
+
+#stream form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#stream #composeWall {
+  align-items: flex-end;
+  flex: none;
+  padding: 17px var(--gap) 20px;
+}
+
+#stream :is(input,textarea) {
+  min-width: 0;
+  flex: 1;
+  resize: none;
+  user-select: text;
+  -webkit-user-select: text;
+  line-height: 22px;
+  font-size: 16px;
+  color: white;
+  padding: 11px 14px;
+  background: #ffffff13;
+  border: 1px solid #ffffff40;
+  border-radius: 13px;
+  outline: none;
+}
+
+#stream :is(input,textarea)::placeholder {
+  opacity: 1;
+  color: var(--muted);
+}
+
+#stream :is(input,textarea):focus {
+  border-color: var(--mint);
+  background: #0003;
+}
+
+#composeWall textarea {
+  height: 46px;
+  max-height: min(126px,20vh);
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+}
+
+#stream .send,#composeWall button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 46px;
+  flex: none;
+  padding: 0 16px;
+  color: #0d3028;
+  background: var(--mint);
+  border-radius: 13px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+#stream .send {
+  width: 46px;
+  padding: 0;
+}
+
+#stream form button:disabled {
+  cursor: default;
+  opacity: .76;
+  filter: none;
+}
+
+#saveInfo {
+  padding: 0 var(--gap) 10px;
+  color: #ffe0a7;
+  font-size: 12px;
+  margin: 0;
+}
+
+#saveInfo:empty {
+  display: none;
+}
+
+#inkBody {
+  min-height: 0;
+  position: relative;
+  flex: 1;
+  margin-bottom: 6px;
+}
+
+#inkBody:before {
+  content: '';
+  position: absolute;
+  left: var(--gap);
+  right: var(--gap);
+  top: 0;
+  height: 1px;
+  background: var(--line);
+}
+
+#stories {
+  position: absolute;
+  inset: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  scrollbar-width: none;
+  padding: 0 var(--gap);
+  -webkit-overflow-scrolling: touch;
+  -webkit-mask-image: linear-gradient(transparent,#000 3px,#000 calc(100% - 9px),transparent);
+  mask-image: linear-gradient(transparent,#000 3px,#000 calc(100% - 9px),transparent);
+}
+
+#stories::-webkit-scrollbar {
+  display: none;
+}
+
+#stories:focus-visible {
+  outline: 1px solid var(--mint);
+  outline-offset: -3px;
+}
+
+#stories article {
+  padding: clamp(15px,2.35vh,23px) 0 11px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+#stories article+article {
+  border-top: 1px solid var(--line);
+}
+
+#stories .by,#stories .by>div,#stories .actions,#stories .reply {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+#stories .by>div {
+  flex: 1;
+  min-width: 0;
+  gap: 8px;
+}
+
+#stories .by strong {
+  font-size: 15px;
+  letter-spacing: -.015em;
+  font-weight: 700;
+}
+
+#stories .by .sample {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+#stories .by .sample:before {
+  content: '·';
+  margin-right: 7px;
+}
+
+#stories .by time,#stories .bubble small {
+  font-size: 12px;
+  color: var(--muted);
+  margin-left: auto;
+}
+
+#stories .face {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  flex: none;
+  border-radius: 50%;
+  background: #d9deff28;
+  color: #dae2ff;
+}
+
+#stories .host {
+  background: #a8f5cf2c;
+  color: #bffcdf;
+}
+
+#stories p,#stories .bubble {
+  white-space: pre-wrap;
+  user-select: text;
+  -webkit-user-select: text;
+  -webkit-touch-callout: default;
+}
+
+#stories p {
+  margin: 10px 0 6px;
+  font-size: var(--type);
+  line-height: 1.53;
+  letter-spacing: -.009em;
+  color: white;
+}
+
+#stories .empty {
+  text-align: center;
+  padding: clamp(18px,5vh,68px) 5%;
+  margin: 0;
+  color: var(--muted);
+}
+
+#stories .actions {
+  gap: clamp(10px,1.3vw,25px);
+  margin-left: -6px;
+}
+
+#stories .actions button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  justify-content: center;
+  color: #f5f5f5;
+  font-size: 14px;
+  font-weight: 400;
+  background: none;
+  min-height: 40px;
+  padding: 6px;
+  white-space: nowrap;
+  border-radius: 10px;
+  line-height: 1.2;
+}
+
+#stories .actions button svg {
+  width: 21px;
+  height: 21px;
+  stroke-width: 1.75;
+}
+
+#stories .actions .star {
+  --tint: #ffda78;
+}
+
+#stories .actions .shell {
+  --tint: #ffb597;
+}
+
+#stories .actions :is(.star,.shell) svg {
+  color: var(--tint);
+}
+
+#stories .actions .shell svg {
+  width: 22px;
+  height: 22px;
+  stroke-width: 1.7;
+}
+
+#stories .actions .ribs {
+  stroke-width: 1.4;
+}
+
+#stories .actions [aria-pressed=true] {
+  color: var(--tint);
+  background: #ffffff14;
+}
+
+#stories .actions [aria-pressed=true] svg path:first-child {
+  fill: currentColor;
+}
+
+#stories .actions [aria-pressed=true] .ribs {
+  stroke: #763c2c;
+}
+
+#stories .actions [aria-expanded=true] {
+  color: var(--mint);
+}
+
+@media(hover:hover) {
+  #stories .actions button:hover {
+    background: #ffffff1e;
+  }
+}
+
+#stories .reply {
+  align-items: flex-start;
+  margin: 10px 0 7px 8px;
+  padding-left: 13px;
+  border-left: 2px solid #b0f0d799;
+}
+
+#stories .bubble {
+  min-width: 0;
+  font-size: .92em;
+}
+
+#stories .bubble strong {
+  font-size: 13px;
+  display: block;
+  color: var(--mint);
+}
+
+#stories .bubble small {
+  display: block;
+  margin-top: 4px;
+}
+
+#stories form {
+  margin: 7px 0 2px;
+}
+
+#wallTrack {
+  position: absolute;
+  right: 0;
+  top: 13px;
+  bottom: 11px;
+  width: 20px;
+  cursor: pointer;
+  touch-action: none;
+}
+
+#wallTrack:before,#wallTrack i {
+  content: '';
+  position: absolute;
+  right: 7px;
+  width: 4px;
+  border-radius: 8px;
+  background: #ffffff24;
+}
+
+#wallTrack:before {
+  top: 0;
+  bottom: 0;
+}
+
+#wallTrack i {
+  display: block;
+  top: 0;
+  background: #ffffffb3;
+  cursor: grab;
+}
+
+#wallTrack:active i,#wallTrack:hover i {
+  background: white;
+  width: 6px;
+  right: 6px;
+}
+
+#wallTrack[aria-disabled=true] {
+  visibility: hidden;
+}
+
+@media(max-aspect-ratio:93/100),(max-width:699px) and (orientation:portrait) {
+  #stream {
+    right: auto;
+    left: 50%;
+    transform: translateX(-50%);
+    top: clamp(158px,30vh,380px);
+    bottom: max(13px,env(safe-area-inset-bottom));
+    width: min(575px,calc(100% - 24px));
+    border-radius: 19px;
+  }
+}
+
+@media(max-width:920px) and (orientation:landscape) {
+  #stream {
+    width: clamp(316px,47vw,410px);
+    right: max(2.6vw,env(safe-area-inset-right));
+    --gap: 17px;
+    --type: 15px;
+  }
+}
+
+@media(max-width:600px) {
+  #porchTools {
+    gap: 6px;
+    top: max(9px,env(safe-area-inset-top));
+    left: 10px;
+    right: 10px;
+  }
+  #porchTools button {
+    padding: 0 11px;
+    font-size: 13px;
+    min-height: 40px;
+    gap: 5px;
+  }
+  #porchTools #porchAudio {
+    width: 40px;
+  }
+  #porchTools button span {
+    display: none;
+  }
+  #stream {
+    --gap: 16px;
+    --type: 15.5px;
+  }
+  #stream header {
+    padding-top: 17px;
+    gap: 5px;
+  }
+  #wallTitle {
+    font-size: 21px;
+  }
+  #porchName {
+    font-size: 12px;
+  }
+  #stream form {
+    gap: 7px;
+  }
+  #stream #composeWall {
+    padding-block: 13px 16px;
+  }
+  #composeWall button {
+    font-size: 13px;
+    padding: 0 12px;
+  }
+  #stories article {
+    padding: 14px 0 7px;
+  }
+  #stories .by strong {
+    font-size: 14px;
+  }
+  #stories .by time,#stories .by .sample {
+    font-size: 11px;
+  }
+  #stories .by,#stories .by>div {
+    gap: 7px;
+  }
+  #stories .face {
+    width: 29px;
+    height: 29px;
+  }
+  #stories .actions {
+    gap: 9px;
+  }
+  #stories .actions button {
+    font-size: 13px;
+    gap: 6px;
+  }
+  #wallTrack {
+    width: 15px;
+  }
+  #wallTrack i,#wallTrack:before {
+    right: 5px;
+    width: 3px;
+  }
+}
+
+@media(max-width:359px) {
+  #porchTools #inspectHouse svg,#composeWall button svg,#stories .by .sample {
+    display: none;
+  }
+  #stream {
+    --type: 15px;
+    --gap: 14px;
+  }
+  #porchName {
+    font-size: 11px;
+  }
+  #stories .actions {
+    gap: 3px;
+  }
+  #stories .actions button {
+    font-size: 12px;
+    padding: 4px;
+    gap: 5px;
+  }
+  #stories p {
+    margin: 7px 0 4px;
+  }
+}
+
+@media(max-height:650px) {
+  #porchTools {
+    top: 7px;
+  }
+  #porchTools button,#porchTools #porchAudio {
+    min-height: 36px;
+    font-size: 13px;
+    padding-inline: 10px;
+  }
+  #stream header {
+    padding-top: 13px;
+  }
+  #wallTitle {
+    font-size: 20px;
+  }
+  #stream #composeWall {
+    padding-block: 10px 13px;
+  }
+  #stream textarea,#composeWall button {
+    height: 40px;
+    padding: 8px 12px;
+  }
+}
+
+@media(max-height:520px) {
+  #stream {
+    top: 53px;
+    bottom: 9px;
+    --type: 14.5px;
+    --gap: 15px;
+    border-radius: 16px;
+  }
+  #stream header {
+    padding-top: 9px;
+  }
+  #wallTitle {
+    font-size: 18px;
+  }
+  #porchName {
+    font-size: 11px;
+  }
+  #stories .by .sample,#composeWall button svg {
+    display: none;
+  }
+  #stories article {
+    padding: 10px 0 5px;
+  }
+  #stories .by strong,#stories .actions button {
+    font-size: 13px;
+  }
+  #stories .face {
+    width: 26px;
+    height: 26px;
+  }
+  #stories .actions {
+    gap: 9px;
+  }
+  #stories p {
+    line-height: 1.46;
+    margin: 7px 0 3px;
+  }
+  #stream #composeWall {
+    padding-block: 8px;
+  }
+}
+
+#stream.typing {
+  top: var(--editorTop,54px);
+  bottom: var(--keyboard,0px);
+}
+
+#stream.typing header,#stream.typing #composeWall:not(:focus-within) {
+  display: none;
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Thư viện tài nguyên · Meadow Isle</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/catalog.css">
+  <script defer src="data/world.js"></script>
+  <script defer src="data/houses.js"></script>
+  <script defer src="data/landmarks.js"></script>
+  <script defer src="data/music.js"></script>
+  <script defer src="js/catalog.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">
+        <svg width="26" height="26" viewBox="0 0 28 28" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" fill="none" aria-hidden="true"><path d="m2 18 12 6 12-6M2 13l12 6 12-6-5-2.5M7 10.5 2 13M9 13V7l5-4 5 4v6l-5 2.5Z M9 7l5 2.5L19 7M14 9.5v6"/></svg>
+        ISLAND 1000 <span>/</span> MEADOW ISLE
+      </div>
+      <a class="island" href="index.html">Vào đảo</a>
+      <h1>Thư viện tài nguyên</h1>
+      <p>Chọn ảnh để xem kích thước gốc. Bấm nút sao chép để lấy đường dẫn trong dự án.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="tools">
+      <nav aria-label="Danh mục tài nguyên"></nav>
+      <label>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <input type="search" placeholder="Tìm theo tên hoặc file" aria-label="Tìm theo tên hoặc file">
+      </label>
+    </div>
+    <div class="summary" aria-live="polite"></div>
+    <div id="grid"></div>
+    <p id="status" role="status" hidden></p>
+  </main>
+  <template id="asset">
+    <article>
+      <a class="preview" target="_blank" rel="noopener"></a>
+      <div class="info">
+        <h2></h2>
+        <div class="path">
+          <code></code>
+          <button class="copy" aria-label="Sao chép đường dẫn" title="Sao chép đường dẫn">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M5 16H4a1 1 0 0 1-1-1V5a2 2 0 0 1 2-2h10a1 1 0 0 1 1 1v1"/></svg>
+          </button>
+        </div>
+      </div>
+    </article>
+  </template>
+</body>
+</html>

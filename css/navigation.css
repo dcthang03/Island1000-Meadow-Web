@@ -1,0 +1,219 @@
+nav,aside,footer,#compass,#museum,#look,#musicSwitch {
+  box-sizing: border-box;
+  color: #fff8e3;
+  background: linear-gradient(135deg,#123839f7,#0e2732f5);
+  border: 1px solid #f2d5a278;
+  box-shadow: 0 5px 18px #0c252d50,inset 0 1px #ffffff16;
+}
+
+nav,aside,#compass {
+  border-radius: 13px;
+  padding: 6px;
+  gap: 4px;
+}
+
+nav b {
+  font: 700 14px Georgia,serif;
+  color: #ffdf9b;
+}
+
+nav button,aside button,#compass button,#museum button {
+  font-size: 13px;
+  color: #fff7e4;
+  border-radius: 8px;
+}
+
+button[aria-pressed=true],#action,#enterBtn {
+  background: #f7db9d;
+  color: #1a3732;
+}
+
+#compass {
+  position: fixed;
+  left: 18px;
+  bottom: 18px;
+  display: flex;
+}
+
+#compass button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#compass svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: #efcf8f;
+  stroke-width: 1.7;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+#museum {
+  position: fixed;
+  bottom: max(18px,env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 18px;
+  width: min(505px,95vw);
+  padding: 15px 16px;
+  z-index: 7;
+}
+
+#museum>div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+}
+
+#museum button {
+  width: 41px;
+  height: 41px;
+  flex-shrink: 0;
+  padding: 0;
+  font-size: 24px;
+  line-height: 1;
+}
+
+#museum #mclose {
+  font-size: 15px;
+}
+
+#museum h2 {
+  font: 600 clamp(17px,4.7vw,23px)/1.2 Georgia,serif;
+  margin: 4px auto 0;
+}
+
+#museum small {
+  color: #efca85;
+  font-size: 12px;
+  letter-spacing: .6px;
+  white-space: pre-wrap;
+  margin: 0;
+}
+
+#museum p {
+  border-top: 1px solid #e9d6ab42;
+  padding-top: 10px;
+  line-height: 1.55;
+  font-size: 14px;
+  color: #e0eae4;
+  margin: 11px 0 0;
+}
+
+#look {
+  display: none;
+  position: fixed;
+  right: 17px;
+  top: max(14px,env(safe-area-inset-top));
+  z-index: 7;
+}
+
+.exploring #look {
+  display: block;
+}
+
+.visiting #compass,.exploring :is(nav,aside,#compass,#panel,#hint,#puffLayer,#musicSwitch,#radio) {
+  display: none!important;
+}
+
+@media(max-width:800px) {
+  #compass {
+    left: 8px;
+    top: 75px;
+    bottom: auto;
+  }
+  #compass button {
+    padding: 7px;
+    font-size: 12px;
+  }
+  nav {
+    max-width: calc(100vw - 12px);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  nav button {
+    white-space: nowrap;
+  }
+  aside {
+    bottom: max(10px,env(safe-area-inset-bottom));
+    right: 8px;
+    max-width: calc(100vw - 16px);
+  }
+  #musicSwitch {
+    top: 72px;
+  }
+  #museum {
+    padding: 12px;
+  }
+  #museum button {
+    width: 36px;
+    height: 40px;
+  }
+  #museum p {
+    font-size: 13px;
+  }
+  #museum small {
+    font-size: 11px;
+  }
+  #museum>div {
+    gap: 4px;
+  }
+}
+
+@media(max-width:520px) {
+  #musicSwitch {
+    top: 124px;
+  }
+  #compass {
+    top: 73px;
+  }
+  #compass button {
+    gap: 4px;
+  }
+  #compass svg {
+    width: 15px;
+  }
+  aside button {
+    padding: 9px 7px!important;
+  }
+  footer {
+    bottom: 76px;
+  }
+}
+
+@media(max-width:365px) {
+  #compass svg {
+    display: none;
+  }
+  aside button {
+    font-size: 12px;
+    padding-inline: 4px!important;
+  }
+}
+
+@media(max-height:480px) {
+  #museum {
+    bottom: 6px;
+    padding: 6px 12px;
+  }
+  #museum p {
+    display: none;
+  }
+  #musicSwitch {
+    top: 10px;
+  }
+  #compass {
+    top: auto;
+    bottom: 10px;
+  }
+  #compass button {
+    padding: 8px 5px;
+  }
+  #hint {
+    display: none;
+  }
+}
