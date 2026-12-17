@@ -8,12 +8,12 @@ let glass = new Image()
 function loadTime() {
   for (let i = 0; i < 4; i++) if (i !== phase) props[i] = null
   props[phase] = meadow?.sheet || loadPlate(propFiles[phase])
-  glass = phase >= 2 ? loadPlate(glassFile) : new Image()
+  glass = phase >= 2 ? loadPlate(modular.atlas.lights) : new Image()
   requestLights(openLot)
 }
 
 function requestLights(l) {
-  const file = l && phase >= 2 && l.id % 5 !== 0 && houseModels[l.n][homes[l.id]].lights
+  const file = l && phase >= 2 && houseFrame(l.h).lights
   hdLights = file ? loadPlate(file) : null
 }
 
@@ -23,7 +23,7 @@ function requestHD(l) {
     hdTex = null
   }
   hdId = l.id;
-  hdImage = loadPlate(houseModels[l.n][homes[l.id]].file)
+  hdImage = loadPlate(houseFrame(l.h).file)
   requestLights(l)
 }
 
@@ -96,35 +96,45 @@ function ambience(list) {
     quayLights(g, halo)
   }
   if (!houses.hidden && glass.naturalWidth) for (let l of list) {
-    if (l.id % 5 === 0 || jobs.has(jobKey(l.id)) || openLot?.id === l.id && level !== 0) continue
-    const m = homes[l.id], small = l.n === 2, w = small ? 112 : 224, h = small ? 128 : 196, cols = small ? 10 : 5, x = l.a - l.b, y = (l.a + l.b) * .53
-    if (!visibleAt(x, y, 220) || houseModels[l.n][m].updateMap) continue
-    const scale = l.span / l.d
-    const target = [x - w * scale / 2, y - (small ? 68 : 80) * scale, w * scale, h * scale]
+    if (openLot?.id === l.id && level !== 0) continue
+    const frame = houseFrame(l.h), target = frameBox(l)
+    if (!visibleAt(target[0], target[1], 210)) continue
     g.save();
     g.shadowBlur = Math.min(26, 5 * s * ratio);
     g.shadowColor = '#ffb531';
     if (openLot?.id === l.id && hdId === l.id && hdImage?.naturalWidth && hdLights?.naturalWidth) {
       g.drawImage(hdLights, ...target)
     } else {
-      g.drawImage(glass, m % cols * w * 2, (small ? 0 : 1280) + Math.floor(m / cols) * h * 2, w * 2, h * 2, ...target)
+      g.drawImage(glass, ...frame.rect, ...target)
     }
     g.restore()
-    const gateScale = useBlenderHouses ? scale : 1
-    halo(x + (14 - l.d) * gateScale, y + (l.d + 14) * .53 * gateScale, 14, 7, .4)
+    const p = plans[l.h.variant]
+    for (const x of p.entries) halo(...projectHome(l,x,p.front+1), 9, 5, .4)
   }
   g.restore()
 }
 
-function homeShade(a, b, n, m) {
-  const p = plan(n, m)
+function homeShade(l) {
+  const p = plans[l.h.variant]
   c.beginPath()
-  for (const block of p.blocks) {
-    const z = block.k * 13 + 6, dx = [.69, 1.69, .32, -1.73][phase] * z, dy = [.16, -.24, .05, .14][phase] * z
-    const pts = []
-    for (const u of [0, block.w]) for (const v of [0, block.h]) {
-      const x = a + block.a + u, y = b + block.b + v
-      pts.push([x - y, (x + y) * .53], [x - y + dx, (x + y) * .53 + dy])
+  const r=p.roof
+  const polygons=r.faces.map(([a,b,u,v])=>{
+    const offset=r.valley.length && !r.outline.some(([x,y])=>x===a[0] && y===a[1]) ? r.valley[0][0]-r.outline[0][0] : 0
+    const z=r.eave+offset*r.pitch
+    const ridge=z+Math.abs(a[a[0]===b[0]?0:1]-u[a[0]===b[0]?0:1])*r.pitch
+    return [[...a,z],[...b,z],[...u,ridge],[...v,ridge]]
+  })
+  if (r.low) {
+    const {x,wall,overlap,end,high,pitch}=r.low
+    const h=high-(wall-x)*pitch
+    polygons.push([[x,-overlap,h],[wall,-overlap,high],[wall,end+overlap,high],[x,end+overlap,h]])
+  }
+  for (const polygon of polygons) {
+    const pts=[]
+    for (const [a,b,height] of polygon) {
+      const [x,y]=projectHome(l,a,b)
+      const z=height*units, dx=[.732,1.69,.32,-1.73][phase]*z, dy=[.32*slope,-.24,.05,.14][phase]*z
+      pts.push([x,y],[x+dx,y+dy])
     }
     pts.sort((a, b) => a[0] - b[0] || a[1] - b[1])
     function half(arr) {

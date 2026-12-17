@@ -1,0 +1,1256 @@
+{
+  "A1-nang": {
+    "hash": "68812db4a33626820bbc1ba4e77e1410161a7e1de6f78eef4c743b61d035ed4d",
+    "blendHash": "4831a234cbe9d2f749a060e1602acbaa05f9f984938cf4beafa4508519ae2278",
+    "edited": false,
+    "files": {
+      "A1-nang.webp": "e66e786f5ba41f83d6b1eec8352c4a22862d7742d4e78736de0cf70fdc82fec7",
+      "A1-nang-roof.webp": "d91ee655d510aa1da19d7119675b2354cf79bed27de082dd0496ec36b4e5ca18",
+      "A1-nang-floor0.webp": "ce6186336f4c9019e7246de1501194a089f87c8de0d2e10c2182509cf0163710",
+      "A1-nang-light.webp": "c23464e39b989c57f4902370f4ec8ffc841933730aeba6f22fe218aeba2d2d2b"
+    },
+    "seconds": 2.88,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      231,
+      316,
+      793,
+      727
+    ],
+    "status": "rendered"
+  },
+  "A2-nang": {
+    "hash": "e2af61af8656f7a559feb5dc371127199f4ce66f2200937941b03c94851366db",
+    "blendHash": "49fb36c205c7bb8bb3f876480aee6bc99d9b6313153fb85052bb554a09a44ce1",
+    "edited": false,
+    "files": {
+      "A2-nang.webp": "fe3b4ed17e4d7d61fc18755996584614903c7bc06a0b40d3915aae8b0c86e81c",
+      "A2-nang-roof.webp": "244df25e1571e578e7ecaff73e5d9b42ca4275fb4ab81303a98caaf9250aae3f",
+      "A2-nang-floor0.webp": "b8436dc3d5399e1edf6862719d8fc7db975b6187310456c72ea19d65ce55446e",
+      "A2-nang-light.webp": "68cb7b75cb8367f830c47e7c196d37d932b65d88ff227a85efc6aa94d9d0fbfa"
+    },
+    "seconds": 2.41,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      231,
+      316,
+      889,
+      780
+    ],
+    "status": "rendered"
+  },
+  "A3-nang": {
+    "hash": "18b6331ad62e1bd027bc0b070fc09e39aa49f8627a08ad4b21babd484dda55c8",
+    "blendHash": "d584a3d20904703299c104a6942c544edbd09994dc5a2fa37ed6eef9ebbedfc2",
+    "edited": false,
+    "files": {
+      "A3-nang.webp": "c24a110c9c637cd4ed1db1133cfc778ad3cc5d5ab50cf1785992663934520c08",
+      "A3-nang-roof.webp": "9f8dd6bb492bc3ee184887b5e43f1832dc2b84a7e522012917ee57d9fda6aa10",
+      "A3-nang-floor0.webp": "f2bd8416afc83157c15bd444074260c32ff4400ea5be7f012cac345cb477823f",
+      "A3-nang-light.webp": "ce777a2edd0058f3084a1601507dc00458baf8c653d2a6f26dcae4094885d398"
+    },
+    "seconds": 2.66,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      39,
+      316,
+      793,
+      798
+    ],
+    "status": "rendered"
+  },
+  "B1-nang": {
+    "hash": "d7c08c1b62bb655f51003d18bdfa14b224bb5d2553a6fc125d93325ca70c0bd1",
+    "blendHash": "9dbe3603fa48d7e9d6356dcc3afa16737a16d081e5af1fa2f3f59f359e028e66",
+    "edited": false,
+    "files": {
+      "B1-nang.webp": "e22edc2b4198775f774cbb8eb632b1b72d4f031d17537a77ad1ed4e44cc1c641",
+      "B1-nang-roof.webp": "dc4faee4430b2402db43dce1347820e2f0f39dd14ec3725007770a77308db744",
+      "B1-nang-floor0.webp": "edc043a002574cc302e3f5a2fd4bc14023a0599d50b6241b26064cd91f70670f",
+      "B1-nang-floor1.webp": "3c65a4028580d83f4a361459a2a2ad3fdcb4b09ccdf81faae358aca25761783b",
+      "B1-nang-light.webp": "0ec5e7eb4c80f318ec40b602a827abe076c38df7473a58b4964f7e3a9359cb8a"
+    },
+    "seconds": 3.13,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      230,
+      206,
+      793,
+      727
+    ],
+    "status": "rendered"
+  },
+  "B2-nang": {
+    "hash": "6ca3d02b71997d6c77a1ebf8df6e552bb9d66cd93ebd226ef75e77f5ccc1dc40",
+    "blendHash": "d185014f35f77269eefb87a81b1ffcc15d39c14722a09ec6817488d99430df44",
+    "edited": false,
+    "files": {
+      "B2-nang.webp": "e29debff8ae5a02968e347e4fa1e688b0be20dded2985a8447dbc19450b6a349",
+      "B2-nang-roof.webp": "67b4d1ff3f853df3f840d7ddf660e4c27ebe13b000057be233c1033fe9b3dead",
+      "B2-nang-floor0.webp": "7bca9f7a8b7e07aa697179ce372d8efc0124cd1b10df5b606ae518583f026a53",
+      "B2-nang-floor1.webp": "2ea81e5dffc46ad722fc0e7dfeabe122bda3b3e7f371cf2e78c847a0d94f1212",
+      "B2-nang-light.webp": "beb6f31077c687d606fc010e983b355c2e5fe565463fc28e6000c5fe1bb73f7e"
+    },
+    "seconds": 3.65,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      39,
+      206,
+      793,
+      798
+    ],
+    "status": "rendered"
+  },
+  "B3-nang": {
+    "hash": "cff0a0e006e55ad4b281bf3bfda3a315b8ef64b2fa438a7c07fd59d4919a6229",
+    "blendHash": "57c44d9b30aee8b37dccdfeab7938604dca613f6f30eb2baf30ee76a09905e9e",
+    "edited": false,
+    "files": {
+      "B3-nang.webp": "6a54eaa63e746c60d4f8f11e7fc4d8785b1ab88024adfc8b60d44c784e2c0e3c",
+      "B3-nang-roof.webp": "6be44e13ecd1069300a307875c6c0a958c7b2114df3f0a766c8fa020d2531a06",
+      "B3-nang-floor0.webp": "a2bc26e8a8117567ebd1135317f780e3fcfd2c324c29e67de4aabef1745b70b4",
+      "B3-nang-floor1.webp": "795b14aa1ac83b3734c45f5a07717f2e892f485c5476d6547343a26ba47ae7ef",
+      "B3-nang-light.webp": "a6901b755ac93254fb7e7beb7e1c98eeeaf8050d047803d1e1588e7e520a8e01"
+    },
+    "seconds": 3.96,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      231,
+      206,
+      1081,
+      881
+    ],
+    "status": "rendered"
+  },
+  "C1-nang": {
+    "hash": "f67cc54a2035d4e3a03abf28c49e1904df4b472660c79c0216565e56dd3adcfa",
+    "blendHash": "89e296f76345b47b8aa4259c681a491c66ac3e00c7127a8b2102ae3213f5f60a",
+    "edited": false,
+    "files": {
+      "C1-nang.webp": "dd79b98891415e8b4bd99017a3f181b58dbb6afffcf01152740181c8d7f12795",
+      "C1-nang-roof.webp": "30268a08729333fddf7132e78860d2c6a690d064549ea14edaaa9581f7317534",
+      "C1-nang-floor0.webp": "7f7d00c1c617fb2655110b933b2d81910b38ff5838f003d0c4f3b3f2bb50a21b",
+      "C1-nang-floor1.webp": "415900741675f360ded2c7da845f2ce1087524db6cf1cae7e590efa46d5ca411",
+      "C1-nang-light.webp": "ab0f0c852c402cb28d2c7dc9876eb83e7c70c3d3636644470c75c8cfa7651756"
+    },
+    "seconds": 3.14,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      208,
+      274,
+      826,
+      746
+    ],
+    "status": "rendered"
+  },
+  "C2-nang": {
+    "hash": "5cc83df42cf231da5cf030a04e45535ab502da186a4bf8b388f42d1c49216144",
+    "blendHash": "1211b3dea0495ae78cc2c820849f0bfcc5476912a9f9e81839d37e689739ebb9",
+    "edited": false,
+    "files": {
+      "C2-nang.webp": "9b4275cb69d5415d91d7d77628a6d93df304c36701db200cf2ccc118ba8bf9e0",
+      "C2-nang-roof.webp": "e77b8e784654f4a51f530df2ffbac1b858cceb58668c5d529eacc0357c8c9e60",
+      "C2-nang-floor0.webp": "55ceb29feba2ee6b2d338a074b2eeb4ba8c4b8af63441830728c66867b1f734a",
+      "C2-nang-floor1.webp": "08f380f6bdacc373d0f1c8af90a20e77cbc3534cb4cd96a8cf57363902026bbf",
+      "C2-nang-light.webp": "6af7593c61cda81fd74bfc9e56495681bfd07ae882b96a0e8002307a7c9210b1"
+    },
+    "seconds": 3.37,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      140,
+      274,
+      825,
+      746
+    ],
+    "status": "rendered"
+  },
+  "C3-nang": {
+    "hash": "a0d99ff1045fce53d4b7ab56db813f5fbc27a7992557fd5a4ee34b3c9b43b967",
+    "blendHash": "3e3a02006109366d6dab05a9943a212140d7c5a4dd233d19ee2830d90203b17b",
+    "edited": false,
+    "files": {
+      "C3-nang.webp": "a9ec10edfc672473609768884ff22f5e3479b882a6b5d25c16e501cb1aae3ac3",
+      "C3-nang-roof.webp": "631c4e46afea879444f2c9976fb9aeb4bd47bc89a07b4c9632a9295687084687",
+      "C3-nang-floor0.webp": "42f4a562fc859ef3d80fe314d8246b61b09829059319668e71b706bc325814b3",
+      "C3-nang-floor1.webp": "3aa31d291126a983652b04fff9f7736ca6fca244cd88517d431236259c344575",
+      "C3-nang-light.webp": "9901af17dd339043bfe54f64a23483549577fb05874d45a9a1d2c1ed7b07dea8"
+    },
+    "seconds": 3.45,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      44,
+      274,
+      825,
+      798
+    ],
+    "status": "rendered"
+  },
+  "A1-bien": {
+    "hash": "40de11ecf2db5b6ad63b755758637c41e0524aaf4d3d0ed8f3eaa3932df825ae",
+    "blendHash": "48c49171dffe55ee713d6787159a85162d97b1f67bd6963572143d2f18353250",
+    "edited": false,
+    "files": {
+      "A1-bien.webp": "ad6d652498e00f2ec5d185a8a7f89a5c5bc7abae834687a77061110b931ee660",
+      "A1-bien-floor0.webp": "de4d175fc2728818d94243f8aed86c99ea20efcc2119bdea3d2115bbfa02e0ff",
+      "A1-bien-light.webp": "0f98bfdaee127e6b2bd00eff1b79dfa692a833bc4cba8169bdcc3ebe0042d643"
+    },
+    "seconds": 2.34,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      231,
+      316,
+      793,
+      727
+    ],
+    "status": "rendered"
+  },
+  "A2-bien": {
+    "hash": "bace731712c8bf3f87a67d9faac5216625cc99cb76b25f9a627d21b00b06fb11",
+    "blendHash": "e45e96470b5ccd6fec98c45280d116730d82faa93db87bc810776d54d24bd5c0",
+    "edited": false,
+    "files": {
+      "A2-bien.webp": "4443fe682bbb5c48bcc1947274bcc2f8a8c759b6dd8833910006db649062d717",
+      "A2-bien-floor0.webp": "25e5ec1669b5e80a72d97c8100c693556ef84b35e70af33097e5a5356c4c80fd",
+      "A2-bien-light.webp": "3c6cbf157a38b16970a9f8933287eea69ab6c2ddfaefd441e95e0e03bd2426d4"
+    },
+    "seconds": 1.84,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      231,
+      316,
+      889,
+      780
+    ],
+    "status": "rendered"
+  },
+  "A3-bien": {
+    "hash": "f6ddbd3ed25ec8ed8620826d653123e8308fadc10d47862d42d8dc2b744123d9",
+    "blendHash": "c02d7e1f7e96981c18eb9499d39ff5c5c16a4991d49db74ad3d9ae4061f70e65",
+    "edited": false,
+    "files": {
+      "A3-bien.webp": "ad903ea0a22028af81b243439f60154746c3ff9998aa62fed2bd43164622943c",
+      "A3-bien-floor0.webp": "97557556274d3c747686c6cea8798ec192a4e453ee4dbad146ecf801aa5f0d83",
+      "A3-bien-light.webp": "340ddd594fd25d9d6f12ea35c4efd6d945c302dd8c20e971845f62f6396203c3"
+    },
+    "seconds": 1.96,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      39,
+      316,
+      793,
+      798
+    ],
+    "status": "rendered"
+  },
+  "B1-bien": {
+    "hash": "09ecb7d127075863d5ba1916bf183c0695566c0e73ccd765425b2607ea54fe9a",
+    "blendHash": "dd6694ce671e7fe44f89f370be6ee7f25e3a7debccaf7b200191ea4fef94124f",
+    "edited": false,
+    "files": {
+      "B1-bien.webp": "567eeddeee6c7eec691fc711a1aed1ac68741d4ce47253cda99c79bc0751d78b",
+      "B1-bien-floor0.webp": "b754c6cdafea1fb58cdedde2791f6373035dd9c4d9fe97479119c69da6b324bf",
+      "B1-bien-floor1.webp": "e94ffaf9e1fe7620ac0690a3f8c72bac486bf036fee71ac61cf2252e3e53143c",
+      "B1-bien-light.webp": "c45903875738f1779e53ba6659eed2fd71ab6b46fa505d325ce23ef8073d0eaa"
+    },
+    "seconds": 2.63,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      230,
+      206,
+      793,
+      727
+    ],
+    "status": "rendered"
+  },
+  "B2-bien": {
+    "hash": "3fb0113342c7db1911056405e16835c5e80d06ebc05ced03da2619590172878e",
+    "blendHash": "681af8c2315322cc768590ca61bfa0d63f08c4c3acc3ce1a18214fb56251c735",
+    "edited": false,
+    "files": {
+      "B2-bien.webp": "a27b6c05f8fcc5a341a361dfeccf9c0daffbb2c5454c93be619ec7e0ddb1e44d",
+      "B2-bien-floor0.webp": "e860adc505c5cb508d75019113e176fac0dfada90a914e82ac79bf9204f38245",
+      "B2-bien-floor1.webp": "399f4a52354c0f8339ebb854b3febbe0da79b9d3f323382b545eed8b0905d178",
+      "B2-bien-light.webp": "9c89e0cda287b2c20166f5238cf9455e32d6a15ac9dc4918415a997abc7947a4"
+    },
+    "seconds": 2.98,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      39,
+      206,
+      793,
+      798
+    ],
+    "status": "rendered"
+  },
+  "B3-bien": {
+    "hash": "adba3d62aa4b94cccfb1ba69d29853a50b656b25cb8a48567f0f3eaa4b9e900f",
+    "blendHash": "fd9bd19a804ee416b2d0e576fe1aef58be1338fe6be3c8e80bfd8c9749a80850",
+    "edited": false,
+    "files": {
+      "B3-bien.webp": "23c65c78d8f92254c1ffcacdf2fd664f44b9e920a5029b75c2e65c4a55190e93",
+      "B3-bien-floor0.webp": "f99a1d4497bf09e0f102b1803e1894d01a9f9fc4ca84d459ea061c97525280e8",
+      "B3-bien-floor1.webp": "0d101fdc67934a79386f2d29c9b832b60303cdb87222670f76e12b8023705a24",
+      "B3-bien-light.webp": "d856bf5f234b9db722dd3fed2e97b6fdb017afc2e993f97e4070bb0f207ef022"
+    },
+    "seconds": 3.39,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      231,
+      206,
+      1081,
+      881
+    ],
+    "status": "rendered"
+  },
+  "C1-bien": {
+    "hash": "1ed5df74ccd3394585a2c318a5c120f961b87bb172c7e7c9aed4d22a2c1c35ce",
+    "blendHash": "bee049dceaee7f36ecca8b1c2f16ffeba96bb3b48355dc8e99587e02486fbbd7",
+    "edited": false,
+    "files": {
+      "C1-bien.webp": "536fe778cb79d0344072652fec743e9753b7238bfa059e6f463606763abfab0b",
+      "C1-bien-floor0.webp": "d94c38e9622557a8b77b81c041b3e9e31fcbd38d2b36aac1d6349363e866a64f",
+      "C1-bien-floor1.webp": "8a884b5bd5958d638fc47da8736bfa7b68e0dcab59d6bf85bd6fd2f5240d9328",
+      "C1-bien-light.webp": "a27125ceb4c2559731f25364a7cb8655c1913163bac52903ee7c4fa8282d32d7"
+    },
+    "seconds": 2.61,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      208,
+      274,
+      826,
+      746
+    ],
+    "status": "rendered"
+  },
+  "C2-bien": {
+    "hash": "9c6127303a15faaf6fb4a2db282b820421adab9f8ced374f8c5041f377d12d4b",
+    "blendHash": "9b8a29500158d7dab7870cd972f051cdcb2584f7789bcfa668e6f7cf0271a3b4",
+    "edited": false,
+    "files": {
+      "C2-bien.webp": "5a98da0de6ddbc48f64fe261df56fb0e678c1eddbe63fd126b3d2a180d5b2fd4",
+      "C2-bien-floor0.webp": "1eebdb7c52bba67ec1e0ad31cced1a91bbfd8793ca5310ea44c04669bd905398",
+      "C2-bien-floor1.webp": "3d36631c6a0409cea5972a0b7ffe422e60b0876f7b8f61433fac0a409c0b99c6",
+      "C2-bien-light.webp": "027233d2965c466c5c19df065d0a5d89d11ae18d5324183801cc83488b1cb786"
+    },
+    "seconds": 2.75,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      140,
+      274,
+      825,
+      746
+    ],
+    "status": "rendered"
+  },
+  "C3-bien": {
+    "hash": "827c01c3102545e7e436f88047e5f24f713de592e2d157155b735775e67dc49d",
+    "blendHash": "f38605d91a95ffecfb73ad62d5ad579df8500adb19ae1e54a5f0d900970ecf18",
+    "edited": false,
+    "files": {
+      "C3-bien.webp": "7d8e52f8b55b7ec4e830fedbf1ecfce7f3fc268fb608506673d05a63a1fff03c",
+      "C3-bien-floor0.webp": "2046b4bec86d2d5deacfe2ca2c7fc7ed699de9644d221b1f071e6a8c9b5048e2",
+      "C3-bien-floor1.webp": "3583f9e6b259552e442c56b7df0cd1664e4436495c194ea7a7ff00da9ccd4c43",
+      "C3-bien-light.webp": "60bc9b6f6eeeda4497b68ea40b453725744abca880b5130ec16efd157cdbed83"
+    },
+    "seconds": 2.84,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      44,
+      274,
+      825,
+      798
+    ],
+    "status": "rendered"
+  },
+  "A1-thong": {
+    "hash": "cc3f120ede81afe52af36ed8c1ff70ddbb7bc10a6e6ed662161cf9b094737952",
+    "blendHash": "514b56809fe7bed4de2fe22927e78eced455b6d7dc50406cfbd166a893ecab0f",
+    "edited": false,
+    "files": {
+      "A1-thong.webp": "ab0933bf07fa9a5d5a0207779240243c15cebb18454c658872f0763dac132c90",
+      "A1-thong-floor0.webp": "af7c52fce825c7ea5eaf0fd9ee8e404b59a4b924d199f7f5a032a3d2d5415e06",
+      "A1-thong-light.webp": "350c572f3601d864168c1c6dd8c94f6de6151947b9941c4da9026578d939a5df"
+    },
+    "seconds": 1.76,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      231,
+      316,
+      793,
+      727
+    ],
+    "status": "rendered"
+  },
+  "A2-thong": {
+    "hash": "5bde42f7527e8989aa12f9198e4141237d46755e42857494a814116982557585",
+    "blendHash": "af676f3b10046ed50897a8b4b34f7b816d0ef2bd809c72a0dc6813f973905bf1",
+    "edited": false,
+    "files": {
+      "A2-thong.webp": "396162dd3f2b01a2fc4f0d2f7ce0a500a00b7e27c0409908231d4c31a2ba1a97",
+      "A2-thong-floor0.webp": "37c2137117749582aec4d1f1d27082082c4d5153ece68a8f4d8da94d2f5cb6ce",
+      "A2-thong-light.webp": "b643f1e93c94fe799a7b5736af74c76bb3b0775464da22fb4af749d222bb8753"
+    },
+    "seconds": 1.89,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      231,
+      316,
+      889,
+      780
+    ],
+    "status": "rendered"
+  },
+  "A3-thong": {
+    "hash": "50a8f2b9f2c598969ca5dd95661e28a948d8379e932c98093ce0642a3e7f10b4",
+    "blendHash": "3373624cfcf02f789b3549f410d2309f9823c3a26b466d90bcfe666e2e12ec21",
+    "edited": false,
+    "files": {
+      "A3-thong.webp": "deaea547f94ea6702e7468029878834180eb18ff37c408f102b54935dd0636dd",
+      "A3-thong-floor0.webp": "47f9fa740f8060d150d359e120f15c7bfa80881d39733d546ee29793d7ec623b",
+      "A3-thong-light.webp": "8c161c067ce82f85848b86cf249f7c725d6d46f4d05d82e59fc3d6ad173b0056"
+    },
+    "seconds": 1.97,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      39,
+      316,
+      793,
+      798
+    ],
+    "status": "rendered"
+  },
+  "B1-thong": {
+    "hash": "532ebd976fb70c7ceadc012b5cd8ee8650aa87d041104de71d07c2c888d4f136",
+    "blendHash": "c1d812fc02281fde06ccf174c4b6a037ce43bb5cdcee9cfbbf1eab55548b5ff0",
+    "edited": false,
+    "files": {
+      "B1-thong.webp": "cb3cda64d63c3122183e8b7b6deedd2ad67d65411919ad96f1a08283c3fd6468",
+      "B1-thong-floor0.webp": "cbbe42ec9f70083264239b4fef99119554f8ca847a4aec1746708dc2f8f3a876",
+      "B1-thong-floor1.webp": "0fe25084e818df5ebc2e0d040a645fa5203daf0939765fee2f9d4d62156f7d6a",
+      "B1-thong-light.webp": "915fbaa8c78301aea902cc9b9348ca18b92613539dfcdb870cfa3c086b098f1b"
+    },
+    "seconds": 2.57,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      230,
+      206,
+      793,
+      727
+    ],
+    "status": "rendered"
+  },
+  "B2-thong": {
+    "hash": "7b25bb836d0d14b8ea473207315294c5f61308575e37251de2519cc119989c01",
+    "blendHash": "70c21db6f0878e5a251af2d22a4b7440d5569f83f0a6ab9d4cba4e3f82552094",
+    "edited": false,
+    "files": {
+      "B2-thong.webp": "21c960724ebb9171009b08868430cc1ba2af7614246c1fbf662d0dcbec1e171c",
+      "B2-thong-floor0.webp": "e7a092502cafcfeffd1577bc2af0c271854652ea46bdb1f9cc9de85c617cdfaa",
+      "B2-thong-floor1.webp": "34fbf1312720652c437e5207588cf50cd996aee1a104c816c92fef7cd07224e4",
+      "B2-thong-light.webp": "3297b2fcce3997599c447edcc3dfdd9044a650c4f3f62762e95b2c60043c4e14"
+    },
+    "seconds": 2.94,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      39,
+      206,
+      793,
+      798
+    ],
+    "status": "rendered"
+  },
+  "B3-thong": {
+    "hash": "0be42b2b605bebea5838a0da9c333248afb6709efaaf3e8e469f2d52e67b512b",
+    "blendHash": "70ad4264f4fc993702cf836df7eb4386b0c21c0c4cff22162a06d2ba5b9b7d5c",
+    "edited": false,
+    "files": {
+      "B3-thong.webp": "6c9a8798b250a97580019fb9d237945b208bc04aeb4e4c852ce67e0a3a600f1a",
+      "B3-thong-floor0.webp": "4f84be933e8f2b28c170d6b648a1aef3d47206fb4b8cf4b3213f596f1499584b",
+      "B3-thong-floor1.webp": "20f863ed6f7c2f7393c1e3b043d3231d9aa66b308281a98c27279e3eabf2a6fb",
+      "B3-thong-light.webp": "cc781c508a61e84f72b61c12d8eaf1ee5ac5d058112d34ce269c3f3e361bc010"
+    },
+    "seconds": 3.14,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      231,
+      206,
+      1081,
+      881
+    ],
+    "status": "rendered"
+  },
+  "C1-thong": {
+    "hash": "da1ebd5ab8172a1efe761dcb7d7fd1b7b5b851e8b9037e89760a440c2063eae1",
+    "blendHash": "a15a3a0b7f0d8d8744b74bd35704e1a7bb962d2a692fd5f0ddd1b18c6c8a0dcc",
+    "edited": false,
+    "files": {
+      "C1-thong.webp": "55303452809ffd3d07cd5f7454fb24fc305944e4a9e584de7c89fca3e7ddcfa6",
+      "C1-thong-floor0.webp": "07f14a74578a83f0a0f4ef18e1cb5ebb8a7ba8d5d1619dd16ae0cd95867a7e9d",
+      "C1-thong-floor1.webp": "0d2a3d21540d32d34a0d8970de3bfc24c4d5cb51978dc3d9961a8f96acdbbaf0",
+      "C1-thong-light.webp": "4b63443bedea1b57554c7b71e532574366b45bf99a5c302d7c8d5826a204b6d0"
+    },
+    "seconds": 2.59,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      208,
+      274,
+      826,
+      746
+    ],
+    "status": "rendered"
+  },
+  "C2-thong": {
+    "hash": "639754a2865276061cbb37b0e8933b159e2e155df745f7055ca9ccf9c4e4e858",
+    "blendHash": "da6982b4df1c3d5886fab6f5f3c16a6b9421ae15fe3cd4af1a9af0544274766b",
+    "edited": false,
+    "files": {
+      "C2-thong.webp": "88de92dbbb470e4be2bbec4f9e5bcde0ad5e23b0c06b3710cc2e75151e068687",
+      "C2-thong-floor0.webp": "8d7f1732699a34ca8793c21af7eb9e0180659f7a3eb84af02af8cbdb92c4da5f",
+      "C2-thong-floor1.webp": "0d39dce205d69ad9ebb2af0362331ac3f91d546cc96234b4c07e642692b1e3e7",
+      "C2-thong-light.webp": "67053160e2b54a558338666893603472057b0f9f76bce6ad21d90014101b0f27"
+    },
+    "seconds": 2.7,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      140,
+      274,
+      825,
+      746
+    ],
+    "status": "rendered"
+  },
+  "C3-thong": {
+    "hash": "33cd5e7ee6fb54528762bb98dd4ae178a326537b949fa6d61d1a947d0ccb0b69",
+    "blendHash": "2069ef340f6c118b764a8e3c5e314c79d7882e73fa7b591d9e9f6e980c80f330",
+    "edited": false,
+    "files": {
+      "C3-thong.webp": "5db8847beb4e226e172f0559aba4249b484244ef22071c1c65d27c42d453a8d8",
+      "C3-thong-floor0.webp": "b1c82f18b3e6cb9e1f57485b52cf59aa435e2ea49692cedff3a239702c3ef79a",
+      "C3-thong-floor1.webp": "47ec041a0635a65566d0ff1da8c963cd4741dc88f62e2010c4ab829ad14003fc",
+      "C3-thong-light.webp": "76546456a42b0dd36faf90e62f0eb771d69528b6f68addf7cfeec894fa84900a"
+    },
+    "seconds": 2.82,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      44,
+      274,
+      825,
+      798
+    ],
+    "status": "rendered"
+  },
+  "A1-dao": {
+    "hash": "3a6fd1044aacc6487c982f9357bf9d4860be2c08c50dc111c3581e01a31926f1",
+    "blendHash": "216785e17e1e09c7002e6c95b62a438ac4f43a97a3b932f81e58b98f7e4e8684",
+    "edited": false,
+    "files": {
+      "A1-dao.webp": "42a2881c1bae58aa1ff5117973838f7c846affe0b7397107f362153682ba6b51",
+      "A1-dao-floor0.webp": "90af4119f81d097981747159908cf5a19fd8e21445a4c9c47e48a55a1298f2ae",
+      "A1-dao-light.webp": "c4255dbb7c5edb127f459b6a929e6e2f5791c0358fce3ac2d648421f4b0496f5"
+    },
+    "seconds": 1.87,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      231,
+      316,
+      793,
+      727
+    ],
+    "status": "rendered"
+  },
+  "A2-dao": {
+    "hash": "3df7dd8df04f074a3bc9faed36809e6e0651d93638e635b9922b7f88e59698cf",
+    "blendHash": "84b48d65f3cbe2ca9d637dc8fdb45746ff9a28421cadf8a8daef0d46179b9512",
+    "edited": false,
+    "files": {
+      "A2-dao.webp": "bc1cf9d4a8ea1327b3c85f0cc9408a681f7f5ccb2df621fcda243b0bcb19703e",
+      "A2-dao-floor0.webp": "a8e2ec6ac800596bd2e20de8432316d48e384aa306d981905d2eaea57d1acfcd",
+      "A2-dao-light.webp": "4ed3e715ffd74e6df6df31b13b9df482d57b5b72ea89b02f5938f554bdfe0ee7"
+    },
+    "seconds": 1.97,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      231,
+      316,
+      889,
+      780
+    ],
+    "status": "rendered"
+  },
+  "A3-dao": {
+    "hash": "bd58b733eedaeaec3ff72c97d49331bcd92c6ac60b56a3da047e72c9bf374654",
+    "blendHash": "a061ac47f3af20faed49038a3afbcde55f1835f8c98cb1f61d4fb8cd94171348",
+    "edited": false,
+    "files": {
+      "A3-dao.webp": "7fad5392ecd8f5ea3dbd61e2f851e6615c0212a619f58b33bdafb947c6bf525c",
+      "A3-dao-floor0.webp": "76e5647ac36d10307db8298fd5a07ef02d2e6ea9eb9a4cdb234455a6f7b78820",
+      "A3-dao-light.webp": "b2e62da1c1688e6507c2e2b3e08a55fff589ffada40f1f32599d907ae64dec0e"
+    },
+    "seconds": 2.06,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      39,
+      316,
+      793,
+      798
+    ],
+    "status": "rendered"
+  },
+  "B1-dao": {
+    "hash": "9b364f9412b8e84869730a28f847b1dbf86b6ed9417b1afd6b5d34de8d665638",
+    "blendHash": "769193115bd51f2c53df88b8e39b390c97836310d6cc797111accbc4b8e98ade",
+    "edited": false,
+    "files": {
+      "B1-dao.webp": "9db3d1dc523b4dfc73d5f66aaeaa4c6bc2c23c31340eb28d651db1a86f1b005f",
+      "B1-dao-floor0.webp": "6f327ffe0f8230876a6bc3b23e37bcdf9b904f7dba9f9d71374922ac2f3ea7c9",
+      "B1-dao-floor1.webp": "78138599544061c59cdc4e2b6a3651c9b60338735c3ffac1347a9e11c9c1c4e0",
+      "B1-dao-light.webp": "14ffe0a07a0fae3420ab0d74b7ade4bac8a7f7e24360751071725cd77a1d2571"
+    },
+    "seconds": 2.82,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      230,
+      206,
+      793,
+      727
+    ],
+    "status": "rendered"
+  },
+  "B2-dao": {
+    "hash": "6100cfe47e6680f86dffd6b7d857cda0c1acd5491099b54279d73d6f36ae32a9",
+    "blendHash": "0c70b3d48b2b05a43fc76f5e741c3a8d4edae64b0062c2cc2dd65c87e116dd2c",
+    "edited": false,
+    "files": {
+      "B2-dao.webp": "7d9a860dbb41d4a2d0b14cdf50c06ac24ac32aa055e8faf39e93f07e04153770",
+      "B2-dao-floor0.webp": "835ff5ce71bc4468a4e8e0966f40c56f3b81e4e21329e57a39d9596ff6d7a1b4",
+      "B2-dao-floor1.webp": "0f73cda0bab2a9c524b14d8960a928e7e9427aad6fef9263e6c84c7b71d79d96",
+      "B2-dao-light.webp": "54120cd29f3f13e2ecfe9284050f3c68c5ab51532f99af0c5fe13c3ae4cdeadd"
+    },
+    "seconds": 3.34,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      39,
+      206,
+      793,
+      798
+    ],
+    "status": "rendered"
+  },
+  "B3-dao": {
+    "hash": "15c4c331f3ab262cb99b0aee527d742b0d3d75f73e48e365927d31151d89fa3c",
+    "blendHash": "859aaa5028335b7f4501f8e3a73f04b47b86c92136d68ac42a1e25a0e5f7a781",
+    "edited": false,
+    "files": {
+      "B3-dao.webp": "c11ac2d06c9c947b839bfab37e95029cbaabda5ab1faa6efa51f8dbf78ee7520",
+      "B3-dao-floor0.webp": "463382f45c1952e19d5d1c488cb4aebe147e5d1c2e940dea7545d70971e2acfd",
+      "B3-dao-floor1.webp": "0918d5f9a139d9413c446594ef64a9d9fe5a836b026fe019c25514baa6bddc50",
+      "B3-dao-light.webp": "1c6afbf435a4a3288ba8f971810f10cfd53753ada9c45e085f8d57b11e6f0ed1"
+    },
+    "seconds": 3.56,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      231,
+      206,
+      1081,
+      881
+    ],
+    "status": "rendered"
+  },
+  "C1-dao": {
+    "hash": "da0a57054b30dee49e9f8f3a258757928902d9f8c965f934cbee76b7728ee1f4",
+    "blendHash": "c6f796d13ba2e2774636bddf0fc2e5934a561e5a519bab37f3affcb0aa61db4f",
+    "edited": false,
+    "files": {
+      "C1-dao.webp": "02ba538fa0f358004443103f790ec5e34a9770154d88b28f34a6c2cf59c0294f",
+      "C1-dao-floor0.webp": "a50085d02a1e4768ba0219474a942141ed69f128bad723d44b9beb72d233be2b",
+      "C1-dao-floor1.webp": "1e49794a2793d796a9db0159cb53d03db885e6752ae96e843fe9e1e5ee53dccb",
+      "C1-dao-light.webp": "9b178058c4579b8e4774202ac992f20dc03de7f95a1fd194a49b8e61025f9918"
+    },
+    "seconds": 2.77,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      208,
+      274,
+      826,
+      746
+    ],
+    "status": "rendered"
+  },
+  "C2-dao": {
+    "hash": "27209f46e3daa6c89bc08b1ad51df3690b27d484f2d28a0d55f272ade8f9f2d7",
+    "blendHash": "fb248c5b288de008f53f252a51a3d9190626cf3a880edc038268b5f1ad861b10",
+    "edited": false,
+    "files": {
+      "C2-dao.webp": "13a53d0edde208cf890370e0fbce2e42d2765fb1be8f189bd2574fddde065925",
+      "C2-dao-floor0.webp": "dddcd07c51b171d05effe519f205ad523faa08d5db4477fe48686cd39e566ae6",
+      "C2-dao-floor1.webp": "98f70feb502a1d29c9499b3366ec53bd6ce1346864fbf7a872e8e39717c59b94",
+      "C2-dao-light.webp": "5838379f0b59f527aaee12de099ed7e08548ecd47a40355e191d652ceed118b7"
+    },
+    "seconds": 2.96,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      140,
+      274,
+      825,
+      746
+    ],
+    "status": "rendered"
+  },
+  "C3-dao": {
+    "hash": "20b78aa657ffa06d7a8a0f5f53478498cd10e09e47146331e33159a7e8e030ba",
+    "blendHash": "936e4472edfb16c6f5c10018ad8dd3e748415b031fba18dd9fb9f6a26b0f423f",
+    "edited": false,
+    "files": {
+      "C3-dao.webp": "2f6c9b9ab2df811de4cd0cca35cf1f646d4dfe2d16d5723cb594c5a80cf9bc6f",
+      "C3-dao-floor0.webp": "9a16afc193862ecbb732405b830d4f26f994a725994e2d3aee54ccd049ba7232",
+      "C3-dao-floor1.webp": "5b806c8d35fdddfc3ca9a56e77e13e9fdacba304ca8b7ac294790e84678025b3",
+      "C3-dao-light.webp": "09de51f2cd343fbd0001aee95e1234cfb3ac5fafe7c5581221b8cbf7ae4037c3"
+    },
+    "seconds": 3.03,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      44,
+      274,
+      825,
+      798
+    ],
+    "status": "rendered"
+  },
+  "A1-trang": {
+    "hash": "6fc08c06ebdf590299fd72ca5254aaf9c735e83e76520441f9ba4bad5daa21af",
+    "blendHash": "a3c50c95134a53331cf75d681ba18c7df04b922bfbe2aa2398928e6620a5d697",
+    "edited": false,
+    "files": {
+      "A1-trang.webp": "739dfb8ecd3b5c26ded315bda32588c60f556a62c6cfa48854eb9a4d8f4b43be",
+      "A1-trang-floor0.webp": "6936e25d72b5a1ec0aa682b2819435ad365daf27b923d0a6f94f9f763b6b99f3",
+      "A1-trang-light.webp": "0f98bfdaee127e6b2bd00eff1b79dfa692a833bc4cba8169bdcc3ebe0042d643"
+    },
+    "seconds": 1.77,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      231,
+      316,
+      793,
+      727
+    ],
+    "status": "rendered"
+  },
+  "A2-trang": {
+    "hash": "92d147e842ba1f302722a405f59a34ea83c09eb5c8288ac9aeac90cca12dd763",
+    "blendHash": "6ec3175da9a0d517851d4b0a7874f8ccae880c8e8a103d8c95342434990822b9",
+    "edited": false,
+    "files": {
+      "A2-trang.webp": "ce19d39cc8380ea732f698ffe6b0d533b21c895fce1ad76d92354654f5749d37",
+      "A2-trang-floor0.webp": "a7cfebd66862e0822bf9ea592ed9329e278a9bd828cd58a8a262a7710872563c",
+      "A2-trang-light.webp": "3c6cbf157a38b16970a9f8933287eea69ab6c2ddfaefd441e95e0e03bd2426d4"
+    },
+    "seconds": 1.91,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      231,
+      316,
+      889,
+      780
+    ],
+    "status": "rendered"
+  },
+  "A3-trang": {
+    "hash": "cc5fceff088aee13afbbad5a6fb21971100fe42b9323495a971b9967f8786b5b",
+    "blendHash": "33b235060f2097330345e8b570ee20f020112a8f860a22e95e1aec8bc0786c72",
+    "edited": false,
+    "files": {
+      "A3-trang.webp": "804145a6292d3a98d9f619589b06af0c7c50267ed7a2bea270f21065af6b7f0f",
+      "A3-trang-floor0.webp": "70ff0c71c15ec2c64e354562deaa6ce5636e65bc6b0325775a71b0d91c373075",
+      "A3-trang-light.webp": "340ddd594fd25d9d6f12ea35c4efd6d945c302dd8c20e971845f62f6396203c3"
+    },
+    "seconds": 2.05,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      39,
+      316,
+      793,
+      798
+    ],
+    "status": "rendered"
+  },
+  "B1-trang": {
+    "hash": "28984755eaa1a661fd87f1dd3dff86b673853dd8e08fac969e597f326f7551a5",
+    "blendHash": "5d5578393a5fd3b55791e24249ac7769cb447c44678a9b577ca9ed68a668f91e",
+    "edited": false,
+    "files": {
+      "B1-trang.webp": "cb85e6f621c323c7bc4e867b413515eaff52268882f4c369949d0d48033129e4",
+      "B1-trang-floor0.webp": "b01103d2536ed8aab7381907e51c0e30712cf99a40f50e83e6f561b57565bab4",
+      "B1-trang-floor1.webp": "d9401b3215e4da4710fe0852fe5fd1b430131c25b1c33361efd95ac392558659",
+      "B1-trang-light.webp": "c45903875738f1779e53ba6659eed2fd71ab6b46fa505d325ce23ef8073d0eaa"
+    },
+    "seconds": 2.59,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      230,
+      206,
+      793,
+      727
+    ],
+    "status": "rendered"
+  },
+  "B2-trang": {
+    "hash": "f297a470aa063f8dc4b2546d82ff8b1a7e7eac8c659648cb01c04d6d799533de",
+    "blendHash": "40cc8b62f3af90ecadf3eacc74411ae60034c0af7a878d855f02beb34e2e1349",
+    "edited": false,
+    "files": {
+      "B2-trang.webp": "989d267e7af9ae4d62a1f13486b80c9dddecc122b72673aa6c59c4fca29991cf",
+      "B2-trang-floor0.webp": "39ee4460e281632d756fb78ff92fb7ae8973d53e15973e026079f7110559a15a",
+      "B2-trang-floor1.webp": "72f9e93e0ecc0cf9b846e8017d40354b942573f8f7ef31e8822885c42c869cc6",
+      "B2-trang-light.webp": "9c89e0cda287b2c20166f5238cf9455e32d6a15ac9dc4918415a997abc7947a4"
+    },
+    "seconds": 2.98,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      39,
+      206,
+      793,
+      798
+    ],
+    "status": "rendered"
+  },
+  "B3-trang": {
+    "hash": "c886c60f4198a4205c41842f8bba9ed1db731f7ace887a534f7e79e73eff16a5",
+    "blendHash": "0fcb8ec1c0b3f1012de7fced68f9df57b76ce58223ce5631fbf7dfc0f81c805f",
+    "edited": false,
+    "files": {
+      "B3-trang.webp": "27541998bf86ce82ed4ca60f217e54276f1143582dd90f048a39aca323249cab",
+      "B3-trang-floor0.webp": "55731ed3c7ba53345c909ec8de537a58ad2728fd8f60350636d426a73636cddc",
+      "B3-trang-floor1.webp": "7777151afa41f31b055feac8b6891f2588ec350ec69fe11048e8800ec3ab077f",
+      "B3-trang-light.webp": "d856bf5f234b9db722dd3fed2e97b6fdb017afc2e993f97e4070bb0f207ef022"
+    },
+    "seconds": 3.23,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      231,
+      206,
+      1081,
+      881
+    ],
+    "status": "rendered"
+  },
+  "C1-trang": {
+    "hash": "f8eec95675337d61177987fd9506cb84706cbbdb99fcf8777d4ec81a60298871",
+    "blendHash": "568ec221941224cdd65264f2a71dd171f0b9ad970642fc35f032d6a78ea64765",
+    "edited": false,
+    "files": {
+      "C1-trang.webp": "623cad258a0a4503111314ae8a8ed817e43297a649683e2b73095adb9035963c",
+      "C1-trang-floor0.webp": "a8e7fdd3dc4afa08c9d8c159d8bc1187f16ff2db06a49ea960db3f04f3170145",
+      "C1-trang-floor1.webp": "52871fb7c4bfb85af69c9fbf037c6d9b587fd7a30bb34036f1fbdd711952af94",
+      "C1-trang-light.webp": "a27125ceb4c2559731f25364a7cb8655c1913163bac52903ee7c4fa8282d32d7"
+    },
+    "seconds": 2.57,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      208,
+      274,
+      826,
+      746
+    ],
+    "status": "rendered"
+  },
+  "C2-trang": {
+    "hash": "c315439b572513976dc936f243c9df2ba2ea97e9bc9f057fb561b1be37c6bcb8",
+    "blendHash": "a2bb3de06ff632b9ae3d9bb569a975f8bda1887eadd65127dcf23783d9270060",
+    "edited": false,
+    "files": {
+      "C2-trang.webp": "a7cddf946a4e4dc4652f810f652f635edc9b3333e270400c99fef13ca28fe07d",
+      "C2-trang-floor0.webp": "882e5b1c6c39a583e43914acbd861b6637c1af3eec3e7158e7832f5dfe3ef25a",
+      "C2-trang-floor1.webp": "5991b5c30f68e629c91273119537d44b2490146f7967334c0ddb7a60ab64468c",
+      "C2-trang-light.webp": "027233d2965c466c5c19df065d0a5d89d11ae18d5324183801cc83488b1cb786"
+    },
+    "seconds": 2.73,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      140,
+      274,
+      825,
+      746
+    ],
+    "status": "rendered"
+  },
+  "C3-trang": {
+    "hash": "afa4859f1d2cf4e5896670da41c2420a1745bd7f757e31eafacf59c53257a8fb",
+    "blendHash": "6faea52929b21656bf63c2bac6adc24caa7ad7942c3240f9856c3bcb520f8407",
+    "edited": false,
+    "files": {
+      "C3-trang.webp": "6815c3717e42d189042f31b6985537b7ba9112b138c6ff93c16176b54cb697c9",
+      "C3-trang-floor0.webp": "5924afcc560817fc3231a7889dfeb53b650c5827fe8e482bee104fd17cbae176",
+      "C3-trang-floor1.webp": "7406f98b1964534a2c4827d98fc2ee465dff18089136519ecfa4ff4a4188ae27",
+      "C3-trang-light.webp": "60bc9b6f6eeeda4497b68ea40b453725744abca880b5130ec16efd157cdbed83"
+    },
+    "seconds": 2.92,
+    "device": "GPU",
+    "maxErrorPx": 0.00011444091796875,
+    "frame": [
+      144,
+      116,
+      60,
+      56,
+      8
+    ],
+    "bounds": [
+      44,
+      274,
+      825,
+      798
+    ],
+    "status": "rendered"
+  }
+}

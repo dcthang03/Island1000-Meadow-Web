@@ -9,8 +9,9 @@ import assert from 'node:assert/strict'
 
 const version=JSON.parse(readFileSync('blender/config/architectural_realism_v1.json','utf8')).art_version
 const streetRun=process.argv[2]?.startsWith('streets-')
-const output='blender/renders/'+(streetRun?'streets':version)+'/previews/'
-const reports='blender/reports/'+(streetRun?'streets':version)+'/'
+const modularRun=process.argv[2]?.startsWith('modular')
+const output='blender/renders/'+(modularRun?'modular':streetRun?'streets':version)+'/previews/'
+const reports='blender/reports/'+(modularRun?'modular':streetRun?'streets':version)+'/'
 const config=JSON.parse(readFileSync('blender/config/production.json','utf8'))
 const library=JSON.parse(readFileSync('blender/reports/'+version+'/assets.json','utf8'))
 const legacy=JSON.parse(readFileSync('blender/reports/assets.json','utf8'))
@@ -87,7 +88,7 @@ try {
     await send('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:false})
   }
   async function open(file) {
-    await send('Page.navigate',{url:'http://127.0.0.1:8000/'+file})
+    await send('Page.navigate',{url:(modularRun ? process.env.MEADOW_URL || 'http://127.0.0.1:8000/' : 'http://127.0.0.1:8000/')+file})
     await delay(280)
     await until('document.readyState==="complete"')
   }
@@ -99,6 +100,10 @@ try {
   }
   await size(1440,940)
   const run=process.argv[2]?.replace(/^streets-/,'')
+  if (modularRun) {
+    const tests=await import('./review_modular.mjs')
+    await tests.review({run,send,js,until,open,size,capture,reports,delay,assert,writeFileSync})
+  }
   if(run==='baseline' && streetRun && readFileSync('index.html','utf8').includes('data/transit.js'))throw Error('The before-streets baseline is archived. Use streets-result.')
   if (run==='baseline' || run==='result' || run==='streetview'||run==='live'||['viewer','fallback','controls','report'].includes(run)) {
     const tests=await import('./review_streets.mjs')

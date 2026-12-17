@@ -12,7 +12,7 @@ function channel(name) {
   }
   channelName = name
   const wall = name === 'wall'
-  socialTitle.textContent = 'Lô #' + currentPlot.id + ' · ' + (homes[currentPlot.id] == null ? 'Land for sale' : names[currentPlot.n][homes[currentPlot.id]])
+  socialTitle.textContent = 'Lô #' + currentPlot.id + ' · ' + (homes[currentPlot.id] == null ? 'Land for sale' : homeName(currentPlot.h))
   mailTab.setAttribute('aria-pressed', !wall);
   wallTab.setAttribute('aria-pressed', wall)
   note.placeholder = wall ? 'Viết lên Wall của lô đất…' : 'Để lại thư cho lô đất này…'
@@ -47,12 +47,7 @@ function saveNote(e) {
   if (!text) return
   const id = thread()
   posts[id] = [{text, ts: Date.now()}, ...(posts[id] || [])]
-  try {
-    localStorage.setItem(storeKey, JSON.stringify(posts))
-  }
-  catch {
-    storageLabel.textContent = 'Chỉ lưu trong phiên này'
-  }
+  wallSave()
   sound('tap');
   channel(channelName);
   render()

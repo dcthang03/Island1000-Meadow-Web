@@ -79,11 +79,14 @@ function foldWall(fold) {
 }
 
 function wallSave() {
+  if (showing) return
   try {
-    localStorage.setItem(storeKey, JSON.stringify(posts))
+    const saved = JSON.parse(localStorage.getItem(storeKey) || '{}')
+    for (const [id,list] of Object.entries(posts)) if (id.startsWith('mine-')) saved[id] = list
+    localStorage.setItem(storeKey, JSON.stringify(saved))
   }
   catch {
-    document.getElementById('saveInfo').textContent = 'Chỉ lưu trong phiên này'
+    document.getElementById(social.open ? 'storageLabel' : 'saveInfo').textContent = 'Chỉ lưu trong phiên này'
   }
 }
 
@@ -214,7 +217,7 @@ function story(msg) {
 }
 
 function startWall() {
-  document.getElementById('porchName').textContent = names[openLot.n][homes[openLot.id]]
+  document.getElementById('porchName').textContent = homeName(openLot.h)
   postBox.value = '';
   postBox.style.height = '';
   postBox.oninput()

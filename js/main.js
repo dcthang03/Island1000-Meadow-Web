@@ -54,7 +54,8 @@ function startIsland() {
   draw();
   restoreWork();
 
-  if (!Object.keys(personal).length && !localStorageSeen()) {
+  if (storageNotice) hint.textContent = storageNotice
+  if (!seenIsland && !storageNotice) {
     showcase();
   } else {
     overview = true;
@@ -63,22 +64,21 @@ function startIsland() {
   }
 
   sheet.onload = async () => {
-    if (sheet.naturalWidth !== 2240 || sheet.naturalHeight !== 3240) {
-      console.warn("Atlas nhà cần có kích thước 2240 × 3240.");
+    if (sheet.naturalWidth !== modular.atlas.width || sheet.naturalHeight !== modular.atlas.height) {
+      console.warn("Kích thước atlas nhà không khớp dữ liệu.");
       return;
     }
-    sheet = await applyHouseUpdates(sheet);
     atlasReady = true;
     initRenderer();
     render();
-    if (selected && !choices.hidden) {
+    if (selected && !choices.hidden && !comparison) {
       const pos = choices.scrollTop;
       menu(false);
       choices.scrollTop = pos;
     }
   };
-  sheet.onerror = () => console.warn("Không tải được bộ ảnh nhà", houseAtlas);
-  sheet.src = houseAtlas;
+  sheet.onerror = () => console.warn("Không tải được bộ ảnh nhà", modular.atlas.file);
+  sheet.src = modular.atlas.file;
   terrain.onload = () => {
     terrainReady = true;
     render();

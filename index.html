@@ -20,6 +20,8 @@
   <script defer src="data/landmarks.js"></script>
   <script defer src="data/architecture.js?v=architectural_realism_v1"></script>
   <script defer src="data/houses.js?v=architectural_realism_v1"></script>
+  <link rel="stylesheet" href="css/modular.css">
+  <script defer src="data/modular.js"></script>
   <script defer src="data/streets-art.js"></script>
   <script defer src="data/transit.js"></script>
   <script defer src="data/coast.js"></script>
@@ -34,6 +36,7 @@
   <script defer src="js/render/lighting.js?v=meadow04"></script>
   <script defer src="js/homes/plots.js"></script>
   <script defer src="js/homes/exterior.js"></script>
+  <script defer src="js/homes/drawing.js"></script>
   <script defer src="js/homes/interior.js"></script>
   <script defer src="js/homes/construction.js"></script>
   <script defer src="js/homes/visit.js"></script>
@@ -115,13 +118,24 @@
       <div id="info">
       </div>
       <button id="enterBtn" data-action="startVisit">Ghé thăm</button>
-      <button id="action" data-action="menu">Build</button>
+      <button id="action" data-action="menu">Xây nhà</button>
       <button id="removeHome" data-action="removeHouse">Dỡ nhà</button>
       <button data-action="closeLot" aria-label="Đóng">✕</button>
     </header>
     <div id="choices" hidden>
     </div>
   </section>
+  <dialog id="drawing" aria-label="Mặt bằng">
+    <header><h2></h2><form method="dialog"><button aria-label="Đóng mặt bằng">✕</button></form></header>
+    <div class="planRow"><div class="planTabs"></div><output></output></div>
+    <canvas aria-label="Chọn phòng để xem lối đi"></canvas>
+    <small>Chạm vào phòng để xem lối đi từ cửa chính hoặc sảnh thang.</small>
+    <div class="planRow">
+      <label><input type="checkbox" name="furniture" checked> Nội thất</label>
+      <label><input type="checkbox" name="labels" checked> Tên phòng</label>
+      <label><input type="checkbox" name="dimensions" checked> Kích thước</label>
+    </div>
+  </dialog>
   <div id="visitUI">
     <button hidden id="yardMail" class="yard" aria-label="Hộp thư" data-action="openMail"></button>
     <button hidden id="yardWall" class="yard" aria-label="Wall" data-action="openWall"></button>

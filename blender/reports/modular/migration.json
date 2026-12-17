@@ -1,0 +1,1878 @@
+{
+  "2:0": {
+    "variant": "A1",
+    "style": "nang",
+    "levels": [
+      1
+    ],
+    "approx": false,
+    "source": "cottage",
+    "blocks": [
+      [
+        5,
+        6,
+        28,
+        28,
+        1
+      ]
+    ]
+  },
+  "2:1": {
+    "variant": "B1",
+    "style": "nang",
+    "levels": [
+      2
+    ],
+    "approx": false,
+    "source": "town",
+    "blocks": [
+      [
+        5,
+        6,
+        40,
+        33,
+        2
+      ]
+    ]
+  },
+  "2:2": {
+    "variant": "B1",
+    "style": "nang",
+    "levels": [
+      2
+    ],
+    "approx": false,
+    "source": "brick",
+    "blocks": [
+      [
+        6,
+        5,
+        34,
+        31,
+        2
+      ]
+    ]
+  },
+  "2:3": {
+    "variant": "A1",
+    "style": "nang",
+    "levels": [
+      1
+    ],
+    "approx": false,
+    "source": "04-nha-hien-nang",
+    "blocks": [
+      [
+        5,
+        9,
+        40,
+        22,
+        1
+      ]
+    ]
+  },
+  "2:4": {
+    "variant": "C1",
+    "style": "nang",
+    "levels": [
+      1,
+      2
+    ],
+    "approx": false,
+    "source": "05-nha-lech-tang-nang",
+    "blocks": [
+      [
+        4,
+        6,
+        23,
+        32,
+        2
+      ],
+      [
+        27,
+        10,
+        19,
+        28,
+        1
+      ]
+    ]
+  },
+  "2:5": {
+    "variant": "A2",
+    "style": "nang",
+    "levels": [
+      1
+    ],
+    "approx": true,
+    "source": "06-nha-mai-doi-nang",
+    "blocks": [
+      [
+        4,
+        8,
+        20,
+        31,
+        1
+      ],
+      [
+        26,
+        8,
+        20,
+        31,
+        1
+      ]
+    ]
+  },
+  "2:6": {
+    "variant": "A3",
+    "style": "nang",
+    "levels": [
+      1
+    ],
+    "approx": false,
+    "source": "07-nha-san-trong-nang",
+    "blocks": [
+      [
+        4,
+        4,
+        40,
+        19,
+        1
+      ],
+      [
+        4,
+        23,
+        18,
+        18,
+        1
+      ]
+    ]
+  },
+  "2:7": {
+    "variant": "B1",
+    "style": "nang",
+    "levels": [
+      1,
+      2
+    ],
+    "approx": true,
+    "source": "08-nha-san-thuong-nang",
+    "blocks": [
+      [
+        5,
+        6,
+        39,
+        32,
+        1
+      ],
+      [
+        9,
+        8,
+        24,
+        19,
+        2
+      ]
+    ]
+  },
+  "2:8": {
+    "variant": "C3",
+    "style": "nang",
+    "levels": [
+      1,
+      2
+    ],
+    "approx": false,
+    "source": "09-nha-goc-nang",
+    "blocks": [
+      [
+        6,
+        5,
+        36,
+        22,
+        2
+      ],
+      [
+        20,
+        27,
+        22,
+        15,
+        1
+      ]
+    ]
+  },
+  "2:9": {
+    "variant": "A3",
+    "style": "nang",
+    "levels": [
+      1
+    ],
+    "approx": false,
+    "source": "10-nha-ho-boi-nang",
+    "blocks": [
+      [
+        4,
+        4,
+        40,
+        20,
+        1
+      ],
+      [
+        4,
+        24,
+        19,
+        16,
+        1
+      ]
+    ]
+  },
+  "2:10": {
+    "variant": "B1",
+    "style": "bien",
+    "levels": [
+      2
+    ],
+    "approx": false,
+    "source": "11-nha-vuon-bien",
+    "blocks": [
+      [
+        5,
+        6,
+        29,
+        28,
+        2
+      ]
+    ]
+  },
+  "2:11": {
+    "variant": "B1",
+    "style": "bien",
+    "levels": [
+      3
+    ],
+    "approx": true,
+    "source": "12-nha-pho-bien",
+    "blocks": [
+      [
+        5,
+        6,
+        40,
+        33,
+        3
+      ]
+    ]
+  },
+  "2:12": {
+    "variant": "B1",
+    "style": "bien",
+    "levels": [
+      3
+    ],
+    "approx": true,
+    "source": "13-nha-gach-bien",
+    "blocks": [
+      [
+        6,
+        5,
+        34,
+        31,
+        3
+      ]
+    ]
+  },
+  "2:13": {
+    "variant": "B1",
+    "style": "bien",
+    "levels": [
+      2
+    ],
+    "approx": false,
+    "source": "14-nha-hien-bien",
+    "blocks": [
+      [
+        5,
+        9,
+        40,
+        22,
+        2
+      ]
+    ]
+  },
+  "2:14": {
+    "variant": "B1",
+    "style": "bien",
+    "levels": [
+      2,
+      3
+    ],
+    "approx": true,
+    "source": "15-nha-lech-tang-bien",
+    "blocks": [
+      [
+        4,
+        6,
+        23,
+        32,
+        3
+      ],
+      [
+        27,
+        10,
+        19,
+        28,
+        2
+      ]
+    ]
+  },
+  "2:15": {
+    "variant": "B3",
+    "style": "bien",
+    "levels": [
+      2
+    ],
+    "approx": false,
+    "source": "16-nha-mai-doi-bien",
+    "blocks": [
+      [
+        4,
+        8,
+        20,
+        31,
+        2
+      ],
+      [
+        26,
+        8,
+        20,
+        31,
+        2
+      ]
+    ]
+  },
+  "2:16": {
+    "variant": "C3",
+    "style": "bien",
+    "levels": [
+      1,
+      2
+    ],
+    "approx": false,
+    "source": "17-nha-san-trong-bien",
+    "blocks": [
+      [
+        4,
+        4,
+        40,
+        19,
+        2
+      ],
+      [
+        4,
+        23,
+        18,
+        18,
+        1
+      ]
+    ]
+  },
+  "2:17": {
+    "variant": "B1",
+    "style": "bien",
+    "levels": [
+      1,
+      2
+    ],
+    "approx": true,
+    "source": "18-nha-san-thuong-bien",
+    "blocks": [
+      [
+        5,
+        6,
+        39,
+        32,
+        1
+      ],
+      [
+        9,
+        8,
+        24,
+        19,
+        2
+      ]
+    ]
+  },
+  "2:18": {
+    "variant": "B2",
+    "style": "bien",
+    "levels": [
+      1,
+      3
+    ],
+    "approx": true,
+    "source": "19-nha-goc-bien",
+    "blocks": [
+      [
+        6,
+        5,
+        36,
+        22,
+        3
+      ],
+      [
+        20,
+        27,
+        22,
+        15,
+        1
+      ]
+    ]
+  },
+  "2:19": {
+    "variant": "C3",
+    "style": "bien",
+    "levels": [
+      1,
+      2
+    ],
+    "approx": false,
+    "source": "20-nha-ho-boi-bien",
+    "blocks": [
+      [
+        4,
+        4,
+        40,
+        20,
+        2
+      ],
+      [
+        4,
+        24,
+        19,
+        16,
+        1
+      ]
+    ]
+  },
+  "2:20": {
+    "variant": "A1",
+    "style": "thong",
+    "levels": [
+      1
+    ],
+    "approx": false,
+    "source": "21-nha-vuon-thong",
+    "blocks": [
+      [
+        5,
+        6,
+        30,
+        28,
+        1
+      ]
+    ]
+  },
+  "2:21": {
+    "variant": "B1",
+    "style": "thong",
+    "levels": [
+      4
+    ],
+    "approx": true,
+    "source": "22-nha-pho-thong",
+    "blocks": [
+      [
+        5,
+        6,
+        40,
+        33,
+        4
+      ]
+    ]
+  },
+  "2:22": {
+    "variant": "B1",
+    "style": "thong",
+    "levels": [
+      2
+    ],
+    "approx": false,
+    "source": "23-nha-gach-thong",
+    "blocks": [
+      [
+        6,
+        5,
+        34,
+        31,
+        2
+      ]
+    ]
+  },
+  "2:23": {
+    "variant": "A1",
+    "style": "thong",
+    "levels": [
+      1
+    ],
+    "approx": false,
+    "source": "24-nha-hien-thong",
+    "blocks": [
+      [
+        5,
+        9,
+        40,
+        22,
+        1
+      ]
+    ]
+  },
+  "2:24": {
+    "variant": "C1",
+    "style": "thong",
+    "levels": [
+      1,
+      2
+    ],
+    "approx": false,
+    "source": "25-nha-lech-tang-thong",
+    "blocks": [
+      [
+        4,
+        6,
+        23,
+        32,
+        2
+      ],
+      [
+        27,
+        10,
+        19,
+        28,
+        1
+      ]
+    ]
+  },
+  "2:25": {
+    "variant": "A2",
+    "style": "thong",
+    "levels": [
+      1
+    ],
+    "approx": true,
+    "source": "26-nha-mai-doi-thong",
+    "blocks": [
+      [
+        4,
+        8,
+        20,
+        31,
+        1
+      ],
+      [
+        26,
+        8,
+        20,
+        31,
+        1
+      ]
+    ]
+  },
+  "2:26": {
+    "variant": "A3",
+    "style": "thong",
+    "levels": [
+      1
+    ],
+    "approx": false,
+    "source": "27-nha-san-trong-thong",
+    "blocks": [
+      [
+        4,
+        4,
+        40,
+        19,
+        1
+      ],
+      [
+        4,
+        23,
+        18,
+        18,
+        1
+      ]
+    ]
+  },
+  "2:27": {
+    "variant": "B1",
+    "style": "thong",
+    "levels": [
+      1,
+      2
+    ],
+    "approx": true,
+    "source": "28-nha-san-thuong-thong",
+    "blocks": [
+      [
+        5,
+        6,
+        39,
+        32,
+        1
+      ],
+      [
+        9,
+        8,
+        24,
+        19,
+        2
+      ]
+    ]
+  },
+  "2:28": {
+    "variant": "C3",
+    "style": "thong",
+    "levels": [
+      1,
+      2
+    ],
+    "approx": false,
+    "source": "29-nha-goc-thong",
+    "blocks": [
+      [
+        6,
+        5,
+        36,
+        22,
+        2
+      ],
+      [
+        20,
+        27,
+        22,
+        15,
+        1
+      ]
+    ]
+  },
+  "2:29": {
+    "variant": "A3",
+    "style": "thong",
+    "levels": [
+      1
+    ],
+    "approx": false,
+    "source": "30-nha-ho-boi-thong",
+    "blocks": [
+      [
+        4,
+        4,
+        40,
+        20,
+        1
+      ],
+      [
+        4,
+        24,
+        19,
+        16,
+        1
+      ]
+    ]
+  },
+  "2:30": {
+    "variant": "B1",
+    "style": "dao",
+    "levels": [
+      2
+    ],
+    "approx": false,
+    "source": "31-nha-vuon-dao",
+    "blocks": [
+      [
+        5,
+        6,
+        31,
+        28,
+        2
+      ]
+    ]
+  },
+  "2:31": {
+    "variant": "B1",
+    "style": "dao",
+    "levels": [
+      2
+    ],
+    "approx": false,
+    "source": "32-nha-pho-dao",
+    "blocks": [
+      [
+        5,
+        6,
+        40,
+        33,
+        2
+      ]
+    ]
+  },
+  "2:32": {
+    "variant": "B1",
+    "style": "dao",
+    "levels": [
+      3
+    ],
+    "approx": true,
+    "source": "33-nha-gach-dao",
+    "blocks": [
+      [
+        6,
+        5,
+        34,
+        31,
+        3
+      ]
+    ]
+  },
+  "2:33": {
+    "variant": "B1",
+    "style": "dao",
+    "levels": [
+      2
+    ],
+    "approx": false,
+    "source": "34-nha-hien-dao",
+    "blocks": [
+      [
+        5,
+        9,
+        40,
+        22,
+        2
+      ]
+    ]
+  },
+  "2:34": {
+    "variant": "B1",
+    "style": "dao",
+    "levels": [
+      2,
+      3
+    ],
+    "approx": true,
+    "source": "35-nha-lech-tang-dao",
+    "blocks": [
+      [
+        4,
+        6,
+        23,
+        32,
+        3
+      ],
+      [
+        27,
+        10,
+        19,
+        28,
+        2
+      ]
+    ]
+  },
+  "2:35": {
+    "variant": "B3",
+    "style": "dao",
+    "levels": [
+      2
+    ],
+    "approx": false,
+    "source": "36-nha-mai-doi-dao",
+    "blocks": [
+      [
+        4,
+        8,
+        20,
+        31,
+        2
+      ],
+      [
+        26,
+        8,
+        20,
+        31,
+        2
+      ]
+    ]
+  },
+  "2:36": {
+    "variant": "C3",
+    "style": "dao",
+    "levels": [
+      1,
+      2
+    ],
+    "approx": false,
+    "source": "37-nha-san-trong-dao",
+    "blocks": [
+      [
+        4,
+        4,
+        40,
+        19,
+        2
+      ],
+      [
+        4,
+        23,
+        18,
+        18,
+        1
+      ]
+    ]
+  },
+  "2:37": {
+    "variant": "B1",
+    "style": "dao",
+    "levels": [
+      1,
+      2
+    ],
+    "approx": true,
+    "source": "38-nha-san-thuong-dao",
+    "blocks": [
+      [
+        5,
+        6,
+        39,
+        32,
+        1
+      ],
+      [
+        9,
+        8,
+        24,
+        19,
+        2
+      ]
+    ]
+  },
+  "2:38": {
+    "variant": "B2",
+    "style": "dao",
+    "levels": [
+      1,
+      3
+    ],
+    "approx": true,
+    "source": "39-nha-goc-dao",
+    "blocks": [
+      [
+        6,
+        5,
+        36,
+        22,
+        3
+      ],
+      [
+        20,
+        27,
+        22,
+        15,
+        1
+      ]
+    ]
+  },
+  "2:39": {
+    "variant": "C3",
+    "style": "dao",
+    "levels": [
+      1,
+      2
+    ],
+    "approx": false,
+    "source": "40-nha-ho-boi-dao",
+    "blocks": [
+      [
+        4,
+        4,
+        40,
+        20,
+        2
+      ],
+      [
+        4,
+        24,
+        19,
+        16,
+        1
+      ]
+    ]
+  },
+  "2:40": {
+    "variant": "B1",
+    "style": "trang",
+    "levels": [
+      3
+    ],
+    "approx": true,
+    "source": "41-nha-vuon-trang",
+    "blocks": [
+      [
+        5,
+        6,
+        32,
+        28,
+        3
+      ]
+    ]
+  },
+  "2:41": {
+    "variant": "B1",
+    "style": "trang",
+    "levels": [
+      3
+    ],
+    "approx": true,
+    "source": "42-nha-pho-trang",
+    "blocks": [
+      [
+        5,
+        6,
+        40,
+        33,
+        3
+      ]
+    ]
+  },
+  "2:42": {
+    "variant": "B1",
+    "style": "trang",
+    "levels": [
+      4
+    ],
+    "approx": true,
+    "source": "43-nha-gach-trang",
+    "blocks": [
+      [
+        6,
+        5,
+        34,
+        31,
+        4
+      ]
+    ]
+  },
+  "2:43": {
+    "variant": "B1",
+    "style": "trang",
+    "levels": [
+      3
+    ],
+    "approx": true,
+    "source": "44-nha-hien-trang",
+    "blocks": [
+      [
+        5,
+        9,
+        40,
+        22,
+        3
+      ]
+    ]
+  },
+  "2:44": {
+    "variant": "B1",
+    "style": "trang",
+    "levels": [
+      3,
+      4
+    ],
+    "approx": true,
+    "source": "45-nha-lech-tang-trang",
+    "blocks": [
+      [
+        4,
+        6,
+        23,
+        32,
+        4
+      ],
+      [
+        27,
+        10,
+        19,
+        28,
+        3
+      ]
+    ]
+  },
+  "2:45": {
+    "variant": "B3",
+    "style": "trang",
+    "levels": [
+      3
+    ],
+    "approx": true,
+    "source": "46-nha-mai-doi-trang",
+    "blocks": [
+      [
+        4,
+        8,
+        20,
+        31,
+        3
+      ],
+      [
+        26,
+        8,
+        20,
+        31,
+        3
+      ]
+    ]
+  },
+  "2:46": {
+    "variant": "B2",
+    "style": "trang",
+    "levels": [
+      1,
+      3
+    ],
+    "approx": true,
+    "source": "47-nha-san-trong-trang",
+    "blocks": [
+      [
+        4,
+        4,
+        40,
+        19,
+        3
+      ],
+      [
+        4,
+        23,
+        18,
+        18,
+        1
+      ]
+    ]
+  },
+  "2:47": {
+    "variant": "B1",
+    "style": "trang",
+    "levels": [
+      1,
+      2
+    ],
+    "approx": true,
+    "source": "48-nha-san-thuong-trang",
+    "blocks": [
+      [
+        5,
+        6,
+        39,
+        32,
+        1
+      ],
+      [
+        9,
+        8,
+        24,
+        19,
+        2
+      ]
+    ]
+  },
+  "2:48": {
+    "variant": "B2",
+    "style": "trang",
+    "levels": [
+      1,
+      4
+    ],
+    "approx": true,
+    "source": "49-nha-goc-trang",
+    "blocks": [
+      [
+        6,
+        5,
+        36,
+        22,
+        4
+      ],
+      [
+        20,
+        27,
+        22,
+        15,
+        1
+      ]
+    ]
+  },
+  "2:49": {
+    "variant": "B2",
+    "style": "trang",
+    "levels": [
+      1,
+      3
+    ],
+    "approx": true,
+    "source": "50-nha-ho-boi-trang",
+    "blocks": [
+      [
+        4,
+        4,
+        40,
+        20,
+        3
+      ],
+      [
+        4,
+        24,
+        19,
+        16,
+        1
+      ]
+    ]
+  },
+  "4:0": {
+    "variant": "C3",
+    "style": "nang",
+    "levels": [
+      1,
+      2
+    ],
+    "approx": false,
+    "source": "villa",
+    "blocks": [
+      [
+        9,
+        9,
+        73,
+        37,
+        2
+      ],
+      [
+        9,
+        46,
+        32,
+        36,
+        1
+      ]
+    ]
+  },
+  "4:1": {
+    "variant": "B2",
+    "style": "nang",
+    "levels": [
+      2,
+      4
+    ],
+    "approx": true,
+    "source": "02-chung-cu-nang",
+    "blocks": [
+      [
+        9,
+        8,
+        77,
+        45,
+        4
+      ],
+      [
+        12,
+        53,
+        48,
+        23,
+        2
+      ]
+    ]
+  },
+  "4:2": {
+    "variant": "B3",
+    "style": "nang",
+    "levels": [
+      2
+    ],
+    "approx": false,
+    "source": "03-nha-doi-nang",
+    "blocks": [
+      [
+        7,
+        16,
+        38,
+        49,
+        2
+      ],
+      [
+        52,
+        16,
+        38,
+        49,
+        2
+      ]
+    ]
+  },
+  "4:3": {
+    "variant": "C3",
+    "style": "nang",
+    "levels": [
+      1,
+      2
+    ],
+    "approx": true,
+    "source": "mansion",
+    "blocks": [
+      [
+        10,
+        10,
+        79,
+        32,
+        2
+      ],
+      [
+        10,
+        42,
+        24,
+        39,
+        1
+      ],
+      [
+        65,
+        42,
+        24,
+        39,
+        1
+      ]
+    ]
+  },
+  "4:4": {
+    "variant": "A2",
+    "style": "nang",
+    "levels": [
+      1
+    ],
+    "approx": true,
+    "source": "05-khu-nha-vuon-nang",
+    "blocks": [
+      [
+        7,
+        8,
+        34,
+        30,
+        1
+      ],
+      [
+        53,
+        8,
+        35,
+        30,
+        1
+      ],
+      [
+        7,
+        54,
+        34,
+        28,
+        1
+      ],
+      [
+        53,
+        54,
+        35,
+        28,
+        1
+      ]
+    ]
+  },
+  "4:5": {
+    "variant": "B2",
+    "style": "bien",
+    "levels": [
+      2,
+      3
+    ],
+    "approx": true,
+    "source": "06-biet-thu-bien",
+    "blocks": [
+      [
+        9,
+        9,
+        73,
+        37,
+        3
+      ],
+      [
+        9,
+        46,
+        32,
+        36,
+        2
+      ]
+    ]
+  },
+  "4:6": {
+    "variant": "B2",
+    "style": "bien",
+    "levels": [
+      2,
+      5
+    ],
+    "approx": true,
+    "source": "07-chung-cu-bien",
+    "blocks": [
+      [
+        9,
+        8,
+        77,
+        45,
+        5
+      ],
+      [
+        12,
+        53,
+        48,
+        23,
+        2
+      ]
+    ]
+  },
+  "4:7": {
+    "variant": "B3",
+    "style": "bien",
+    "levels": [
+      3
+    ],
+    "approx": true,
+    "source": "08-nha-doi-bien",
+    "blocks": [
+      [
+        7,
+        16,
+        38,
+        49,
+        3
+      ],
+      [
+        52,
+        16,
+        38,
+        49,
+        3
+      ]
+    ]
+  },
+  "4:8": {
+    "variant": "B2",
+    "style": "bien",
+    "levels": [
+      2,
+      3
+    ],
+    "approx": true,
+    "source": "09-dinh-thu-bien",
+    "blocks": [
+      [
+        10,
+        10,
+        79,
+        32,
+        3
+      ],
+      [
+        10,
+        42,
+        24,
+        39,
+        2
+      ],
+      [
+        65,
+        42,
+        24,
+        39,
+        2
+      ]
+    ]
+  },
+  "4:9": {
+    "variant": "B1",
+    "style": "bien",
+    "levels": [
+      2
+    ],
+    "approx": true,
+    "source": "10-khu-nha-vuon-bien",
+    "blocks": [
+      [
+        7,
+        8,
+        34,
+        30,
+        2
+      ],
+      [
+        53,
+        8,
+        35,
+        30,
+        2
+      ],
+      [
+        7,
+        54,
+        34,
+        28,
+        2
+      ],
+      [
+        53,
+        54,
+        35,
+        28,
+        2
+      ]
+    ]
+  },
+  "4:10": {
+    "variant": "C3",
+    "style": "thong",
+    "levels": [
+      1,
+      2
+    ],
+    "approx": false,
+    "source": "11-biet-thu-thong",
+    "blocks": [
+      [
+        9,
+        9,
+        73,
+        37,
+        2
+      ],
+      [
+        9,
+        46,
+        32,
+        36,
+        1
+      ]
+    ]
+  },
+  "4:11": {
+    "variant": "B2",
+    "style": "thong",
+    "levels": [
+      2,
+      6
+    ],
+    "approx": true,
+    "source": "12-chung-cu-thong",
+    "blocks": [
+      [
+        9,
+        8,
+        77,
+        45,
+        6
+      ],
+      [
+        12,
+        53,
+        48,
+        23,
+        2
+      ]
+    ]
+  },
+  "4:12": {
+    "variant": "B3",
+    "style": "thong",
+    "levels": [
+      2
+    ],
+    "approx": false,
+    "source": "13-nha-doi-thong",
+    "blocks": [
+      [
+        7,
+        16,
+        38,
+        49,
+        2
+      ],
+      [
+        52,
+        16,
+        38,
+        49,
+        2
+      ]
+    ]
+  },
+  "4:13": {
+    "variant": "C3",
+    "style": "thong",
+    "levels": [
+      1,
+      2
+    ],
+    "approx": true,
+    "source": "14-dinh-thu-thong",
+    "blocks": [
+      [
+        10,
+        10,
+        79,
+        32,
+        2
+      ],
+      [
+        10,
+        42,
+        24,
+        39,
+        1
+      ],
+      [
+        65,
+        42,
+        24,
+        39,
+        1
+      ]
+    ]
+  },
+  "4:14": {
+    "variant": "A2",
+    "style": "thong",
+    "levels": [
+      1
+    ],
+    "approx": true,
+    "source": "15-khu-nha-vuon-thong",
+    "blocks": [
+      [
+        7,
+        8,
+        34,
+        30,
+        1
+      ],
+      [
+        53,
+        8,
+        35,
+        30,
+        1
+      ],
+      [
+        7,
+        54,
+        34,
+        28,
+        1
+      ],
+      [
+        53,
+        54,
+        35,
+        28,
+        1
+      ]
+    ]
+  },
+  "4:15": {
+    "variant": "B2",
+    "style": "dao",
+    "levels": [
+      2,
+      3
+    ],
+    "approx": true,
+    "source": "16-biet-thu-dao",
+    "blocks": [
+      [
+        9,
+        9,
+        73,
+        37,
+        3
+      ],
+      [
+        9,
+        46,
+        32,
+        36,
+        2
+      ]
+    ]
+  },
+  "4:16": {
+    "variant": "B2",
+    "style": "dao",
+    "levels": [
+      2,
+      4
+    ],
+    "approx": true,
+    "source": "17-chung-cu-dao",
+    "blocks": [
+      [
+        9,
+        8,
+        77,
+        45,
+        4
+      ],
+      [
+        12,
+        53,
+        48,
+        23,
+        2
+      ]
+    ]
+  },
+  "4:17": {
+    "variant": "B3",
+    "style": "dao",
+    "levels": [
+      3
+    ],
+    "approx": true,
+    "source": "18-nha-doi-dao",
+    "blocks": [
+      [
+        7,
+        16,
+        38,
+        49,
+        3
+      ],
+      [
+        52,
+        16,
+        38,
+        49,
+        3
+      ]
+    ]
+  },
+  "4:18": {
+    "variant": "B2",
+    "style": "dao",
+    "levels": [
+      2,
+      3
+    ],
+    "approx": true,
+    "source": "19-dinh-thu-dao",
+    "blocks": [
+      [
+        10,
+        10,
+        79,
+        32,
+        3
+      ],
+      [
+        10,
+        42,
+        24,
+        39,
+        2
+      ],
+      [
+        65,
+        42,
+        24,
+        39,
+        2
+      ]
+    ]
+  },
+  "4:19": {
+    "variant": "B1",
+    "style": "dao",
+    "levels": [
+      2
+    ],
+    "approx": true,
+    "source": "20-khu-nha-vuon-dao",
+    "blocks": [
+      [
+        7,
+        8,
+        34,
+        30,
+        2
+      ],
+      [
+        53,
+        8,
+        35,
+        30,
+        2
+      ],
+      [
+        7,
+        54,
+        34,
+        28,
+        2
+      ],
+      [
+        53,
+        54,
+        35,
+        28,
+        2
+      ]
+    ]
+  },
+  "4:20": {
+    "variant": "B2",
+    "style": "trang",
+    "levels": [
+      3,
+      4
+    ],
+    "approx": true,
+    "source": "21-biet-thu-trang",
+    "blocks": [
+      [
+        9,
+        9,
+        73,
+        37,
+        4
+      ],
+      [
+        9,
+        46,
+        32,
+        36,
+        3
+      ]
+    ]
+  },
+  "4:21": {
+    "variant": "B2",
+    "style": "trang",
+    "levels": [
+      2,
+      5
+    ],
+    "approx": true,
+    "source": "22-chung-cu-trang",
+    "blocks": [
+      [
+        9,
+        8,
+        77,
+        45,
+        5
+      ],
+      [
+        12,
+        53,
+        48,
+        23,
+        2
+      ]
+    ]
+  },
+  "4:22": {
+    "variant": "B3",
+    "style": "trang",
+    "levels": [
+      4
+    ],
+    "approx": true,
+    "source": "23-nha-doi-trang",
+    "blocks": [
+      [
+        7,
+        16,
+        38,
+        49,
+        4
+      ],
+      [
+        52,
+        16,
+        38,
+        49,
+        4
+      ]
+    ]
+  },
+  "4:23": {
+    "variant": "B2",
+    "style": "trang",
+    "levels": [
+      3,
+      4
+    ],
+    "approx": true,
+    "source": "24-dinh-thu-trang",
+    "blocks": [
+      [
+        10,
+        10,
+        79,
+        32,
+        4
+      ],
+      [
+        10,
+        42,
+        24,
+        39,
+        3
+      ],
+      [
+        65,
+        42,
+        24,
+        39,
+        3
+      ]
+    ]
+  },
+  "4:24": {
+    "variant": "B1",
+    "style": "trang",
+    "levels": [
+      3
+    ],
+    "approx": true,
+    "source": "25-khu-nha-vuon-trang",
+    "blocks": [
+      [
+        7,
+        8,
+        34,
+        30,
+        3
+      ],
+      [
+        53,
+        8,
+        35,
+        30,
+        3
+      ],
+      [
+        7,
+        54,
+        34,
+        28,
+        3
+      ],
+      [
+        53,
+        54,
+        35,
+        28,
+        3
+      ]
+    ]
+  }
+}

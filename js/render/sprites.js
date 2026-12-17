@@ -25,12 +25,9 @@ async function initRenderer() {
     base.source.autoGenerateMipmaps = true
     base.source.style.mipmapFilter = 'linear'
     const frames = new Map()
-    for (let n of [2, 4]) {
-      for (let i = 0; i < houseModels[n].length; i++) {
-        const {x, y, width, height} = atlasFrame(n, i)
-        const frame = new PIXI.Rectangle(x, y, width, height)
-        frames.set(n + ':' + i, new PIXI.Texture({source: base.source, frame}))
-      }
+    for (const f of Object.values(modular.frames)) {
+      const frame = new PIXI.Rectangle(...f.rect)
+      frames.set(f, new PIXI.Texture({source: base.source, frame}))
     }
     gpu = {app, frames, pool: []}
     gpuCanvas.addEventListener('webglcontextlost', softwareMode)
@@ -52,8 +49,8 @@ function startSprites(W, H) {
   app.stage.scale.set(s)
 }
 
-function drawSprite(n, m, x, y, alpha, hd, k = 1) {
-  const tex = hd ? (hdTex ??= PIXI.Texture.from(hdImage)) : gpu.frames.get(n + ':' + m)
+function drawSprite(frame, [x,y], alpha, hd) {
+  const tex = hd ? (hdTex ??= PIXI.Texture.from(hdImage)) : gpu.frames.get(frame)
   const stage = gpu.app.stage
   let item
   if (hd) {
@@ -74,7 +71,7 @@ function drawSprite(n, m, x, y, alpha, hd, k = 1) {
   item.alpha = alpha;
   item.visible = true
   item.position.set(x, y);
-  item.scale.set(k * (hd ? .125 : .5))
+  item.scale.set(1 / (hd ? frame.hd : modular.atlas.density))
 }
 
 function finishSprites() {

@@ -5,27 +5,21 @@ const enterBtn = document.getElementById('enterBtn'), tourName = document.getEle
 
 // Frame the actual sprite and its lot at the original map angle.
 function destination(l) {
-  const w = innerWidth, h = innerHeight
-  if (level === 0) {
-    const [top, bottom] = houseModels[l.n][homes[l.id]].frame, scale = l.span / l.d
-    const wall = visit.wall, portrait = w < 700 && w <= h || w / h < .93
-    const width = wall ? (portrait ? w * 1.42 : w * .84) : w - 32
-    const height = wall ? (portrait ? h * .62 : h * .88) : h - 165
-    const zoom = Math.max(1.08, Math.min(12, width / (2 * l.span), Math.max(116, height) / ((bottom - top) * scale)))
-    const ox = wall && !portrait ? -Math.min(w * .105, h * .132) : 0
-    const houseY = wall ? (portrait ? Math.max(68, h * .098) : Math.max(49, h * .088)) + (bottom - top) * scale * zoom / 2 : h / 2 - 6
-    const cy = (l.a + l.b + l.d - l.span) * .53 + (top + bottom) * scale / 2
-    return {s: zoom, x: ox - (l.a - l.b) * zoom, y: houseY - h / 2 - cy * zoom}
-  }
-  const lift = (level - 1) * storey
-  const zoom = Math.max(1, Math.min((w - 26) / (2 * l.d), Math.max(140, h - 136) / (1.28 * l.d + lift * 1.18), 12))
-  return {s: zoom, x: -(l.a - l.b) * zoom, y: -((l.a + l.b + l.d) * .53 - l.d * .08 - lift * .59) * zoom}
+  const w=innerWidth, h=innerHeight
+  const [left,top,right,bottom]=houseBounds(l)
+  const portrait=w/h<.93, wall=visit.wall
+  const width=wall ? w*(portrait?.94:.59) : w-44
+  const height=wall ? (portrait?Math.min(380,h*.3)-74:h*.75) : h-182
+  const zoom=Math.min(12,width/(right-left),Math.max(105,height)/(bottom-top))
+  const ox=wall && !portrait ? -w*.17 : 0
+  const oy=wall && portrait ? 60+zoom*(bottom-top)/2-h/2 : -8
+  return {s:zoom,x:ox-(left+right)*zoom/2,y:oy-(top+bottom)*zoom/2}
 }
 const reducedVisit = matchMedia('(prefers-reduced-motion:reduce)')
 function startVisit() {
   if (visit || !selected || homes[selected.id] == null || jobs.has(jobKey(selected.id))) return
   sound('house')
-  const l = {...selected, a: selected.pa + (135 - selected.d) / 2, b: selected.pb + (135 - selected.d) / 2}
+  const l = plotAt(selected.id,homes[selected.id])
   visit = {lot: l, back: {x: X, y: Y, s}, hidden: ground.hidden, wall: true}
   ground.hidden = false;
   traffic.style.visibility = 'visible'
@@ -34,7 +28,7 @@ function startVisit() {
   level = 0;
   panel.hidden = true;
   hint.hidden = true
-  tourName.textContent = names[l.n][homes[l.id]] + ' · #' + l.id
+  tourName.textContent = homeName(l.h) + ' · #' + l.id
   document.documentElement.classList.add('visiting', 'wallOn')
   viewFloor(0);
   startWall()
@@ -64,7 +58,8 @@ function finishCamera(f) {
     }
     visit = openLot = selected = null;
     reveal = 0;
-    level = 1;
+    floorImage = null
+    level = 0
     constrain()
     document.documentElement.classList.remove('visiting', 'wallOn')
   } else {
@@ -94,26 +89,29 @@ function moveCamera(now) {
 
 function viewFloor(f) {
   if (!openLot || flight?.exit) return
+  const p = plans[openLot.h.variant]
+  if (!Number.isInteger(f) || f<0 || f>p.floors.length) return
   const changed = level !== f
+  floorImage = f ? loadPlate(houseFrame(openLot.h).floors[f-1]) : null
   level = f
   if (changed) {
     const to = destination(openLot)
     if (flight && !flight.lift) flight.to = to
     else flight = {lift: true, time: performance.now(), from: {x: X, y: Y, s}, to}
   }
-  const l = openLot, m = homes[l.id], p = plan(l.n, m), save = c
   levels.replaceChildren()
-  for (let slot = 0; slot <= p.count; slot++) {
-    const i = slot === 0 ? 0 : p.count - slot + 1
-    const b = document.createElement('button')
-    b.textContent = i === 0 ? 'Full' : 'T' + i;
-    b.setAttribute('aria-pressed', i === level);
-    b.onclick = () => {
-      sound('tap');
-      viewFloor(i)
+  const labels = ['Ngoại thất','Trệt','Lầu 1'].slice(0,p.floors.length+1)
+  labels.push('Mặt bằng')
+  labels.forEach((label,i)=>{
+    const b=document.createElement('button')
+    b.textContent=label
+    b.setAttribute('aria-pressed',i===level)
+    b.onclick=()=>{
+      sound('tap')
+      if (i>p.floors.length) planDialog(openLot.h, Math.max(0,level-1))
+      else viewFloor(i)
     }
     levels.append(b)
-  }
-
+  })
   render()
 }

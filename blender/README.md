@@ -1,5 +1,7 @@
 # Island1000 · Architectural Realism C
 
+**Nhà dân 05.1** · [Quy trình riêng](MODULAR.md) · [Chín mẫu A, B, C](../modular-preview.html) · [Kết quả](reports/modular/README.md). Phần nhà dân trong quy trình 87 mẫu dưới đây dành cho kho cũ. Game dùng `render-modular.bat` và manifest riêng.
+
 [Đảo](../index.html) · [Thư viện mỹ thuật](../blender-preview.html) · [Catalog](../catalog.html) · [Thư viện và ảnh nghiệm thu](reports/architectural_realism_v1/index.html) · [Báo cáo](reports/architectural_realism_v1/FINAL.md) · [Manifest](production-manifest.json)
 
 ![Khu trưng bày 87 mẫu](renders/architectural_realism_v1/previews/district.webp)

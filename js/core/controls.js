@@ -26,7 +26,7 @@ function pick(px, py) {
     if (overview) {
       normalView();
       X = puff.l.b - puff.l.a;
-      Y = -(puff.l.a + puff.l.b + puff.l.d) * .53;
+      Y = -(puff.l.pa + puff.l.pb + 135) * slope;
       constrain()
     }selectLot(puff.l);
     startVisit();
@@ -47,7 +47,7 @@ function pick(px, py) {
     selectLot(sign.l)
     return
   }
-  const target = plots.find(l => x >= l.pa && x <= l.pa + 135 && y >= l.pb && y <= l.pb + 135) || hitHome(u, v * .53)
+  const target = hitHome(u,v*slope) || plots.find(l => x >= l.pa && x <= l.pa + 135 && y >= l.pb && y <= l.pb + 135)
   if (target) sound(homes[target.id] != null ? 'house' : 'tap')
   selectLot(target)
 }
@@ -185,7 +185,8 @@ onkeydown = e => {
   if (e.key === 'Escape' && streamPanel.contains(e.target) && e.target.matches('textarea,input')) {
     e.target.blur();
     return
-  }if (e.key === 'Escape') visit ? leaveVisit() : selectLot(null)
+  }if (document.querySelector('dialog[open]')) return
+  if (e.key === 'Escape') visit ? leaveVisit() : selectLot(null)
 }
 onwheel = e => {
   if (e.ctrlKey || e.metaKey) e.preventDefault()

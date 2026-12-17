@@ -323,12 +323,10 @@ function parterre() {
   }
 }
 
-function plotGarden(pa, pb, id, span) {
+function plotGarden(l) {
+  const {pa,pb,id} = l
   if (!visibleAt(pa - pb, (pa + pb + 135) * .53, 174)) return
-  if(meadow){if(streetsReady())plotMeadow(pa,pb,id,span);return}
-  const on = homes[id] != null
-  const open = on ? span : 54
-  if (open > 120) return
+  if(meadow){if(streetsReady())plotMeadow(l);return}
   let n = id * 3737
   function r() {
     return (n = n * 16807 % 2147483647) / 2147483647
@@ -337,19 +335,16 @@ function plotGarden(pa, pb, id, span) {
   function row(a, b, num, width, h) {
     for (let j = 0; j < num; j++) {
       let x = pa + a + width * r(), y = pb + b + width * r(), k = h * (.7 + r() * .52)
+      if (l.h && reservedGarden(l,x,y)) continue
       bunch.push([x - y, (x + y) * .53, k, Math.floor(r() * 6)])
     }
   }
-  if (open < 102) {
-    row(2, 3, id % 3 + 3, 21, 1.04)
-    row(105, 2, id % 4 + 1, 19, .8)
-    row(2, 104, 1 + id % 2, 20, .7)
-    if (id % 3 === 1) row(4, 52, 3, 19, .68)
-  } else {
-    row(1, 3, 2, 7, .83);
-    row(120, 1, 2, 9, .65)
-  }
-  if (open < 102 && on) row(110, 106, 2, 18, .64)
+
+  row(2, 3, id % 3 + 3, 21, 1.04)
+  row(105, 2, id % 4 + 1, 19, .8)
+  row(2, 104, 1 + id % 2, 20, .7)
+  if (id % 3 === 1) row(4, 52, 3, 19, .68)
+  if (l.h) row(110, 106, 2, 18, .64)
   for (let [u, v, k, j] of bunch.sort((a, b) => a[1] - b[1])) {
     cast(u, v, 39 * k, 13 * k);
     piece(j * 54 + 1, 2, 52, 49, u - 27 * k, v - 46 * k, k)

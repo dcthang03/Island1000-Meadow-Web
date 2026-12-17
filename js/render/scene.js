@@ -76,30 +76,18 @@ function draw() {
   if(streetsReady())streetside()
   else if(!meadow) lamps()
   for (const [pa, pb] of sites) {
-    const id = plots.length + 1, t = rank[id] || 1, n = t < 3 ? 2 : 4, d = n * 27 - 2, span = side[t] * 27 - 2
-    const offset = (135 - span) / 2, a = pa + offset, b = pb + offset, l = {a, b, n, d, id, pa, pb, span, t}
-    plots.push(l);
-    plotGarden(pa, pb, id, span)
+    const id = plots.length + 1
     const active = !visit && selected?.id === id && !selected.kind
-    if (active || showSites) rect(pa, pb, 135, 135, active ? '#ffce77aa' : '#ffefa729')
-    if (homes[id] != null) {
+    const l = plotAt(id, active && comparison ? comparison.view : homes[id])
+    plots.push(l)
+    plotGarden(jobs.has(jobKey(id)) ? plotAt(id,jobs.get(jobKey(id)).target) : l)
+    if (!comparison && (active || showSites)) rect(pa,pb,135,135,active ? '#ffce77aa' : '#ffefa729')
+    if (l.h) {
       objects.push(l)
-      if (!houses.hidden && visibleAt(a - b, (a + b) * .53, 230)) {
-        c.save();
-        c.translate(a - b, (a + b) * .53);
-        c.scale(span / d, span / d);
-        homeShade(0, 0, n, homes[id]);
-        c.restore()
+      if (visibleAt(pa-pb,(pa+pb+135)*.53,210)) {
+        if (!houses.hidden) homeShade(l)
+        drawApproach(l)
       }
-      // Cổng co giãn theo Tier. Mặt cắt nội thất luôn dùng kích thước cơ sở.
-      const custom = useBlenderHouses
-      const insideHome = custom && openLot?.id === id && level > 0
-      const gateScale = custom && !insideHome ? span / d : 1
-      const gateX = (insideHome ? openLot.a : a) + 10 * gateScale
-      const gateY = insideHome ? openLot.b + d : b + span
-      const walkLength=pb+142-gateY
-      rect(gateX, gateY-2, 7*gateScale, walkLength, '#cabc99')
-      if(streetsReady()&&visibleAt(pa-pb,(pa+pb+135)*.53,193))meadow.pavementTile(c,gateX,gateY-2,7*gateScale,walkLength,1)
     }
     if (showSites || active) for (let q of [0, 134]) {
       rect(pa + q, pb, 1, 135, '#ffefb2');
@@ -111,27 +99,14 @@ function draw() {
   if (!fleet.length) populate(edges)
   startSprites(W, H)
   c = houses.getContext('2d')
-  objects.sort((l, r) => l.a + l.b + l.d - r.a - r.b - r.d)
+  objects.sort((l, r) => l.pa + l.pb - r.pa - r.pb)
   civicDraw()
   painted = objects
-  for (let l of objects) if (!jobs.has(jobKey(l.id))) {
-    if (openLot?.id !== l.id) model(l.a, l.b, l.n, homes[l.id], l.span / l.d)
-  }
+  for (const l of objects) if (l.id !== openLot?.id && !(comparison && l.id===selected.id)) model(l)
+  if (comparison) comparisonModel(plots[selected.id-1])
   if (openLot) {
-    const l = openLot, m = homes[l.id]
-    if (level === 0) {
-      const offset = (l.d - l.span) / 2
-      model(l.a + offset, l.b + offset, l.n, m, l.span / l.d, true)
-    }
-    else if (reveal > 0) {
-      c.globalAlpha = reveal;
-      inside(l.a, l.b, l.n, m, level)
-    }
-    if (level !== 0 && reveal < 1) {
-      c.globalAlpha = 1 - reveal;
-      model(l.a, l.b, l.n, m)
-    }
-    c.globalAlpha = 1
+    if (level && floorImage?.naturalWidth) c.drawImage(floorImage, ...frameBox(openLot))
+    else model(openLot, true)
   }
   finishSprites()
   if (!ground.hidden) entrance()

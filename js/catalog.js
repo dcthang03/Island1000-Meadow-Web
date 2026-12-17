@@ -1,11 +1,15 @@
 // Chỉ được nạp bởi catalog.html. Đọc cùng dữ liệu với trang đảo.
 const harborLabels = ['Nhà cảng', 'Đèn cảng', 'Tàu đi', 'Tàu về', 'Các góc quay của tàu'];
 const phases = ['Sáng', 'Chiều', 'Tối', 'Rạng sáng'];
+const modularItems = Object.values(modular.frames).map(f=>({
+  ...f, lightFile:f.lights, lights:false, name:f.code+' · '+modular.plans[f.code].name+' · '+modular.styles[f.style]
+}))
 const categories = {
-  'Nhà 2×2': houseModels[2],
-  'Nhà 4×4': houseModels[4],
-  'Đèn nhà': [...houseModels[2], ...houseModels[4]].filter(item => item.lights)
-    .map(item => ({ name: item.name + ' · Đèn', file: item.lights, lights: true })),
+  'Nhà ghép gian': modularItems,
+  'Nội thất': modularItems.flatMap(f=>f.floors.map((file,i)=>({file,name:f.name+(i?' · Lầu 1':' · Trệt')}))),
+  'Đèn nhà': modularItems.map(item=>({name:item.name+' · Đèn',file:item.lightFile,lights:true})),
+  'Kho cũ 2×2': houseModels[2],
+  'Kho cũ 4×4': houseModels[4],
   'Công trình': landmarks.flatMap(item => [
     { name: item.name, file: item.day },
     { name: item.name + ' · Đèn', file: item.lights, lights: true }
@@ -15,8 +19,8 @@ const categories = {
   })),
   'Bản đồ': [
     { name: 'Địa hình', file: terrainFile },
-    { name: 'Nhà trên bản đồ', file: houseAtlas },
-    { name: 'Ánh sáng cửa sổ', file: glassFile, lights: true },
+    { name: 'Nhà trên bản đồ', file: modular.atlas.file },
+    { name: 'Ánh sáng cửa sổ', file: modular.atlas.lights, lights: true },
     ...propFiles.map((file, i) => ({ name: 'Cảnh vật · ' + phases[i], file }))
   ],
   'Nhạc': playlist.map(item => ({ ...item, name: item.title, music: true }))

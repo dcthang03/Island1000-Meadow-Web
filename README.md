@@ -2,7 +2,11 @@
 
 Mở [đảo Meadow](index.html) để chơi hoặc [thư viện tài nguyên](catalog.html) để tìm ảnh, nghe thử nhạc và sao chép đường dẫn. Giữ nguyên cấu trúc thư mục sau khi giải nén. Web chạy bằng HTML, CSS và JavaScript thuần, có sẵn PixiJS 8.6.6.
 
-**Architectural Realism C** · [Ảnh nghiệm thu](blender/reports/architectural_realism_v1/index.html) · [Xem 87 tài sản và so sánh với bản trước](blender-preview.html) · [Quy trình sản xuất](blender/README.md) · [Kết quả kiểm thử](blender/reports/architectural_realism_v1/FINAL.md). Đổi `useBlenderHouses` thành `false` trong `data/houses.js` để quay lại bộ ảnh gốc cho nhà dân, công trình công cộng, thương cảng và tàu.
+**Nhà ghép gian 05.1** · [So sánh chín mặt bằng cùng tỷ lệ](modular-preview.html) · [Dựng lại và kiểm thử](blender/MODULAR.md) · [Ảnh và kết quả](blender/reports/modular/README.md)
+
+Trên đảo mẫu, chọn **Đảo của tôi**. Phóng to, chọn lô trống → **Xây nhà** → chọn kiến trúc và phong cách. Mở **Mặt bằng** trước khi xác nhận. Sau 15 giây, chọn lại nhà để **Mở rộng** hoặc **Ghé thăm**. Trong Wall, chọn **Xem nhà** để xem ngoại thất và từng tầng. Chạm vào một phòng trên mặt bằng để xem đường đi.
+
+**Kho Architectural Realism C** · [Ảnh nghiệm thu](blender/reports/architectural_realism_v1/index.html) · [Xem 87 tài sản và so sánh với bản trước](blender-preview.html) · [Quy trình sản xuất](blender/README.md) · [Kết quả kiểm thử](blender/reports/architectural_realism_v1/FINAL.md). Đổi `useBlenderHouses` thành `false` trong `data/houses.js` để quay lại bộ ảnh gốc cho công trình công cộng, thương cảng và tàu. Nhà ghép gian dùng bộ ảnh độc lập.
 
 **Cảnh quan và xe buýt** · [Xem 73 mô hình và bốn tuyến](street-preview.html) · [Ảnh, kết quả mô phỏng và hiệu năng](blender/reports/streets/index.html) · [Trạng thái Blender](blender/streets-manifest.json).
 
@@ -24,7 +28,7 @@ Mở [đảo](http://127.0.0.1:8000/) hoặc [thư viện](http://127.0.0.1:8000
 ## Đưa lên GitHub Pages
 
 1. Sao lưu trang cũ. Giải nén gói web.
-2. Đặt `index.html`, `catalog.html`, `blender-preview.html`, `assets/`, `css/`, `data/`, `js/` và `vendor/` cạnh nhau trong thư mục mà GitHub Pages đang phục vụ. Thư mục `blender/` chỉ phục vụ sản xuất ngoại tuyến và không cần đưa lên website.
+2. Đặt `index.html`, `catalog.html`, `modular-preview.html`, `blender-preview.html`, `assets/`, `css/`, `data/`, `js/` và `vendor/` cạnh nhau trong thư mục mà GitHub Pages đang phục vụ. Thư mục `blender/` chỉ phục vụ sản xuất ngoại tuyến và không cần đưa lên website.
 3. Có thể chia thành các lần đưa lên theo thư mục. Giữ nguyên tên, chữ hoa và chữ thường. Nếu cần thay bản đang dùng, nên đưa tài nguyên lên trước và cập nhật `index.html` cuối cùng.
 4. Mở trang, vào một căn nhà, thử **Ghé thăm**, chuyển thời điểm trong ngày và đổi nhạc. Nếu thấy ảnh cũ, dùng Ctrl+F5. Sau lần đầu, chỉ cần cập nhật tệp đã sửa.
 
@@ -32,12 +36,12 @@ Mở [đảo](http://127.0.0.1:8000/) hoặc [thư viện](http://127.0.0.1:8000
 
 | Muốn chỉnh | Tệp hoặc thư mục |
 | --- | --- |
-| Nhà nhỏ, nhà lớn, thông số góc nhìn | `assets/models/architectural_realism_v1/houses-blender/`, `data/houses.js`, `data/architecture.js` |
+| Mặt bằng, camera, ảnh nhà và đèn | `blender/scripts/modular_plans.py`, `data/modular.js`, `assets/models/architectural_realism_v1/modular/` |
 | Quốc hội và 9 công trình | `assets/models/landmarks-blender/`, `data/landmarks.js` |
 | Thương cảng, tàu và chuyển động | `assets/models/harbor-blender/`, `js/world/harbor.js` |
 | Địa hình, cảnh vật, ánh sáng | `assets/world/`, `data/world.js`, `js/render/lighting.js` |
 | Tọa độ lô đất và đường | `data/map.js` |
-| Thời gian xây, cấp nhà, bài Wall mẫu | `data/settings.js` |
+| Thời gian xây và bài Wall mẫu | `data/settings.js` |
 | Bài nhạc và thông tin tác giả | `assets/music/`, `data/music.js` |
 | Tiếng xây nhà, âm thanh khi tương tác | `js/audio/effects.js` |
 | Wall, Star, Shell, bình luận | `js/social/wall.js`, `css/wall.css` |
@@ -51,28 +55,18 @@ Mở [đảo](http://127.0.0.1:8000/) hoặc [thư viện](http://127.0.0.1:8000
 
 ## Thay một mẫu nhà
 
-Dùng [quy trình Blender](blender/README.md) để cập nhật cùng lúc ảnh HD, vùng ảnh, đèn và hai atlas `city.webp`, `city-lights.webp`. Đảo sử dụng atlas trực tiếp. Ảnh HD của từng nhà chỉ được nạp khi Ghé thăm. Các bước dưới dành cho bộ cũ khi đã đặt `useBlenderHouses = false`.
-
-1. Mở `catalog.html`, tìm tên nhà và sao chép đường dẫn. Hai nhóm 2×2 và 4×4 là bộ ảnh gốc dùng chung cho năm cấp nhà.
-2. Thay đúng tệp WebP nền trong suốt. Giữ kích thước **896 × 1024** cho nhóm 2×2 hoặc **1792 × 1568** cho nhóm 4×4, góc nhìn và vị trí chân nhà. Khi giữ nguyên đường dẫn, ảnh mới sẽ hiện trong chế độ Ghé thăm.
-3. Để bản đồ và menu xây nhà cũng hiện ảnh mới, mở `data/houses.js`, tìm đúng dòng và thêm `updateMap: true` như mẫu sau.
-
-```js
-{ name: "Nhà vườn · Nắng", file: "assets/models/houses/2x2/01-nha-vuon-nang.webp", frame: [-18.5, 56.0], updateMap: true },
-```
-
-Bản đồ mặc định dùng ảnh ghép `atlas.webp` 2240 × 3240. Chỉ mẫu có cờ trên mới tải thêm ảnh HD lúc mở đảo. Web thay đúng ô trong bộ nhớ và bỏ lớp đèn cũ ở mẫu đó để cửa sổ không lệch. Khi đã cập nhật cả `atlas.webp` và `windows.webp`, bỏ cờ để dùng lại bộ ảnh ghép. Nếu thay hình dáng nhà, cần chỉnh thêm mặt bằng và bóng đổ trong `js/homes/exterior.js`, `js/homes/interior.js` và `js/render/lighting.js`. Các mẫu là ảnh dựng sẵn 2.5D. Mô hình nguồn thuộc thư mục `blender/models/architectural_realism_v1/`.
+Dùng [quy trình mô-đun](blender/MODULAR.md) để giữ ảnh, mặt bằng và lỗ mở khớp nhau. Bộ 75 mẫu cũ được giữ trong [thư viện kiến trúc](blender-preview.html). Có thể tra cứu đường dẫn của cả hai bộ trong [catalog](catalog.html).
 
 ## Thêm một bài nhạc
 
 Chép MP3 vào `assets/music/`. Trong `data/music.js`, sao chép một mục của `playlist`, ngăn cách các mục bằng dấu phẩy và sửa tên, đường dẫn, tác giả, giấy phép cùng nguồn. Chỉ giữ các trường phù hợp với bài mới. Số thứ tự, tổng số bài và nút chuyển tiếp tự cập nhật. Dùng âm nhạc mà bạn có quyền phát trên web.
 
-## Lưu dữ liệu và nâng cấp
+## Lưu dữ liệu
 
-- ID lô đất được xác định theo thứ tự trong `data/map.js`. Mẫu nhà được xác định theo thứ tự trong từng nhóm của `data/houses.js`. Hãy sửa tại chỗ để nhà đã xây và Wall vẫn khớp đúng lô.
+- ID lô đất được xác định theo thứ tự trong `data/map.js`. Mỗi nhà có ID mặt bằng và mã phong cách riêng. Giữ nguyên ID lô và ID mô-đun khi cập nhật thư viện.
 - Nhà, tiến độ, Wall, thư và tùy chọn âm thanh vẫn lưu trong `localStorage` của trình duyệt. Bản hiện tại chưa đồng bộ giữa các thiết bị. Giữ cùng giao thức, tên miền và cổng để trình duyệt tiếp tục đọc dữ liệu cũ. Chuyển từ tệp mở trực tiếp lên web hoặc đổi địa chỉ sẽ tạo vùng lưu riêng.
 - Đường dẫn trong `data/` tính từ thư mục có `index.html`. Đường dẫn trong CSS tính từ tệp CSS đang dùng. Các script dùng chung phạm vi toàn trang và được nạp theo thứ tự `defer`. Khi thêm chức năng, khai báo tệp trước `js/main.js`.
-- Trang tra cứu chỉ phục vụ việc tìm tài nguyên. Muốn giữ riêng trang này, có thể để `catalog.html`, `css/catalog.css` và `js/catalog.js` trên máy.
+- Trang tra cứu chỉ phục vụ việc tìm tài nguyên. Muốn giữ riêng trang này, có thể để `catalog.html`, `css/catalog.css`, `data/` và `js/catalog.js` trên máy.
 
 ## Ghi công
 

@@ -1,9 +1,6 @@
 // Thời gian xây mỗi nhà, tính theo giây.
 const buildSeconds = 15;
 
-// Cạnh nhà ở từng cấp. Phần tử đầu tiên dành cho đất trống.
-const side = [0, 2, 2, 3, 4, 5];
-
 // Bài chào trên Wall của các nhà mẫu.
 const welcomePosts = [
   "Chào mừng bạn ghé nhà! Bạn thích ngắm khu phố lúc rạng sáng hay khi đèn đường vừa bật?",

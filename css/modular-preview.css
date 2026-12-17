@@ -1,0 +1,45 @@
+@font-face{font-family:Inter;src:url('../assets/fonts/inter-regular.woff')}
+@font-face{font-family:Inter;font-weight:600 900;src:url('../assets/fonts/inter-bold.woff')}
+*{box-sizing:border-box}
+body{background:#faf8f1;color:#123938;margin:0 auto;width:min(95%,1520px);font:15px Inter,system-ui,sans-serif}
+header{padding:24px 0 15px}
+.top,footer,nav,article header,h2,#views{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.top,article header{color:#4b6a66;font:14px ui-monospace,Consolas,monospace}
+a{color:#18665d;text-decoration:none;font-weight:600}
+h1{font-size:clamp(25px,3vw,42px);letter-spacing:-.04em;margin:12px 0 18px}
+button,select{padding:9px 13px;border:1px solid #b9cbc3;border-radius:8px;color:inherit;background:none;cursor:pointer;font:inherit}
+button:hover,select:hover{background:#e9f1e7}
+button[aria-pressed=true],select{background:#174744;color:white}
+select:hover{background:#25615e}
+label{color:#98441a;font-weight:600}
+input{accent-color:#bf5a2b}
+main{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #b7c9c0}
+article{padding:0 6% 15px;position:relative;border-bottom:1px solid #bccfc6;min-width:0}
+article:not(:nth-child(3n+1)){box-shadow:inset 1px 0 #cddbd3}
+article header{padding:13px 0 0}
+article b{font-weight:500;font-size:17px}
+figure{margin:0 auto;display:grid;place-items:center;cursor:zoom-in;position:relative}
+figure>*{grid-area:1/1;width:100%;min-width:0;position:relative}
+figure.iso{aspect-ratio:144/98;overflow:hidden}
+.iso img{position:absolute;top:-13%;left:0}
+figure.night{background:radial-gradient(ellipse,#285057,#10293b);margin-top:6px;border-radius:12px}
+.night img:first-child{filter:brightness(.43) saturate(.87)}
+.overlay{opacity:.55}
+.night img+img{filter:drop-shadow(0 0 4px #f69c35aa)}
+h2{font-size:clamp(16px,1.45vw,22px);margin:6px 0}
+h2 span{color:#b14920;white-space:nowrap;font-size:.9em}
+p,footer{margin:0;color:#476663;font-size:14px}
+footer{padding:18px 0 28px}
+dialog{width:min(96vw,1240px);padding:6px;background:#faf8f1;border:0;border-radius:14px}
+dialog::backdrop{background:#062934c9}
+dialog button{background:#1c4946;color:white;position:fixed;right:4vw;top:4vh;z-index:2}
+dialog figure{max-width:min(95vw,125vh);cursor:zoom-out}
+dialog canvas{max-height:90vh;object-fit:contain}
+@media(max-width:850px){
+  main{grid-template-columns:1fr}
+  article{box-shadow:none!important}
+  nav{font-size:13px}
+  #views{justify-content:flex-start;order:3}
+  button{padding:8px}
+  .top{font-size:11px}
+}

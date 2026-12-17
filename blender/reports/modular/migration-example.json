@@ -1,0 +1,44 @@
+{
+  "1": {
+    "source": "2:0",
+    "variant": "A1",
+    "approx": false,
+    "unknown": false
+  },
+  "2": {
+    "source": "2:1",
+    "variant": "B1",
+    "approx": false,
+    "unknown": false
+  },
+  "3": {
+    "source": "2:4",
+    "variant": "C1",
+    "approx": false,
+    "unknown": false
+  },
+  "4": {
+    "source": "2:7",
+    "variant": "B1",
+    "approx": true,
+    "unknown": false
+  },
+  "5": {
+    "source": "2:8",
+    "variant": "C3",
+    "approx": false,
+    "unknown": false
+  },
+  "6": {
+    "source": "4:2",
+    "variant": "B3",
+    "approx": false,
+    "unknown": false
+  },
+  "7": {
+    "source": "4:999",
+    "variant": "B1",
+    "approx": true,
+    "unknown": true
+  }
+}

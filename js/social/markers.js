@@ -54,11 +54,8 @@ function drawPuffs(objects) {
   }
   const {w, h} = openLot ? viewportWall() : {w: innerWidth, h: innerHeight}
   for (const {l, msg} of recent) {
-    const blocks = plan(l.n, homes[l.id]).blocks.filter(b => !b.loft)
-    const b = blocks.sort((a, b) => Number(!!b.g) - Number(!!a.g) || b.k - a.k)[0]
-    if (!b) continue
-    const z = visit ? 1 : l.span / l.d, ax = l.a + (b.a + 7) * z, ay = l.b + (b.b + (b.g ? 7 : 6.5)) * z
-    const x = innerWidth / 2 + X + (ax - ay) * s, y = innerHeight / 2 + Y + ((ax + ay) * .53 - z * (13 * b.k + 3 + (b.g ? 12 : 3.3))) * s
+    const [left,top,right] = houseBounds(l)
+    const x = innerWidth / 2 + X + (left+right)/2*s, y = innerHeight / 2 + Y + top*s
     if (x < 0 || x > w || y < 0 || y > h) continue
     let obj = puffCache.get(l.id)
     if (!obj || obj.msg !== msg) {
@@ -109,8 +106,10 @@ function frontage() {
   if (visit) {
     if (flight || !openLot || reveal !== 1 || !streamPanel.hidden) return
     const {w, h, oy} = viewportWall();
-    const l = openLot, center = Math.max(66, w / 2 - l.d * s * .48)
-    const py = Math.max(85, Math.min(h - 112, innerHeight / 2 + Y + ((l.a + l.b + l.d) * .53 + l.d * .28) * s))
+    const l = openLot, p = plans[l.h.variant]
+    const [u,v] = projectHome(l,p.entries[0],p.front+3)
+    const center = Math.max(66,Math.min(w-66,w/2+X+u*s))
+    const py = Math.max(85, Math.min(h-112, h/2+Y+v*s+52))
     yardButtons.forEach((btn, i) => {
       const px = center + (i ? 31 : -31)
       btn.style.left = px + 'px';
@@ -119,9 +118,12 @@ function frontage() {
       markers.push({l, x: (px - innerWidth / 2 - X) / s, y: (py - innerHeight / 2 - Y) / s, kind: i ? 'wall' : 'mail'})
     })
   } else for (let l of plots) {
-    const x = l.a - l.b - l.span / 2 - 14, y = (l.a + l.b + l.span * 1.5 + 14) * .53
-    if (homes[l.id] != null && !overview) markers.push({l, x: x - 7, y: y - 10, kind: 'mail'}, {l, x: x + 7, y: y - 6, kind: 'wall'})
-    if (homes[l.id] == null) markers.push({l, x: l.a - l.b, y: (l.a + l.b + l.span) * .53 - 8, kind: 'sale'})
+    if (jobs.has(jobKey(l.id)) || comparison && selected?.id===l.id) continue
+    if (l.h && !overview) {
+      const p=plans[l.h.variant], [x,y]=projectHome(l,p.entries[0],p.front+5)
+      markers.push({l,x:x-7,y:y-10,kind:'mail'},{l,x:x+7,y:y-6,kind:'wall'})
+    }
+    if (!l.h) markers.push({l,x:l.pa-l.pb,y:(l.pa+l.pb+135)*slope-8,kind:'sale'})
   }
   markers.sort((a, b) => a.y - b.y)
   c.save()

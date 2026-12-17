@@ -102,16 +102,14 @@ function stationLight(g,halo){
   }
 }
 
-function plotMeadow(pa,pb,id,span){
-  const occupied=homes[id]!=null, space=occupied?(135-span)/2:42
-  if(space<4)return
+function plotMeadow(l){
+  const {pa,pb,id,h:occupied}=l
   let state=id*3737
   const r=()=> (state=state*16807%2147483647)/2147483647
   const at=(x,y,name,k)=>{
     const u=pa+x-pb-y,v=(pa+pb+x+y)*.53
     if(!clearStop(u,v) || x<3 || y<3 || x>132 || y>132)return
-    if(occupied && x>space-3 && x<138-space && y>space-3 && y<138-space)return
-    if(occupied && y>80 && x<85)return
+    if(occupied && reservedGarden(l,pa+x,pb+y))return
     const tall=meadowArt.models[name][7]==='green'&&!['hedge','bougainvillea','grass','rock','saltbush'].includes(name)
     meadowObject(name,u,v,k,tall?32:5,tall?11:4)
   }
