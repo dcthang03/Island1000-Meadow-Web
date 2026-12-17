@@ -35,7 +35,7 @@ export async function review({run,send,js,until,open,size,capture,reports,delay,
     await js("if(showing)showcase();wideMap();draw()")
     await until("!showing && painted.length===0")
     const initial=await js("overview=true;constrain();draw();JSON.stringify(scenery)")
-    await js("selectLot(plots[7]);place(0);for(const j of jobs.values())j.start-=duration;construction();draw()")
+    await js("selectLot(plots[7]);place(residence(\"B1\",\"nang\"));for(const j of jobs.values())j.start-=duration;construction();draw()")
     await until("painted.length===1")
     assert.notEqual(await js("JSON.stringify(scenery)"),initial)
     await js("selectLot(plots[7]);place(null);draw()")

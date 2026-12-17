@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meadow 06 · Đo lô dân cư</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f9f7ee;color:#153734;font:16px/1.55 system-ui,sans-serif}
+main{max-width:1170px;margin:auto;padding:28px clamp(15px,4vw,46px) 55px}
+nav,.tools,footer{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+nav{justify-content:space-between;color:#526d66;font:600 13px ui-monospace,monospace}
+a{color:#145e54;text-underline-offset:4px}
+h1{font-size:clamp(28px,4vw,47px);line-height:1.14;margin:24px 0 12px;letter-spacing:-.03em}
+h2{margin:30px 0 12px;line-height:1.25}
+p{margin:10px 0 18px}
+button{font:inherit;font-size:14px;border:1px solid #719189;border-radius:7px;background:transparent;color:inherit;padding:8px 13px;cursor:pointer}
+button[aria-pressed=true]{background:#154940;border-color:#154940;color:white}
+figure{position:relative;isolation:isolate;margin:14px 0 0;aspect-ratio:1440/940;background:#dde1cf;overflow:hidden;border-radius:10px;--cut:48%}
+figure img{width:100%;position:absolute;inset:0}
+#old{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+figure b{position:absolute;bottom:9%;padding:5px 10px;border-radius:6px;background:#122d33e8;color:white;font-size:clamp(11px,1.3vw,14px);left:10px}
+figure b+b{left:auto;right:10px}
+figure i{pointer-events:none;position:absolute;top:0;bottom:0;left:var(--cut);border-left:2px solid white;filter:drop-shadow(0 0 3px #183528)}
+figure i:after{content:'↔';position:absolute;top:50%;transform:translate(-50%,-50%);border-radius:50%;background:white;padding:4px 9px;color:#16423a;font:700 21px system-ui}
+input{margin:0;position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;touch-action:pan-y}
+figure:focus-within{outline:3px solid #ba5326;outline-offset:3px}
+.tools{margin-top:12px;gap:7px}
+#note{color:#4e665f;margin-bottom:6px}
+.links{display:flex;gap:16px;font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:clamp(12px,1.55vw,16px);font-variant-numeric:tabular-nums}
+td,th{text-align:right;border-bottom:1px solid #ccd7cc;padding:9px 4px}
+th:first-child,td:first-child{text-align:left}
+th{color:#42645c}
+.images{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.images img{display:block;width:100%;aspect-ratio:1.53;object-fit:cover;border-radius:8px;margin:0 0 4px}
+.images a{font-size:14px}
+footer{margin-top:26px;padding-top:15px;border-top:1px solid #c7d4cb;gap:15px;font-size:14px}
+@media(max-width:620px){.images{grid-template-columns:repeat(2,1fr)}button{font-size:13px;padding:6px 8px}figure b{bottom:12%}body{font-size:15px}}
+</style>
+</head>
+<body>
+<main>
+<nav><span>ISLAND 1000 / MEADOW · 06</span><a href="../../../index.html">Mở đảo ↗</a></nav>
+<h1>100 lô đất, mỗi lô 22,5 × 22,5 m</h1>
+<p>Trong game, bật <strong>Đo</strong> để xem 25 ô, mỗi ô 4,5 × 4,5 m. Đường vàng đánh dấu ranh đất, đường xanh là tường và nét cam là mép mái chiếu xuống đất. Chấm trắng đánh dấu điểm neo nhà.</p>
+<div class="tools" id="tabs">
+<button data-view="street" aria-pressed="true">Cùng góc phố</button>
+<button data-view="bounds" aria-pressed="false">Ranh đất</button>
+<button data-view="station" aria-pressed="false">Trạm S03</button>
+<button data-view="fit" aria-pressed="false">Căn vừa lô</button>
+</div>
+<figure>
+<img id="current" alt="Lô mới" src="images/after-street.webp">
+<img id="old" alt="Lô ban đầu" src="images/before-street.webp">
+<b>05.1 · 33,75 m</b><b>06 · 22,5 m</b><i></i>
+<input id="divider" type="range" aria-label="Tỷ lệ ảnh trước khi thu gọn" min="0" max="100" value="48">
+</figure>
+<p id="note" aria-live="polite"></p>
+<div class="links"><a id="linkOld">Mở ảnh trước</a><a id="linkNew">Mở ảnh sau</a></div>
+<h2>Tỷ lệ đo trên mặt đất</h2>
+<table>
+<thead><tr><th>Mốc</th><th>05.1</th><th>06</th></tr></thead>
+<tbody>
+<tr><td>Cạnh lô</td><td>135 đơn vị</td><td>90 đơn vị</td></tr>
+<tr><td>Diện tích</td><td>1.139,0625 m²</td><td>506,25 m²</td></tr>
+<tr><td>Ngang A1 trên cạnh lô</td><td>26,67%</td><td>40%</td></tr>
+<tr><td>Ngang B3 trên cạnh lô</td><td>53,33%</td><td>80%</td></tr>
+<tr><td>1 m ở zoom 2,6×</td><td>11,77 px</td><td>11,77 px</td></tr>
+<tr><td>Ngang A1 ở zoom 2,6×</td><td>105,93 px</td><td>105,93 px</td></tr>
+</tbody>
+</table>
+<p>Mỗi mét bằng 4 đơn vị thế giới. Số pixel là độ dài đoạn thẳng theo trục X sau phép chiếu. Tường A1 vẫn rộng 9 m. Khi đặt hai lô vào hai khung bằng nhau, A1 trông rộng gấp 1,5 lần.</p>
+<h2>Ba mốc kiểm tra</h2>
+<div class="images">
+<a href="images/survey.webp"><img src="images/survey.webp" alt="Lưới và thước A1">A1 · 63 m² · 12,44% đất</a>
+<a href="images/survey-B3.webp"><img src="images/survey-B3.webp" alt="Hai căn ghép">B3 · Hai cửa trên một lô</a>
+<a href="images/survey-C3.webp"><img src="images/survey-C3.webp" alt="Cánh thấp hình chữ L">C3 · 94 m² trệt · 42 m² lầu</a>
+</div>
+<h2>Dãy nhà và giao thông</h2>
+<p>75 lô thuộc 32 dãy liền ranh, 25 lô nằm riêng. Tất cả giữ đường tiếp cận phía +Y. Dự án chuyển 14 đoạn đường nội bộ sang đất ở và vườn chung. Bốn tuyến xe vẫn giữ nguyên đường chạy, bán kính cua và 20 trạm.</p>
+<div class="images">
+<a href="images/plots-district.webp"><img loading="lazy" src="images/plots-district.webp" alt="Khu dân cư">Vườn chung và lối đi</a>
+<a href="images/B3-S14.webp"><img loading="lazy" src="images/B3-S14.webp" alt="Lô 069">B3 cạnh trạm S14</a>
+<a href="images/plots-night.webp"><img loading="lazy" src="images/plots-night.webp" alt="Bản đồ ban đêm">Đèn nhà và trạm</a>
+<a href="images/yellow.webp"><img loading="lazy" src="images/yellow.webp" alt="Xe vàng">Xe trường học · 6,30 m</a>
+<a href="images/electric.webp"><img loading="lazy" src="images/electric.webp" alt="Xe kính">Xe điện · 5,60 m</a>
+<a href="images/corner.webp"><img loading="lazy" src="images/corner.webp" alt="Xe ôm cua">Vào cua</a>
+</div>
+<p>Đã thử 4.500 lần đặt nhà và 3.000 lần mở rộng theo hình học. Kiểm tra trình duyệt dùng Chrome máy tính và giả lập 390 × 844, dữ liệu lưu thử và ảnh trong game. Chưa thử trên điện thoại thật hoặc Safari.</p>
+<footer>
+<a href="images/mobile-survey.webp">Đo trên di động</a>
+<a href="images/mobile-expansion.webp">Mở rộng</a>
+<a href="images/C3-ground.webp">Ghé thăm</a>
+<a href="geometry.json">Bảng đo</a>
+<a href="before.json">Dữ liệu trước</a>
+<a href="after.json">Dữ liệu sau</a>
+<a href="README.md">Chi tiết kiểm thử</a>
+</footer>
+</main>
+<script>
+const byId=id=>document.getElementById(id)
+function choose(button) {
+  const mode=button.dataset.view
+  for(const b of document.querySelectorAll('button'))b.setAttribute('aria-pressed',b===button)
+  byId('linkOld').href=byId('old').src='images/before-'+mode+'.webp'
+  byId('linkNew').href=byId('current').src='images/after-'+mode+'.webp'
+  const detail=mode==='fit'?'Hai cạnh lô cùng dài 611,16 px trên ảnh. Zoom 4× và 6× chỉ dùng để so tỷ lệ chiếm đất.':
+    'Hai ảnh 1.440 × 940 chụp buổi sáng, cùng tâm và zoom '+(mode==='station'?'4,25':'2,6')+'×.'
+  byId('note').textContent='Kéo vạch trắng để so sánh. '+detail
+}
+for (const b of byId('tabs').children)b.onclick=()=>choose(b)
+byId('divider').oninput=e=>document.querySelector('figure').style.setProperty('--cut',e.target.value+'%')
+choose(byId('tabs').firstElementChild)
+</script>
+</body></html>

@@ -102,26 +102,63 @@ function stationLight(g,halo){
   }
 }
 
-function plotMeadow(l){
-  const {pa,pb,id,h:occupied}=l
-  let state=id*3737
-  const r=()=> (state=state*16807%2147483647)/2147483647
-  const at=(x,y,name,k)=>{
-    const u=pa+x-pb-y,v=(pa+pb+x+y)*.53
-    if(!clearStop(u,v) || x<3 || y<3 || x>132 || y>132)return
-    if(occupied && reservedGarden(l,pa+x,pb+y))return
-    const tall=meadowArt.models[name][7]==='green'&&!['hedge','bougainvillea','grass','rock','saltbush'].includes(name)
-    meadowObject(name,u,v,k,tall?32:5,tall?11:4)
+// A walking path, benches and planting occupy the rear and end of each row.
+// Keep their footprints inside the public land, clear of shelters and corners.
+function drawSharedGardens() {
+  const objects=[], connectors=[]
+  for (const [i,[x,y,w,d]] of publicGreens.entries()) {
+    if (!visibleAt(x-y+(w-d)/2,(x+y+(w+d)/2)*slope,(w+d)/2+60)) continue
+    const rear=d===streetPitch-2*streetSetback-plot.sideUnits
+    const garden=w===d
+    const along=rear || garden, length=along?w:d, across=along?d:w
+    const point=(a,b)=>along?[x+a,y+b]:[x+b,y+a]
+    const path=(a,b,l,h)=>{
+      const [u,v]=point(a,b), [dx,dy]=along?[l,h]:[h,l]
+      rect(u,v,dx,dy,'#cdbc99')
+      if(streetsReady() && s>1.15)meadow.pavementTile(c,u,v,dx,dy,1)
+    }
+    const mid=across/2
+    rect(x+1,y+1,w-2,d-2,'#5a773112')
+    const toWalk=streetSetback-12
+    const extension=along?toWalk:(streetPitch-2*streetSetback-plot.sideUnits)/2
+    path(-extension,mid-2.5,length+extension+toWalk,5)
+    if(garden) path(length/2-2.5,-toWalk,5,across+2*toWalk)
+    else if(!rear)connectors.push([x+mid,y-extension,y+d])
+    if(!streetsReady()) continue
+    const add=(a,b,name,k,tall=false)=>{
+      const [u,v]=point(a,b)
+      if(!clearStop(u-v,(u+v)*slope))return
+      objects.push({x:u,y:v,u:u-v,v:(u+v)*slope,k,name,tall})
+    }
+    if(garden){
+      const [a,b]=point(length/2,mid)
+      disk(a-b,(a+b)*slope,25,'#a3927a')
+      disk(a-b,(a+b)*slope,23,'#eadabd')
+      disk(a-b,(a+b)*slope,15,'#87a65d')
+      add(length/2,mid,'jacaranda',.88,true)
+      for(const sign of [-1,1]){
+        add(length/2+sign*6,mid,'planter',.9)
+        add(length/2+sign*15,mid+9,'benchY',1)
+      }
+    }
+    const count=Math.max(1,Math.floor(length/36))
+    for(let j=0;j<count;j++){
+      const a=length*(j+.5)/count
+      if(garden && Math.abs(a-length/2)<13) continue
+      const edge=(j+i)%2 ? 10 : across-10
+      const species=['laurel','jacaranda','fan','elm','lime','flame'][(i+j*5)%6]
+      add(a,edge,species,.72+(i+j)%3*.08,true)
+      add(a+6,edge+2,j%3?'grass':'bougainvillea',.82)
+      if(across>68) add(a,across-edge,'plumeria',.81,true)
+      if(j%3===0) add(a,mid+(edge<mid?6:-6),along?'bench':'benchY',1)
+      else if(across<=68) add(a,across-edge,'saltbush',.81)
+    }
   }
-  const names=pa< -300&&pb>490?['palm','almond','fan','plumeria']:['plumeria','elm','lime','jacaranda','laurel','flame']
-  const spots=[[14,14],[37,10],[115,14],[12,54],[122,64],[116,118],[11,115]]
-  for(const [i,[x,y]] of spots.entries()){
-    const a=x+r()*7,b=y+r()*7,k=.63+r()*.29
-    const j=(id*13+i*5)%names.length
-    if(i<3||!occupied||id%2===0)at(a,b,names[j],k)
-    if(i===3||i===5)at(a+1,b+6,id%3?'hedge':'bougainvillea',.82)
+  for(const t of objects.sort((a,b)=>a.v-b.v)){
+    const margin=t.tall?10:5
+    if(connectors.some(([x,y,b])=>Math.abs(x-t.x)<margin && t.y>=y-margin && t.y<=b+margin))continue
+    meadowObject(t.name,t.u,t.v,t.k,t.tall?32:5,t.tall?11:4)
   }
-  for(let i=0;i<8;i++)at(5+r()*124,5+r()*124,'grass',.68)
 }
 
 function streetSigns(){

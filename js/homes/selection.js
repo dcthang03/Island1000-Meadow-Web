@@ -22,6 +22,7 @@ function selectLot(l) {
   if (job) return el('small',info,'',(h?'Đang mở rộng · ':'Đang xây · ')+homeName(job.target))
   const p=h && plans[h.variant]
   el('small',info,'',h ? homeName(h)+' · '+p.total+' m²' : 'Đất trống')
+  el('small',info,'',plot.cellsPerSide+' × '+plot.cellsPerSide+' ô · '+plot.sideMeters.toLocaleString('vi-VN')+' m mỗi cạnh · '+plot.areaMeters2.toLocaleString('vi-VN')+' m²')
   if (h && !showing && state.migration[l.id]?.approx) el('small',info,'','Chuyển gần đúng · Đã giữ bản cũ')
   enterBtn.hidden = !h || houses.hidden
   action.textContent = showing ? 'Đảo của tôi' : h ? 'Mở rộng' : 'Xây nhà'

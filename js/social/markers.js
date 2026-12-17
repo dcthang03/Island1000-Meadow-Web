@@ -103,6 +103,7 @@ function drawPuffs(objects) {
 function frontage() {
   markers = []
   for (const btn of yardButtons) btn.hidden = true
+  if (surveyOn && !visit) return
   if (visit) {
     if (flight || !openLot || reveal !== 1 || !streamPanel.hidden) return
     const {w, h, oy} = viewportWall();
@@ -120,17 +121,18 @@ function frontage() {
   } else for (let l of plots) {
     if (jobs.has(jobKey(l.id)) || comparison && selected?.id===l.id) continue
     if (l.h && !overview) {
-      const p=plans[l.h.variant], [x,y]=projectHome(l,p.entries[0],p.front+5)
+      const gate=gateCenter(l,plans[l.h.variant].entries[0])
+      const x=gate-(l.pb+plot.sideUnits-7), y=(gate+l.pb+plot.sideUnits-7)*slope
       markers.push({l,x:x-7,y:y-10,kind:'mail'},{l,x:x+7,y:y-6,kind:'wall'})
     }
-    if (!l.h) markers.push({l,x:l.pa-l.pb,y:(l.pa+l.pb+135)*slope-8,kind:'sale'})
+    if (!l.h) markers.push({l,x:l.pa-l.pb,y:(l.pa+l.pb+plot.sideUnits)*slope-8,kind:'sale'})
   }
   markers.sort((a, b) => a.y - b.y)
   c.save()
   for (let {l, x, y, kind} of markers) {
     if (Math.abs(x * s + X) > innerWidth / 2 + 50 || Math.abs(y * s + Y) > innerHeight / 2 + 50) continue
     c.save()
-    const factor = kind === 'sale' ? 1 : visit ? 1.65 / s : .44
+    const factor = kind === 'sale' ? .78 : visit ? 1.65 / s : .44
     c.translate(x, y);
     c.scale(factor, factor);
     x = 0;
@@ -166,8 +168,8 @@ function frontage() {
       fill(-18, -6, 44, 23, '#742222');
       fill(-18, -7, 44, 22, white);
       fill(-17, -6, 42, 20, red)
-      label('Land', 4, -1, 'bold 10', white);
-      label('for sale', 4, 9, 'bold 10', white)
+      label('Lô '+String(l.id).padStart(3,'0'), 4, -1, 'bold 9', white)
+      label('Đất trống', 4, 9, 'bold 8', white)
     } else if (kind === 'mail') {
       shape('#20322165', [-4, 13], [0, 16], [13, 12], [9, 10])
       fill(-2, 1, 4, 13, '#965d36');
@@ -201,7 +203,7 @@ function signAt(u, v) {
   for (let m of markers) {
     if (m.kind !== 'sale' || visit) continue
     const dx = Math.abs(u - m.x), dy = Math.abs(v - m.y)
-    if (dx > (m.kind === 'sale' ? 29 : 22) || dy > 22) continue
+    if (dx > 29*.78 || dy > 22*.78) continue
     let score = dx * dx + dy * dy
     if (score < dist) {
       best = m;

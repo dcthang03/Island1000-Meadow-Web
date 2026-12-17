@@ -1,0 +1,184 @@
+{
+  "lots": 100,
+  "rows": 57,
+  "shared": 43,
+  "parks": 114,
+  "models": 4500,
+  "expansions": 3000,
+  "entrances": 5000,
+  "unchangedTrees": 20225,
+  "relocated": 775,
+  "areas": {
+    "A1": {
+      "w": 9,
+      "d": 7,
+      "area": 63,
+      "widthPercent": 40,
+      "areaPercent": 12.44
+    },
+    "A2": {
+      "w": 12,
+      "d": 7,
+      "area": 84,
+      "widthPercent": 53.33,
+      "areaPercent": 16.59
+    },
+    "A3": {
+      "w": 9,
+      "d": 13,
+      "area": 87,
+      "widthPercent": 40,
+      "areaPercent": 17.19
+    },
+    "B1": {
+      "w": 9,
+      "d": 7,
+      "area": 63,
+      "widthPercent": 40,
+      "areaPercent": 12.44
+    },
+    "B2": {
+      "w": 9,
+      "d": 13,
+      "area": 87,
+      "widthPercent": 40,
+      "areaPercent": 17.19
+    },
+    "B3": {
+      "w": 18,
+      "d": 7,
+      "area": 126,
+      "widthPercent": 80,
+      "areaPercent": 24.89
+    },
+    "C1": {
+      "w": 10,
+      "d": 7,
+      "area": 70,
+      "widthPercent": 44.44,
+      "areaPercent": 13.83
+    },
+    "C2": {
+      "w": 13,
+      "d": 7,
+      "area": 91,
+      "widthPercent": 57.78,
+      "areaPercent": 17.98
+    },
+    "C3": {
+      "w": 10,
+      "d": 13,
+      "area": 94,
+      "widthPercent": 44.44,
+      "areaPercent": 18.57
+    }
+  },
+  "vehicles": {
+    "Y": {
+      "length": 6.3,
+      "width": 1.9,
+      "wheelbase": 3.55,
+      "speed": 8.5
+    },
+    "E": {
+      "length": 5.6,
+      "width": 1.9,
+      "wheelbase": 3.4,
+      "speed": 8.5
+    }
+  },
+  "closures": [
+    [
+      -168,
+      -1176,
+      -168,
+      -1008
+    ],
+    [
+      504,
+      -1176,
+      504,
+      -1008
+    ],
+    [
+      -168,
+      -1008,
+      -168,
+      -840
+    ],
+    [
+      -168,
+      -840,
+      -168,
+      -672
+    ],
+    [
+      -168,
+      -672,
+      -168,
+      -504
+    ],
+    [
+      -840,
+      504,
+      -840,
+      672
+    ],
+    [
+      -504,
+      504,
+      -504,
+      672
+    ],
+    [
+      0,
+      504,
+      0,
+      672
+    ],
+    [
+      504,
+      504,
+      504,
+      672
+    ],
+    [
+      -504,
+      672,
+      -504,
+      840
+    ],
+    [
+      0,
+      672,
+      0,
+      840
+    ],
+    [
+      504,
+      672,
+      504,
+      840
+    ],
+    [
+      504,
+      840,
+      504,
+      1008
+    ],
+    [
+      504,
+      1008,
+      504,
+      1176
+    ]
+  ],
+  "swept": 120118,
+  "migration": {
+    "lots": 46,
+    "work": 1,
+    "repeatedWrites": 0,
+    "backup": true,
+    "quota": true
+  }
+}

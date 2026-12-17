@@ -1,7 +1,7 @@
 export async function review({run,send,js,until,open,size,capture,reports,delay,assert,writeFileSync}) {
   const ready=()=>until('atlasReady && terrainReady && streetsReady() && document.documentElement.dataset.renderer')
   await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]})
-  if (run==='modular-gallery') return gallery({open,js,until,capture,size,assert,writeFileSync})
+  if (run==='modular-gallery') return gallery({open,js,until,capture,size,assert,writeFileSync,reports})
   await open('index.html')
   await ready()
   console.log(await js('[showing,plots.length,painted.length,document.documentElement.dataset.renderer]'))
@@ -171,7 +171,7 @@ export async function review({run,send,js,until,open,size,capture,reports,delay,
   await size(1440,940)
   await js('showcase();normalView();draw()')
   assert(await js(`plots.every(l=>!l.h || plans[l.h.variant].entries.every(e=>
-    stopsOnMap.every(t=>t.y!==l.pb+151.5 || t.e.u>=0 || Math.abs(gateCenter(l,e)-t.x)>=14)))`))
+    stopsOnMap.every(t=>t.y!==l.pb+plot.sideUnits+streetSetback || t.e.u>=0 || Math.abs(gateCenter(l,e)-t.x)>=14)))`))
   await js('gateView();s=3;X=-gateX*s;Y=(-gateX*slope+35)*s;draw()')
   await capture('gate')
   const traffic=await js('transit.fleet.map(bus=>bus.travel)')
@@ -218,8 +218,8 @@ export async function review({run,send,js,until,open,size,capture,reports,delay,
 }
 
 
-async function gallery({open,js,until,capture,size,assert,writeFileSync}) {
-  const out='blender/renders/modular/previews/'
+async function gallery({open,js,until,capture,size,assert,writeFileSync,reports}) {
+  const out=reports.endsWith('/plots/')?reports+'images/':'blender/renders/modular/previews/'
   await size(1500,1530)
   await open('modular-preview.html')
   await until('document.images.length===9 && [...document.images].every(i=>i.naturalWidth)')
@@ -263,7 +263,8 @@ async function gallery({open,js,until,capture,size,assert,writeFileSync}) {
     g.drawImage(home,-52-frame.anchor[0],-148*slope-frame.anchor[1],frame.rect[2]/modular.atlas.density,frame.rect[3]/modular.atlas.density)
     meadow.vehicle(g,{...transit.fleet[0],door:0,p:{x:-48,y:5,u:1,v:0}},4,0,0)
     meadow.world(g,'gate',49,49*slope)
-    const onRoad=sites.filter(([x,y])=>streets.some(([a,b,c,d])=>y+151.5===b&&x>=a&&x+135<=c)).length
+    const onRoad=sites.filter(([x,y])=>[0,plot.halfUnits,plot.sideUnits].every(dx=>
+      streets.some(([a,b,c,d])=>b===d&&y+plot.sideUnits+streetSetback===b&&x+dx>=a&&x+dx<=c))).length
     const props=Object.values(modular.frames).map(f=>{const l=plotAt(1,residence(f.code,f.style));const [a,b]=projectHome(l),[x,y]=projectHome(l,1,0,3.25);return [x-a,Number((b-y+4*slope).toFixed(6))]})
     return {onRoad,ppm:units,props,vehicles:Object.fromEntries(Object.entries(meadowArt.vehicles).map(([k,v])=>[k,[v.length/units,v.width/units,v.height/units]])),image:can.toDataURL('image/webp',.96).split(',')[1]}
   })()`)
@@ -271,5 +272,5 @@ async function gallery({open,js,until,capture,size,assert,writeFileSync}) {
   assert(result.props.length===45 && result.props.every(([a,b])=>a===4 && b===13.78))
   writeFileSync(out+'scale.webp',Buffer.from(result.image,'base64'))
   delete result.image
-  writeFileSync('blender/reports/modular/scale.json',JSON.stringify(result,null,2))
+  writeFileSync(reports+'scale.json',JSON.stringify(result,null,2))
 }

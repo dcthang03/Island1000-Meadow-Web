@@ -1,5 +1,9 @@
 # Island 1000 · Meadow Isle
 
+**Meadow 06 · Lô 5 × 5** · [Ảnh trước và sau](blender/reports/plots/index.html) · [Bảng đo và kiểm thử](blender/reports/plots/README.md)
+
+Mỗi lô rộng 22,5 × 22,5 m, gồm 25 ô cạnh 4,5 m. Phóng to một dãy nhà, bật **Đo** trên thanh công cụ để xem ranh, tường, mái, điểm neo và thước 1 m / 5 m. Chọn một lô để giữ số đo của lô đó. Bật **Đất** nếu chỉ cần xem ranh.
+
 Mở [đảo Meadow](index.html) để chơi hoặc [thư viện tài nguyên](catalog.html) để tìm ảnh, nghe thử nhạc và sao chép đường dẫn. Giữ nguyên cấu trúc thư mục sau khi giải nén. Web chạy bằng HTML, CSS và JavaScript thuần, có sẵn PixiJS 8.6.6.
 
 **Nhà ghép gian 05.1** · [So sánh chín mặt bằng cùng tỷ lệ](modular-preview.html) · [Dựng lại và kiểm thử](blender/MODULAR.md) · [Ảnh và kết quả](blender/reports/modular/README.md)
@@ -63,7 +67,7 @@ Chép MP3 vào `assets/music/`. Trong `data/music.js`, sao chép một mục c�
 
 ## Lưu dữ liệu
 
-- ID lô đất được xác định theo thứ tự trong `data/map.js`. Mỗi nhà có ID mặt bằng và mã phong cách riêng. Giữ nguyên ID lô và ID mô-đun khi cập nhật thư viện.
+- ID lô theo dãy và thứ tự trong `data/map.js`. Giữ nguyên ID lô, ID mô-đun và phong cách khi cập nhật. Nạp `data/modular.js` trước `data/map.js`. Lần đầu đọc bản 05.1, game sao lưu trạng thái rồi đổi điểm neo của cả nhà và công trình đang xây.
 - Nhà, tiến độ, Wall, thư và tùy chọn âm thanh vẫn lưu trong `localStorage` của trình duyệt. Bản hiện tại chưa đồng bộ giữa các thiết bị. Giữ cùng giao thức, tên miền và cổng để trình duyệt tiếp tục đọc dữ liệu cũ. Chuyển từ tệp mở trực tiếp lên web hoặc đổi địa chỉ sẽ tạo vùng lưu riêng.
 - Đường dẫn trong `data/` tính từ thư mục có `index.html`. Đường dẫn trong CSS tính từ tệp CSS đang dùng. Các script dùng chung phạm vi toàn trang và được nạp theo thứ tự `defer`. Khi thêm chức năng, khai báo tệp trước `js/main.js`.
 - Trang tra cứu chỉ phục vụ việc tìm tài nguyên. Muốn giữ riêng trang này, có thể để `catalog.html`, `css/catalog.css`, `data/` và `js/catalog.js` trên máy.

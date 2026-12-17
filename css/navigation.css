@@ -132,6 +132,7 @@ button[aria-pressed=true],#action,#enterBtn {
   }
   nav {
     max-width: calc(100vw - 12px);
+    flex-wrap: nowrap;
     overflow-x: auto;
     scrollbar-width: none;
   }

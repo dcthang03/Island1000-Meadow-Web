@@ -3,7 +3,7 @@ const homeKey = 'Island1000.meadow100.modular.v1'
 const plans = modular.plans, styles = modular.styles
 let plots = [], selected = null, demo = null, showing = false
 let saveBlocked = false, storageNotice = '', seenIsland = false
-const state = {version: 1, lots: {}, work: {}, migration: {}, preserved: {}}
+const state = {version: 1, plotVersion: modular.plot.version, lots: {}, work: {}, migration: {}, preserved: {}}
 const personal = state.lots
 let homes = personal
 
@@ -77,6 +77,15 @@ function migrateHomes() {
   saveIsland()
 }
 
+// 05.1 stores the origin relative to the lot ID, never an absolute map point.
+// Move only known origins. Rebuild neither the family nor an active job.
+function reanchor(h) {
+  const old = modular.plot.previousAnchors[h?.core]
+  if (old && plans[h.variant]?.core===h.core && JSON.stringify(old)===JSON.stringify(h.anchor))
+    return {...h, anchor:[...plans[h.variant].anchor]}
+  return h
+}
+
 function loadIsland() {
   try {
     const raw = localStorage.getItem(homeKey)
@@ -84,16 +93,25 @@ function loadIsland() {
     seenIsland = true
     const saved = JSON.parse(raw)
     if (saved.version !== state.version || !saved.lots || !saved.work) throw Error('schema')
+    const migrate = (saved.plotVersion ?? 1)===1
+    if (!migrate && saved.plotVersion!==state.plotVersion) throw Error('plot schema')
     state.preserved = saved.preserved || {}
     state.migration = saved.migration || {}
-    for (const [id, h] of Object.entries(saved.lots)) {
+    for (const [id, original] of Object.entries(saved.lots)) {
+      const h=migrate?reanchor(original):original
       if (validHome(h)) personal[id] = h
-      else state.preserved['lot-' + id] = h
+      else state.preserved['lot-' + id] = original
     }
-    for (const [id, j] of Object.entries(saved.work)) {
+    for (const [id, original] of Object.entries(saved.work)) {
+      const j=migrate?{...original,target:reanchor(original?.target)}:original
       const migrated = j?.migrated === true && !personal[id] && state.migration[id]?.variant === j.target?.variant
       if (Number.isFinite(j?.start) && validHome(j.target) && (migrated || allowedBuild(personal[id], j.target))) state.work[id] = j
-      else state.preserved['work-' + id] = j
+      else state.preserved['work-' + id] = original
+    }
+    if (migrate) {
+      const backup=homeKey+'.before-plots-06'
+      if (localStorage.getItem(backup)===null) localStorage.setItem(backup,raw)
+      saveIsland()
     }
   } catch {
     saveBlocked = true

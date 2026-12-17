@@ -25,8 +25,8 @@ function pick(px, py) {
   if (puff) {
     if (overview) {
       normalView();
-      X = puff.l.b - puff.l.a;
-      Y = -(puff.l.pa + puff.l.pb + 135) * slope;
+      X = puff.l.pb - puff.l.pa;
+      Y = -(puff.l.pa + puff.l.pb + plot.sideUnits) * slope;
       constrain()
     }selectLot(puff.l);
     startVisit();
@@ -40,14 +40,8 @@ function pick(px, py) {
     render();
     return
   }
-  let u = (px - innerWidth / 2 - X) / s, v = (py - innerHeight / 2 - Y) / (.53 * s), x = (v + u) / 2, y = (v - u) / 2
-  const sign = houses.hidden ? null : signAt(u, v * .53)
-  if (sign) {
-    sound('tap')
-    selectLot(sign.l)
-    return
-  }
-  const target = hitHome(u,v*slope) || plots.find(l => x >= l.pa && x <= l.pa + 135 && y >= l.pb && y <= l.pb + 135)
+  let u = (px - innerWidth / 2 - X) / s, v = (py - innerHeight / 2 - Y) / (slope * s), x = (v + u) / 2, y = (v - u) / 2
+  const target = parcelAt(x,y) || (!houses.hidden && signAt(u,v*slope)?.l) || hitHome(u,v*slope)
   if (target) sound(homes[target.id] != null ? 'house' : 'tap')
   selectLot(target)
 }

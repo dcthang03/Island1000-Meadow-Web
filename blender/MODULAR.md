@@ -1,5 +1,7 @@
 # Meadow 05.1 · Nhà ghép gian
 
+**Cập nhật 06** · [Bố trí đất, kiểm thử và ảnh](reports/plots/README.md). Hàm `plot_spec()` trong `scripts/modular_plans.py` lấy mét mỗi đơn vị từ camera C. Trình biên dịch tính điểm neo chung theo hình bao của cả nhóm. Dữ liệu mặt bằng vẫn là 05.1, phiên bản lô là 2. Mỗi lô gồm 5 × 5 ô cạnh 18 đơn vị. Giữ lệnh biên dịch và đóng gói như bên dưới.
+
 [Chơi](../index.html) · [So sánh](../modular-preview.html) · [Kết quả và ảnh](reports/modular/README.md) · [Nguồn Blender](models/modular/) · [Manifest](modular-manifest.json)
 
 ## Sản xuất tại thư mục gốc

@@ -9,7 +9,7 @@ const projectHome = (l, x=0, y=0, z=0) => [
 
 function plotAt(id, h) {
   const [pa,pb] = sites[id-1]
-  const [dx,dy] = h?.anchor || [67.5,67.5]
+  const [dx,dy] = h?.anchor || [plot.halfUnits,plot.halfUnits]
   return {id, pa, pb, a: pa+dx, b: pb+dy, h}
 }
 
@@ -36,41 +36,90 @@ function model(l, focused = false) {
   else c.drawImage(sheet, ...f.rect, ...target)
 }
 
-function gateCenter(l,x) {
-  const entry=l.a+x*units
-  // The front boundary of every lot runs along a horizontal street.
-  // Reserve the entire shelter and its boarding area, even on the empty lot.
-  const stop=stopsOnMap.find(t=>t.y===l.pb+151.5 && t.e.u<0 && Math.abs(t.x-entry)<14)
-  if (!stop) return entry
-  return stop.x+(entry<stop.x?-16:16)
+// Ground selection uses half-open rectangles. A roof projected across a fence
+// must never capture a tap on the neighbouring yard.
+function parcelAt(x,y) {
+  return plots.find(l=>x>=l.pa && x<l.pa+plot.sideUnits && y>=l.pb && y<l.pb+plot.sideUnits)
+}
+
+function gateCenter(l,door) {
+  const x=l.a+door*units
+  const stop=stopsOnMap.find(t=>t.y===l.pb+plot.sideUnits+streetSetback && t.e.u<0 && Math.abs(t.x-x)<20)
+  if (!stop) return x
+  const options=[stop.x-20,stop.x+20].filter(g=>g>=l.pa+6 && g<=l.pa+plot.sideUnits-6)
+  return options.sort((a,b)=>Math.abs(a-x)-Math.abs(b-x))[0]
+}
+
+function approaches(l) {
+  if (!l.h) return []
+  const p=plans[l.h.variant], edge=l.pb+plot.sideUnits
+  return p.entries.map(door=>{
+    const x=l.a+door*units, y=l.b+p.front*units
+    const gate=gateCenter(l,door), turn=edge-13
+    // Last strip connects to the existing pavement, outside the private boundary.
+    return {door,x,gate,tiles:[[x-3,y,6,turn-y],
+      [Math.min(x,gate)-3,turn,6+Math.abs(gate-x),6],
+      [gate-3,turn+6,6,edge-turn-6+streetSetback-12]]}
+  })
 }
 
 function drawApproach(l) {
-  const p=plans[l.h.variant]
-  function pave(x,y,w,d) {
-    rect(x,y,w,d,'#cabc99')
-    if (streetsReady()) meadow.pavementTile(c,x,y,w,d,1)
-  }
-  for (const x of p.entries) {
-    const start=l.a+x*units-3, end=gateCenter(l,x)-3
-    const y=l.b+p.front*units
-    pave(start,y,6,l.pb+118-y)
-    pave(Math.min(start,end),l.pb+118,6+Math.abs(end-start),6)
-    pave(end,l.pb+124,6,16)
-    for (const dx of [-.66,5.94]) {
-      box(end+dx,l.pb+131,.7,.7,4.6*2*slope,'#aa8a64')
-      box(end+dx-.1,l.pb+130.9,.9,.9,.4,'#fce6bb',4.6*2*slope)
+  const edge=l.pb+plot.sideUnits
+  for (const {gate,tiles} of approaches(l)) {
+    for (const [x,y,w,d] of tiles) {
+      rect(x,y,w,d,'#cabc99')
+      if (streetsReady()) meadow.pavementTile(c,x,y,w,d,1)
+    }
+    for (const dx of [-3.9,3]) {
+      box(gate+dx,edge-1.4,.9,.9,4.6*2*slope,'#aa8a64')
+      box(gate+dx-.1,edge-1.5,1.1,1.1,.4,'#fce6bb',4.6*2*slope)
     }
   }
 }
 
-function reservedGarden(l,x,y) {
-  const p = plans[l.h.variant]
-  const tx=(x-l.a)/units, ty=(y-l.b)/units
-  return p.blocks.some(({rect:[a,b,w,d]}) => tx>a-2.6 && tx<a+w+2.6 && ty>b-2.6 && ty<b+d+2.6)
-    || p.entries.some(a=> (Math.abs(tx-a)<2.6 && ty>=p.front) ||
-      y>=l.pb+109 && Math.abs(x-gateCenter(l,a))<12)
-    || (p.extra && p.extra[1]===7 && tx>=4 && tx<9 && ty>=7 && ty<15)
+function drawFence(l) {
+  const w=plot.sideUnits, x=l.pa, y=l.pb
+  // Low stone footing with timber rails. The two posts stay inside the lot.
+  rect(x,y,w,.6,'#82694f88')
+  rect(x,y,.55,w,'#6c613d99')
+  rect(x+w-.55,y,.55,w,'#6c613d99')
+  if (!l.h) return
+  let start=x
+  for (const end of [...approaches(l).map(a=>a.gate-3.9),x+w]) {
+    if(end>start) {
+      box(start,y+w-1.16,end-start,.52,1.1,'#c9b393')
+      box(start,y+w-1.08,end-start,.32,.47,'#916a49',1.96)
+      const n=Math.ceil((end-start)/10)
+      for(let i=0;i<=n;i++)
+        box(start+(end-start-.6)*i/n,y+w-1.25,.6,.7,2.7,'#ad8564')
+    }
+    start=end+7.8
+  }
+}
+
+// Physical envelopes, independent of sprite bounds and transparent padding.
+function roofParts(p) {
+  const main=p.roof
+  const parts=p.floors.at(-1).parts.map(([x,y,w,d])=>
+    [x-main.overhang,y-main.overhang,w+2*main.overhang,d+2*main.overhang])
+  if(main.low) {
+    const {x,wall,overlap,end}=main.low
+    parts.push([x,-overlap,wall-x,end+2*overlap])
+  }
+  return parts
+}
+
+function gardenReservations(l) {
+  if (!l.h) return []
+  const p=plans[l.h.variant]
+  const areas=roofParts(p)
+  for(const x of p.entries) areas.push([x-1.3,p.front,2.6,2])
+  if(p.extra?.[1]===7) areas.push([4,8.1,3.2,4.9])
+  else if(p.core==='C1') areas.push([.04,7,3.89,1.5])
+  const rects=areas.map(([x,y,w,d])=>[l.a+x*units,l.b+y*units,w*units,d*units])
+  for(const {gate,tiles} of approaches(l))
+    rects.push(...tiles,[gate-8,l.pb+plot.sideUnits-10,16,10])
+  return rects
 }
 
 const masks = new Map()

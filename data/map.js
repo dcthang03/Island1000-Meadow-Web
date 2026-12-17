@@ -1,110 +1,59 @@
-// ID lô = số thứ tự dòng trong danh sách, bắt đầu từ 1.
-// Chỉnh tọa độ [x, y] tại chỗ để giữ liên kết đến nhà và Wall đã lưu.
-const sites = [
-  [-319.5, -1159.5],
-  [-151.5, -1159.5],
-  [16.5, -1159.5],
-  [184.5, -1159.5],
-  [352.5, -1159.5],
-  [520.5, -1159.5],
-  [-487.5, -991.5],
-  [-319.5, -991.5],
-  [-151.5, -991.5],
-  [16.5, -991.5],
-  [184.5, -991.5],
-  [352.5, -991.5],
-  [520.5, -991.5],
-  [-487.5, -823.5],
-  [-319.5, -823.5],
-  [-151.5, -823.5],
-  [16.5, -823.5],
-  [184.5, -823.5],
-  [352.5, -823.5],
-  [520.5, -823.5],
-  [-487.5, -655.5],
-  [-319.5, -655.5],
-  [-151.5, -655.5],
-  [16.5, -655.5],
-  [184.5, -655.5],
-  [352.5, -655.5],
-  [520.5, -655.5],
-  [1024.5, -655.5],
-  [1192.5, -655.5],
-  [-823.5, -487.5],
-  [520.5, -487.5],
-  [688.5, -487.5],
-  [856.5, -487.5],
-  [1024.5, -487.5],
-  [1192.5, -487.5],
-  [-991.5, -319.5],
-  [-823.5, -319.5],
-  [-655.5, -319.5],
-  [520.5, -319.5],
-  [688.5, -319.5],
-  [856.5, -319.5],
-  [1024.5, -319.5],
-  [-991.5, -151.5],
-  [-823.5, -151.5],
-  [-655.5, -151.5],
-  [520.5, -151.5],
-  [688.5, -151.5],
-  [856.5, -151.5],
-  [-1159.5, 16.5],
-  [-991.5, 16.5],
-  [-823.5, 16.5],
-  [-655.5, 16.5],
-  [520.5, 16.5],
-  [688.5, 16.5],
-  [856.5, 16.5],
-  [-1159.5, 184.5],
-  [-991.5, 184.5],
-  [-823.5, 184.5],
-  [-655.5, 184.5],
-  [520.5, 184.5],
-  [688.5, 184.5],
-  [856.5, 184.5],
-  [-1159.5, 352.5],
-  [-991.5, 352.5],
-  [-823.5, 352.5],
-  [-655.5, 352.5],
-  [688.5, 352.5],
-  [-1159.5, 520.5],
-  [-991.5, 520.5],
-  [-823.5, 520.5],
-  [-655.5, 520.5],
-  [-487.5, 520.5],
-  [-319.5, 520.5],
-  [-151.5, 520.5],
-  [16.5, 520.5],
-  [184.5, 520.5],
-  [352.5, 520.5],
-  [520.5, 520.5],
-  [688.5, 520.5],
-  [-823.5, 688.5],
-  [-655.5, 688.5],
-  [-487.5, 688.5],
-  [-319.5, 688.5],
-  [-151.5, 688.5],
-  [16.5, 688.5],
-  [184.5, 688.5],
-  [352.5, 688.5],
-  [520.5, 688.5],
-  [688.5, 688.5],
-  [-151.5, 856.5],
-  [16.5, 856.5],
-  [184.5, 856.5],
-  [352.5, 856.5],
-  [520.5, 856.5],
-  [688.5, 856.5],
-  [-151.5, 1024.5],
-  [16.5, 1024.5],
-  [184.5, 1024.5],
-  [352.5, 1024.5],
-  [520.5, 1024.5]
-];
+// One strip per residential street frontage. Columns are street blocks, never house cells.
+// [west, north, first ID, groups]. 1 = corner, 2 or 3 = contiguous homes on two blocks,
+// 0 = a public garden on one block. All entries face +Y. A missing street is not a gap.
+const plot = modular.plot
+const streetPitch = 168, streetSetback = 16.5
+const residentialStrips = [
+  [-336,-1176,1, [2,2,2]],
+  [-504,-1008,7, [1,2,3,0,1]],
+  [-504, -840,14,[1,2,3,0,1]],
+  [-504, -672,21,[1,2,3,0,1]],
+  [1008, -672,28,[2]],
+  [-840, -504,30,[1]],
+  [ 504, -504,31,[1,2,2]],
+  [-1008,-336,36,[3,0]],
+  [ 504, -336,39,[1,2,1]],
+  [-1008,-168,43,[3,0]],
+  [ 504, -168,46,[0,3]],
+  [-1176,   0,49,[1,3,0]],
+  [ 504,    0,53,[1,2]],
+  [-1176, 168,56,[1,3,0]],
+  [ 504,  168,60,[1,2]],
+  [-1176, 336,63,[1,3,0]],
+  [ 672,  336,67,[1]],
+  [-1176, 504,68,[1,2,2,1,3,0,2,1]],
+  [-840,  672,80,[1,2,1,3,0,2,1]],
+  [-168,  840,90,[1,2,2,1]],
+  [-168, 1008,96,[1,2,2]]
+]
+const sites=[], housingRows=[], publicGreens=[], gardenSeams=new Set()
+for (const [west,north,first,groups] of residentialStrips) {
+  let x=west
+  const front=north+streetPitch-streetSetback, back=front-plot.sideUnits
+  if (sites.length+1!==first) throw Error('Unexpected lot ID '+first)
+  for (const count of groups) {
+    const width=streetPitch*(count>1?2:1)
+    const left=x+streetSetback, right=x+width-streetSetback
+    const space=right-left-count*plot.sideUnits
+    if (space<0) throw Error('Narrow block at '+x+','+north)
+    if (count>1) gardenSeams.add([x+streetPitch,north,x+streetPitch,north+streetPitch].join())
+    if (!count) publicGreens.push([left,north+streetSetback,right-left,front-north-streetSetback])
+    else {
+      // Offset corner homes to leave a single shared garden, facing the same pavement.
+      const pad=space<40?space/2:(sites.length%2?space-5:5)
+      const start=left+pad, end=start+count*plot.sideUnits
+      housingRows.push({first:sites.length+1,count,start,back,front})
+      for(let i=0;i<count;i++) sites.push([start+i*plot.sideUnits,back])
+      publicGreens.push([left,north+streetSetback,right-left,back-north-streetSetback])
+      if (pad>=30) publicGreens.push([left,back,pad,plot.sideUnits])
+      if (right-end>=30) publicGreens.push([end,back,right-end,plot.sideUnits])
+    }
+    x+=width
+  }
+}
 
 // Mỗi đoạn đường có hai đầu [x1, y1, x2, y2]. Đường quanh khu trung tâm nằm ở cuối.
-const streets = [
+const originalStreets = [
   [-336, -1176, -168, -1176],
   [-336, -1176, -336, -1008],
   [-336, -1008, -168, -1008],
@@ -338,7 +287,10 @@ const streets = [
 ];
 
 for(const j of [-252,252]){
- for(const start of [-252,0])streets.push([j,start,j,start+252],[start,j,start+252,j])
+ for(const start of [-252,0])originalStreets.push([j,start,j,start+252],[start,j,start+252,j])
  const i=j<0?-504:252
- streets.push([i,0,i+252,0],[0,i,0,i+252])
+ originalStreets.push([i,0,i+252,0],[0,i,0,i+252])
 }
+
+// Rebuild junction masks, paving and poles from the same set of surviving edges.
+const streets = originalStreets.filter(edge=>!gardenSeams.has(edge.join()))

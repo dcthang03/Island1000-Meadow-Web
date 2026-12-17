@@ -120,9 +120,11 @@ function footprint(m,scale) {
   ctx.restore()
 }
 
-// Use actual lot positions and a deterministic exhibition layout with one of each model.
+// Historical 75-model exhibition, isolated from the modular map and its saved lots.
+const exhibitionSites = residentialStrips.flatMap(([x,y,,groups]) =>
+  Array.from({length:groups.reduce((a,b)=>a+b,0)},(_,i)=>[x+streetSetback+i*streetPitch,y+streetSetback]))
 function district() {
-  const lots = sites.slice().sort(([x,y],[u,v]) => Math.hypot(x+67,y+67)-Math.hypot(u+67,v+67))
+  const lots = exhibitionSites.slice().sort(([x,y],[u,v]) => Math.hypot(x+67,y+67)-Math.hypot(u+67,v+67))
   let i = 0
   return artLibrary.map(m => {
     if (m.n) {
@@ -141,7 +143,7 @@ function mapBase() {
   if (im.naturalWidth) ctx.drawImage(im,-2800,-1650,5600,3100)
   if(useMeadowStreets){
     cityKit??=makeMeadowKit(repaint)
-    cityRoutes??=createTransit(streets,transitPlan,meadowArt.vehicles)
+    cityRoutes??=createTransit(originalStreets,transitPlan,meadowArt.vehicles)
     cityKit.lanes(ctx,cityRoutes,()=>true)
     for(const stop of cityRoutes.stops.values())cityKit.shelter(ctx,stop)
     for(const bus of cityRoutes.fleet)cityKit.vehicle(ctx,bus,1,night?2:0,0)
@@ -153,7 +155,7 @@ function mapBase() {
     if (width===1.5) ctx.setLineDash([6,7])
     ctx.strokeStyle = color
     ctx.beginPath()
-    for (const [x,y,a,b] of streets) {
+    for (const [x,y,a,b] of originalStreets) {
       ctx.moveTo(x-y,(x+y)*.53)
       ctx.lineTo(a-b,(a+b)*.53)
     }

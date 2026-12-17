@@ -10,8 +10,11 @@ import assert from 'node:assert/strict'
 const version=JSON.parse(readFileSync('blender/config/architectural_realism_v1.json','utf8')).art_version
 const streetRun=process.argv[2]?.startsWith('streets-')
 const modularRun=process.argv[2]?.startsWith('modular')
-const output='blender/renders/'+(modularRun?'modular':streetRun?'streets':version)+'/previews/'
-const reports='blender/reports/'+(modularRun?'modular':streetRun?'streets':version)+'/'
+const lotsRun=process.argv[2]?.startsWith('lots-')
+const plotReport=lotsRun || process.env.MEADOW_REVIEW==='06'
+const suite=plotReport?'plots':modularRun?'modular':streetRun?'streets':version
+const reports='blender/reports/'+suite+'/'
+const output=plotReport?reports+'images/':'blender/renders/'+suite+'/previews/'
 const config=JSON.parse(readFileSync('blender/config/production.json','utf8'))
 const library=JSON.parse(readFileSync('blender/reports/'+version+'/assets.json','utf8'))
 const legacy=JSON.parse(readFileSync('blender/reports/assets.json','utf8'))
@@ -100,8 +103,8 @@ try {
   }
   await size(1440,940)
   const run=process.argv[2]?.replace(/^streets-/,'')
-  if (modularRun) {
-    const tests=await import('./review_modular.mjs')
+  if (modularRun || lotsRun) {
+    const tests=await import(lotsRun?'./review_plots.mjs':'./review_modular.mjs')
     await tests.review({run,send,js,until,open,size,capture,reports,delay,assert,writeFileSync})
   }
   if(run==='baseline' && streetRun && readFileSync('index.html','utf8').includes('data/transit.js'))throw Error('The before-streets baseline is archived. Use streets-result.')

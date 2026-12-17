@@ -1,8 +1,8 @@
 import {readFileSync,writeFileSync} from 'node:fs'
 import vm from 'node:vm'
 import assert from 'node:assert/strict'
-const [sim,plan,roads,sites]=vm.runInNewContext(['data/map','data/transit','data/streets-art','js/world/transit']
-  .map(f=>readFileSync(f+'.js','utf8')).join('\n')+';[createTransit(streets,transitPlan,meadowArt.vehicles),transitPlan,streets,sites]')
+const [sim,plan,roads,sites,plot]=vm.runInNewContext(['data/modular','data/map','data/transit','data/streets-art','js/world/transit']
+  .map(f=>readFileSync(f+'.js','utf8')).join('\n')+';[createTransit(streets,transitPlan,meadowArt.vehicles),transitPlan,streets,sites,plot]')
 const {fleet,routes,stops,graph,at}=sim
 assert.equal(fleet.length,8)
 assert.equal(stops.size,20)
@@ -12,7 +12,7 @@ for(const stop of stops.values()){
   const {e,x,y}=stop
   for(let t=-10;t<=10;t+=1)for(const off of [10.5,15.9]){
     const a=x+t*e.u-e.v*off,b=y+t*e.v+e.u*off
-    assert(!sites.some(([u,v])=>a>=u&&a<=u+135&&b>=v&&b<=v+135),stop.id+' intrudes on lot')
+    assert(!sites.some(([u,v])=>a>=u&&a<u+plot.sideUnits&&b>=v&&b<v+plot.sideUnits),stop.id+' intrudes on lot')
   }
   stats.stations.push([stop.id,...stop.lines,x-e.v*13.3,y+e.u*13.3])
 }
@@ -105,7 +105,7 @@ for(const b of fleet){
 console.log(stats.opens,stats.closes,stats.overlaps,stats.stalls,stats.offRoad,stats.examples)
 assert.equal(stats.overlaps+stats.stalls+stats.offRoad,0)
 // Identical travelled distances under different frame clocks. A stalled tab advances by at most .25 s.
-const sample=hz=>vm.runInNewContext(['data/map','data/transit','data/streets-art','js/world/transit']
+const sample=hz=>vm.runInNewContext(['data/modular','data/map','data/transit','data/streets-art','js/world/transit']
   .map(f=>readFileSync(f+'.js','utf8')).join('\n')+
   ';const m=createTransit(streets,transitPlan,meadowArt.vehicles);for(let i=0;i<60*hz;i++)m.advance(1/hz);m.advance(pause);JSON.stringify(m.fleet.map(b=>[b.d,b.state,b.door]))',{hz,pause:hz===60?.25:360})
 for(const hz of [24,30,144])assert.equal(sample(hz),sample(60))

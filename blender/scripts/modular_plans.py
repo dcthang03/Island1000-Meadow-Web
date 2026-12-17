@@ -9,6 +9,17 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT/'config/modular_houses.json'
 STYLES = dict(nang='Nắng', bien='Biển', thong='Thông', dao='Đào', trang='Trăng')
 STEP = 3.25
+M_PER_UNIT = json.loads((ROOT/'config/architectural_realism_v1.json').read_text(encoding='utf8'))['camera']['mPerUnit']
+
+
+def plot_spec():
+    cells, metres = 5, 4.5
+    side = cells*metres
+    return dict(version=2, cellsPerSide=cells, cellMeters=metres, sideMeters=side,
+                areaMeters2=side**2, cellUnits=metres/M_PER_UNIT, sideUnits=side/M_PER_UNIT,
+                halfUnits=side/(2*M_PER_UNIT), previousAnchors={'A1':[43,46],'B1':[36,46],'C1':[46,46]})
+
+
 NAMES = {
     'A1': ('Nhà trệt', 'Phòng ngủ đôi, hiên và bếp mở'),
     'A2': ('Nối ngang', 'Phòng làm việc và kho'),
@@ -264,7 +275,7 @@ def make(code):
                 floors=floors,total=sum(f['area'] for f in floors),
                 beds=sum(tag in ('single','double') for f in floors for tag,*_ in f['furniture']),
                 entries=[h['at'] for w in floors[0]['walls'] for h in w['holes'] if h['kind']=='entry'],
-                anchor=[46 if C else 36 if B else 43,46],front=7,roof=roof(code))
+                front=7,roof=roof(code))
 
 
 def overlap(a,b):
@@ -387,12 +398,27 @@ def walk(f,code,traces=False):
 
 def compile_plans():
     plans = {code:make(code) for code in NAMES}
+    plot = plot_spec()
+    # Centre the union of all possible additions. Never recenter a single variant.
+    for base in (p for p in plans.values() if p['next']):
+        family = [base]+[plans[k] for k in base['next']]
+        parts = [b['rect'] for p in family for b in p['blocks']]
+        anchor = [plot['halfUnits']-(min(r[i] for r in parts)+max(r[i]+r[i+2] for r in parts))/(2*M_PER_UNIT)
+                  for i in range(2)]
+        for p in family:
+            p['anchor'] = anchor
+            low = p['roof']['low']
+            points = list(p['roof']['outline'])
+            if low:
+                points.extend([(low['x'],-low['overlap']),(low['wall'],low['end']+low['overlap'])])
+            for door in p['entries']:
+                points.extend([(door+dx,p['front']+2) for dx in (-1.2,1.2)])
+            for point in points:
+                assert all(1 <= anchor[i]*M_PER_UNIT + point[i] <= plot['sideMeters']-1 for i in range(2))
     for p,expected in zip(plans.values(),[[63],[84],[87],[63,63],[87,87],[126,126],[70,42],[91,42],[94,42]]):
         base = plans[p['core']]
         assert p['entries'][0]==base['entries'][0] and p['anchor']==base['anchor']
         assert p['total']==sum(expected)
-        for x,y in p['roof']['outline']:
-            assert 8<=p['anchor'][0]+x*4<=127 and 8<=p['anchor'][1]+y*4<=127
         if p['id']=='B3':
             assert len(p['entries'])==2 and sum(p['entries'])==18
         if p['core']=='C1':
@@ -439,7 +465,7 @@ def compile_plans():
             assert low['high']+.32<min(3.25+h['sill'] for w in p['floors'][1]['walls'] if w['side']=='W' for h in w['holes'])
             assert p['floors'][1]==base['floors'][1]
         print(p['id'],expected,'OK')
-    return dict(version='05.1',units='m',rect='x,y,width,depth',slab=.2,storey=STEP,
+    return dict(version='05.1',plot=plot,units='m',rect='x,y,width,depth',slab=.2,storey=STEP,
                 styles=STYLES,plans=plans)
 
 

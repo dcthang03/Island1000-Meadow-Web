@@ -323,30 +323,59 @@ function parterre() {
   }
 }
 
-function plotGarden(l) {
-  const {pa,pb,id} = l
-  if (!visibleAt(pa - pb, (pa + pb + 135) * .53, 174)) return
-  if(meadow){if(streetsReady())plotMeadow(l);return}
-  let n = id * 3737
-  function r() {
-    return (n = n * 16807 % 2147483647) / 2147483647
+// Deterministic candidates per lot. Keep every unblocked tree in place on expansion.
+const plantCache = new Map()
+function lotPlants(l) {
+  const key=l.id+'-'+(l.h?.variant||'empty')
+  if(plantCache.has(key)) return plantCache.get(key)
+  const p=l.h && plans[l.h.variant], w=plot.sideUnits
+  const occupied=gardenReservations(l)
+  let state=l.id*3737
+  const rand=()=> (state=state*16807%2147483647)/2147483647
+  const names=l.pa< -300&&l.pb>490?['palm','almond','fan','plumeria']:['plumeria','elm','lime','jacaranda','laurel','flame']
+  const seeds=p?.extra ? lotPlants(plotAt(l.id,residence(p.core,l.h.style))) :
+    [[.1,.095],[.5,.095],[.9,.095],[.12,.39],[.85,.52],[.14,.83],[.85,.83]].map(([a,b],i)=>{
+      const name=i<4?names[(l.id*13+i*5)%names.length]:['saltbush','bougainvillea','hedge'][i-4]
+      const tall=i<4, jitter=tall?.8:3
+      return {i,x:l.pa+w*a+rand()*jitter,y:l.pb+w*b+rand()*jitter,name,k:tall?.63+rand()*.29:.82,r:tall?8:4}
+    })
+  const kept=[], displaced=[]
+  function free(x,y,r) {
+    // Tall crowns in the foreground cannot sit behind the façade layer.
+    if (p && r>4 && (y>l.b+units*4 || (x>l.a && y>l.b)))return false
+    if(x<l.pa+r || x>l.pa+w-r || y<l.pb+r || y>l.pb+w-r || !clearStop(x-y,(x+y)*slope))return false
+    return !occupied.some(([a,b,d,h])=>x>a-r && x<a+d+r && y>b-r && y<b+h+r)
   }
-  const bunch = []
-  function row(a, b, num, width, h) {
-    for (let j = 0; j < num; j++) {
-      let x = pa + a + width * r(), y = pb + b + width * r(), k = h * (.7 + r() * .52)
-      if (l.h && reservedGarden(l,x,y)) continue
-      bunch.push([x - y, (x + y) * .53, k, Math.floor(r() * 6)])
+  for (const t of seeds) {
+    if(free(t.x,t.y,t.r))kept.push(t)
+    else displaced.push(t)
+  }
+  for (const t of displaced) {
+    const margin=t.r+1
+    for(let j=0;j<64;j++){
+      const reserve=t.r>4 && j<2
+      const x=l.pa+(reserve?(j?.7:.3)*w+.4:margin+rand()*(w-2*margin))
+      const y=l.pb+(reserve?w*.095+.3:margin+rand()*(w-2*margin))
+      if(!free(x,y,t.r))continue
+      if(kept.some(o=>Math.hypot(o.x-x,o.y-y)<o.r+t.r+1))continue
+      kept.push({...t,x,y})
+      break
     }
   }
+  kept.sort((a,b)=>a.x+a.y-b.x-b.y)
+  plantCache.set(key,kept)
+  return kept
+}
 
-  row(2, 3, id % 3 + 3, 21, 1.04)
-  row(105, 2, id % 4 + 1, 19, .8)
-  row(2, 104, 1 + id % 2, 20, .7)
-  if (id % 3 === 1) row(4, 52, 3, 19, .68)
-  if (l.h) row(110, 106, 2, 18, .64)
-  for (let [u, v, k, j] of bunch.sort((a, b) => a[1] - b[1])) {
-    cast(u, v, 39 * k, 13 * k);
-    piece(j * 54 + 1, 2, 52, 49, u - 27 * k, v - 46 * k, k)
+function plotGarden(l) {
+  if (!visibleAt(l.pa-l.pb,(l.pa+l.pb+plot.sideUnits)*slope,plot.sideUnits+65)) return
+  if(meadow && !streetsReady())return
+  for (const {x,y,k,i,name} of lotPlants(l)) {
+    const u=x-y,v=(x+y)*slope
+    if(meadow) meadowObject(name,u,v,k,i<4?32:5,i<4?11:4)
+    else if(i<4) {
+      cast(u,v,39*k,13*k)
+      piece((l.id+i)%6*54+1,2,52,49,u-27*k,v-46*k,k)
+    }
   }
 }

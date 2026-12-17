@@ -6,7 +6,7 @@
   <title>Island 1000 · Thương cảng Meadow</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/navigation.css">
+  <link rel="stylesheet" href="css/navigation.css?v=06">
   <link rel="stylesheet" href="css/harbor.css">
   <link rel="stylesheet" href="css/wall.css">
   <link rel="stylesheet" href="css/radio.css">
@@ -15,13 +15,13 @@
   <script defer src="vendor/pixi-8.6.6.min.js"></script>
   <script defer src="data/settings.js"></script>
   <script defer src="data/world.js"></script>
-  <script defer src="data/map.js"></script>
+  <script defer src="data/modular.js?v=06"></script>
+  <script defer src="data/map.js?v=06"></script>
   <script defer src="data/water.js"></script>
   <script defer src="data/landmarks.js"></script>
   <script defer src="data/architecture.js?v=architectural_realism_v1"></script>
   <script defer src="data/houses.js?v=architectural_realism_v1"></script>
   <link rel="stylesheet" href="css/modular.css">
-  <script defer src="data/modular.js"></script>
   <script defer src="data/streets-art.js"></script>
   <script defer src="data/transit.js"></script>
   <script defer src="data/coast.js"></script>
@@ -30,30 +30,31 @@
   <script defer src="js/core/geometry.js"></script>
   <script defer src="js/render/sprites.js?v=architectural_realism_v1"></script>
   <script defer src="js/world/landmarks.js"></script>
-  <script defer src="js/world/gardens.js?v=meadow04"></script>
+  <script defer src="js/world/gardens.js?v=06"></script>
   <script defer src="js/world/harbor.js"></script>
   <script defer src="js/world/terrain.js?v=meadow04"></script>
   <script defer src="js/render/lighting.js?v=meadow04"></script>
-  <script defer src="js/homes/plots.js"></script>
-  <script defer src="js/homes/exterior.js"></script>
+  <script defer src="js/homes/plots.js?v=06"></script>
+  <script defer src="js/homes/exterior.js?v=06"></script>
+  <script defer src="js/homes/survey.js?v=06"></script>
   <script defer src="js/homes/drawing.js"></script>
   <script defer src="js/homes/interior.js"></script>
   <script defer src="js/homes/construction.js"></script>
   <script defer src="js/homes/visit.js"></script>
-  <script defer src="js/homes/selection.js"></script>
+  <script defer src="js/homes/selection.js?v=06"></script>
   <script defer src="js/social/wall.js"></script>
-  <script defer src="js/social/mail.js"></script>
-  <script defer src="js/social/markers.js"></script>
+  <script defer src="js/social/mail.js?v=06"></script>
+  <script defer src="js/social/markers.js?v=06"></script>
   <script defer src="js/audio/effects.js"></script>
   <script defer src="js/audio/radio.js"></script>
   <script defer src="js/world/transit.js"></script>
   <script defer src="js/world/streets.js"></script>
-  <script defer src="js/world/meadow.js"></script>
+  <script defer src="js/world/meadow.js?v=06"></script>
   <script defer src="js/world/traffic.js?v=meadow04"></script>
-  <script defer src="js/render/scene.js?v=meadow04"></script>
+  <script defer src="js/render/scene.js?v=06"></script>
   <script defer src="js/core/camera.js?v=meadow04"></script>
-  <script defer src="js/core/controls.js?v=meadow04"></script>
-  <script defer src="js/core/actions.js"></script>
+  <script defer src="js/core/controls.js?v=06"></script>
+  <script defer src="js/core/actions.js?v=06"></script>
   <script defer src="js/main.js?v=meadow04"></script>
 </head>
 <body>
@@ -73,6 +74,7 @@
     <button aria-label="Âm thanh" aria-pressed="true" data-action="switchSound">🔊</button>
     <button id="tour" data-action="showcase">Khu mẫu</button>
     <button aria-pressed="false" data-action="showLots">Đất</button>
+    <button aria-pressed="false" data-action="survey" title="Lưới 5 × 5, thước, ranh, tường, mái và điểm neo">Đo</button>
     <button data-action="exportTerrain">Nền ↓</button>
     <button data-action="exportHomes">Nhà ↓</button>
   </nav>
@@ -111,7 +113,7 @@
     <button id="gateJump" data-action="gateView" title="Cổng đảo" aria-label="Cổng đảo"><svg width="19" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M2 21h20M4 21V8h16v13M2 8l10-5 10 5H2ZM9 21v-6a3 3 0 0 1 6 0v6"/></svg></button>
     <button id="portJump" data-action="harborView" title="Thương cảng Meadow" aria-label="Thương cảng Meadow"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="3"/><path d="M12 8v14M6 11h12M2 14c0 4 5 8 10 8s10-4 10-8m-20 0 3.5 2M22 14l-3.5 2"/></svg></button>
   </aside>
-  <footer id="hint">Bấm biển Land for sale để xây nhà
+  <footer id="hint">Chọn lô đất trống để xây nhà
   </footer>
   <section id="panel" hidden>
     <header>

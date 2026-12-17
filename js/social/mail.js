@@ -12,7 +12,7 @@ function channel(name) {
   }
   channelName = name
   const wall = name === 'wall'
-  socialTitle.textContent = 'Lô #' + currentPlot.id + ' · ' + (homes[currentPlot.id] == null ? 'Land for sale' : homeName(currentPlot.h))
+  socialTitle.textContent = 'Lô #' + currentPlot.id + ' · ' + (homes[currentPlot.id] == null ? 'Đất trống' : homeName(currentPlot.h))
   mailTab.setAttribute('aria-pressed', !wall);
   wallTab.setAttribute('aria-pressed', wall)
   note.placeholder = wall ? 'Viết lên Wall của lô đất…' : 'Để lại thư cho lô đất này…'

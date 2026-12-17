@@ -73,27 +73,31 @@ function draw() {
   }
   lookout();
   commons();
-  if(streetsReady())streetside()
-  else if(!meadow) lamps()
+  drawSharedGardens()
+  const side=plot.sideUnits
   for (const [pa, pb] of sites) {
     const id = plots.length + 1
     const active = !visit && selected?.id === id && !selected.kind
     const l = plotAt(id, active && comparison ? comparison.view : homes[id])
     plots.push(l)
-    plotGarden(jobs.has(jobKey(id)) ? plotAt(id,jobs.get(jobKey(id)).target) : l)
-    if (!comparison && (active || showSites)) rect(pa,pb,135,135,active ? '#ffce77aa' : '#ffefa729')
+    if (!comparison && (active || showSites)) rect(pa,pb,side,side,active ? '#ffce77aa' : '#ffefa729')
+    if (visibleAt(pa-pb,(pa+pb+side)*slope,side+10)) drawFence(l)
     if (l.h) {
       objects.push(l)
-      if (visibleAt(pa-pb,(pa+pb+135)*.53,210)) {
+      if (visibleAt(pa-pb,(pa+pb+side)*slope,210)) {
         if (!houses.hidden) homeShade(l)
         drawApproach(l)
       }
     }
-    if (showSites || active) for (let q of [0, 134]) {
-      rect(pa + q, pb, 1, 135, '#ffefb2');
-      rect(pa, pb + q, 135, 1, '#ffefb2')
+    plotGarden(jobs.has(jobKey(id)) ? plotAt(id,jobs.get(jobKey(id)).target) : l)
+    if (showSites || active) for (let q of [0, side-1]) {
+      rect(pa + q, pb, 1, side, '#ffefb2');
+      rect(pa, pb + q, side, 1, '#ffefb2')
     }
   }
+  // Fence rails and garden paths are behind the shelters at the kerb.
+  if(streetsReady())streetside()
+  else if(!meadow) lamps()
   commercialQuay()
   if(streetsReady())shoreTrees()
   if (!fleet.length) populate(edges)
@@ -124,5 +128,6 @@ function draw() {
   }
   frontage()
   drawPuffs(objects)
+  if (surveyOn && !visit && monumentID<0) drawSurvey()
   document.getElementById("bootNotice").hidden = true
 }

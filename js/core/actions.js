@@ -21,6 +21,11 @@ const actionsByName = {
     this.setAttribute('aria-pressed', showSites);
     render()
   },
+  survey() {
+    surveyOn=!surveyOn
+    this.setAttribute('aria-pressed',surveyOn)
+    render()
+  },
   exportTerrain() {
     saveLayer(ground)
   },
