@@ -1,0 +1,3344 @@
+{
+ "id": "villa",
+ "variant": "B",
+ "sourceHash": "5644306a28e10540636cb6f052af5d5bacb75d87a2b217176463a4b15c88bde9",
+ "seconds": 11.216,
+ "settings": {
+  "camera": [
+   197.3375701904297,
+   -197.3375701904297,
+   144.3375701904297,
+   0.9553166031837463,
+   0.0,
+   0.7853981852531433,
+   158.3919219970703,
+   0.0,
+   0.18567413091659546
+  ],
+  "lens": "ORTHO",
+  "resolution": [
+   1792,
+   1708,
+   10.0,
+   10.000499725341797
+  ],
+  "sun": [
+   4.400000095367432,
+   0.13962633907794952,
+   1.0,
+   0.8399999737739563,
+   0.6600000262260437,
+   0.5142108798027039,
+   -1.1984226944150578e-08,
+   -1.1975220441818237
+  ],
+  "world": [
+   0.7200000286102295,
+   0.8399999737739563,
+   1.0,
+   1.0,
+   0.8600000143051147
+  ],
+  "cycles": [
+   48,
+   100004,
+   5,
+   3,
+   true,
+   0.02500000037252903
+  ],
+  "color": [
+   "AgX",
+   "AgX - Medium High Contrast",
+   0.11999999731779099
+  ],
+  "materialNodes": {
+   "Ashlar": 7,
+   "Bark": 7,
+   "Boxwood": 7,
+   "Brass": 2,
+   "Brick0": 7,
+   "Bronze": 2,
+   "Chalk": 7,
+   "Cypress": 2,
+   "Earth": 2,
+   "Fruit": 2,
+   "Glazing": 7,
+   "Grass": 7,
+   "Iron": 2,
+   "Ivory": 7,
+   "Jasmine": 2,
+   "Lagoon": 7,
+   "Lantern": 2,
+   "Laurel": 2,
+   "Lavender": 2,
+   "Leaf": 2,
+   "Limewash": 7,
+   "Mint": 2,
+   "Oak": 7,
+   "Olive": 2,
+   "Paver0": 7,
+   "Paver1": 7,
+   "Paver2": 7,
+   "Paver3": 7,
+   "Paver4": 7,
+   "Paver5": 7,
+   "Peach": 2,
+   "Quiet glass": 2,
+   "Render": 7,
+   "Rose": 2,
+   "Sage": 7,
+   "Sandstone": 7,
+   "Shadow": 2,
+   "Skylight": 7,
+   "Spring": 2,
+   "Teal": 7,
+   "Terracotta": 2,
+   "Tile0": 7,
+   "Tile1": 7,
+   "Tile2": 7,
+   "Tile3": 7,
+   "Tile4": 7,
+   "Tile5": 7,
+   "Travertine": 7,
+   "Walnut": 7,
+   "Waterline": 2,
+   "Zinc": 2
+  },
+  "aoNodes": 0,
+  "aoFastGI": false,
+  "scale": 0.25
+ },
+ "output": [
+  1792,
+  1568
+ ],
+ "alpha": [
+  63,
+  459,
+  1729,
+  1535
+ ],
+ "meanDeltaVsApproved": [
+  1.0613312568330904,
+  1.1047640875546647,
+  1.1118374037673104,
+  0.060791371515123906
+ ],
+ "pngHash": "ee02c6c841d02e984439329a30384dbada0732dc6dd6a80b59e2f21b7018fdfa",
+ "meshes": {
+  "Meadow": {
+   "group": "Ground and boundary",
+   "part": "Meadow",
+   "vertices": 8,
+   "sampleSpan": [
+    104.0,
+    104.0,
+    0.37
+   ],
+   "span": [
+    104.0,
+    104.0,
+    0.37
+   ],
+   "bevel": 0.085,
+   "coords": "a67e63f1bf265e24e2b2d4d10edf7f777b963ba8d9c8b953b207692c81e659c0"
+  },
+  "Gatepost": {
+   "group": "Ground and boundary",
+   "part": "Gatepost",
+   "vertices": 16,
+   "sampleSpan": [
+    1.62,
+    1.620003,
+    3.42
+   ],
+   "span": [
+    10.52,
+    1.620003,
+    3.42
+   ],
+   "bevel": 0.09,
+   "coords": "f6a04599bffb36e30f9d586e58d9500d0345fc56d58079a296186f22c22222f7"
+  },
+  "Capstone": {
+   "group": "Ground and boundary",
+   "part": "Capstone",
+   "vertices": 16,
+   "sampleSpan": [
+    1.945999,
+    1.945999,
+    0.4
+   ],
+   "span": [
+    10.845999,
+    1.945999,
+    0.4
+   ],
+   "bevel": 0.0648,
+   "coords": "8e46c17b2d182967a87e21a027a6f9d6e1bfa4e6094d91d436c031e4edabae1d"
+  },
+  "Lantern foot": {
+   "group": "Ground and boundary",
+   "part": "Lantern foot",
+   "vertices": 24,
+   "sampleSpan": [
+    0.965925,
+    0.965927,
+    0.2
+   ],
+   "span": [
+    9.865926,
+    0.965927,
+    0.2
+   ],
+   "bevel": 0,
+   "coords": "04f5fe22b5ba77a229be9863f2f6ea3fdf0117984fd6b31164cd7038721a8a79"
+  },
+  "Opaline lamp": {
+   "group": "Ground and boundary",
+   "part": "Opaline lamp",
+   "vertices": 24,
+   "sampleSpan": [
+    1.0432,
+    1.043198,
+    1.0
+   ],
+   "span": [
+    9.9432,
+    1.043198,
+    1.0
+   ],
+   "bevel": 0,
+   "coords": "676f6fbc220211c8e60be2eb1b997a3838de030e0a7fdb8b5d469e44c740e335"
+  },
+  "Lamp cage": {
+   "group": "Ground and boundary",
+   "part": "Lamp cage",
+   "vertices": 240,
+   "sampleSpan": [
+    0.228008,
+    0.098709,
+    1.012741
+   ],
+   "span": [
+    10.098007,
+    1.050865,
+    1.012876
+   ],
+   "bevel": 0,
+   "coords": "fb97d5f783fd6839bf7cb95d9713651b043f97c61b19a739e86d5d7ad1a15dc0"
+  },
+  "Lantern cap": {
+   "group": "Ground and boundary",
+   "part": "Lantern cap",
+   "vertices": 24,
+   "sampleSpan": [
+    1.332977,
+    1.332977,
+    0.51
+   ],
+   "span": [
+    10.232977,
+    1.332977,
+    0.51
+   ],
+   "bevel": 0,
+   "coords": "30a00297c12e2bb096be833cf08d352c25f5db46111556e666722dbb77a67c06"
+  },
+  "Lantern finial": {
+   "group": "Ground and boundary",
+   "part": "Lantern finial",
+   "vertices": 84,
+   "sampleSpan": [
+    0.127598,
+    0.067085,
+    0.028647
+   ],
+   "span": [
+    9.128253,
+    0.217079,
+    0.3
+   ],
+   "bevel": 0,
+   "coords": "4418bb0c883feef9521fb76d890e65e43d693c5a61b613e9d6a55180884a1950"
+  },
+  "Garden wall": {
+   "group": "Ground and boundary",
+   "part": "Garden wall",
+   "vertices": 24,
+   "sampleSpan": [
+    6.3,
+    0.760002,
+    0.68
+   ],
+   "span": [
+    101.510002,
+    101.720001,
+    0.68
+   ],
+   "bevel": 0.09,
+   "coords": "88074d01993df1162975cb760d8e1d6d84819b56209fd0ac4d701f50eead5e44"
+  },
+  "Coping": {
+   "group": "Ground and boundary",
+   "part": "Coping",
+   "vertices": 24,
+   "sampleSpan": [
+    6.3,
+    0.91581,
+    0.1886
+   ],
+   "span": [
+    101.587898,
+    101.797905,
+    0.1886
+   ],
+   "bevel": 0.0324,
+   "coords": "726bd75fc5f52da056f574dd844c026db37be69653915e29f709fe77ca36f2f3"
+  },
+  "Fence pier": {
+   "group": "Ground and boundary",
+   "part": "Fence pier",
+   "vertices": 168,
+   "sampleSpan": [
+    1.16,
+    1.159996,
+    2.52
+   ],
+   "span": [
+    102.290001,
+    102.5,
+    2.52
+   ],
+   "bevel": 0.065,
+   "coords": "d444fce871247bc40f11a272b81131784b467279bc0c5901e7f0c467b8d74806"
+  },
+  "Capstone.001": {
+   "group": "Ground and boundary",
+   "part": "Capstone",
+   "vertices": 168,
+   "sampleSpan": [
+    1.4595,
+    1.459503,
+    0.35
+   ],
+   "span": [
+    102.5895,
+    102.7995,
+    0.35
+   ],
+   "bevel": 0.05265,
+   "coords": "08e6d6126f85a30432b5c274296fae80e9d6c9b47bbf12ef0c90f6f8409ffec5"
+  },
+  "Wrought rail": {
+   "group": "Ground and boundary",
+   "part": "Wrought rail",
+   "vertices": 72,
+   "sampleSpan": [
+    6.52,
+    0.1782,
+    0.1539
+   ],
+   "span": [
+    101.329102,
+    101.539101,
+    1.1639
+   ],
+   "bevel": 0.02835,
+   "coords": "a545a25a7a4f1877d073928f0290e819a5e24d1edfc4b05e7c91a265d1aae46e"
+  },
+  "Iron baluster": {
+   "group": "Ground and boundary",
+   "part": "Iron baluster",
+   "vertices": 2336,
+   "sampleSpan": [
+    0.14742,
+    0.147423,
+    1.35
+   ],
+   "span": [
+    101.277428,
+    101.487419,
+    1.35
+   ],
+   "bevel": 0,
+   "coords": "de8b3650b0218f61060e010bfb15f4ab8e978a21d3364dc4d74e6130ce90be1b"
+  },
+  "Gilt finial": {
+   "group": "Ground and boundary",
+   "part": "Gilt finial",
+   "vertices": 2100,
+   "sampleSpan": [
+    0.142463,
+    0.074905,
+    0.035294
+   ],
+   "span": [
+    101.378616,
+    101.588615,
+    0.3696
+   ],
+   "bevel": 0,
+   "coords": "f03d055f23b2109fd052b3527f710bd98e77971fa7f0f25633c2b572d8e2cf58"
+  },
+  "Clipped shrub": {
+   "group": "Ground and boundary",
+   "part": "Clipped shrub",
+   "vertices": 2914,
+   "sampleSpan": [
+    1.11375,
+    0.7425,
+    0.219507
+   ],
+   "span": [
+    96.925003,
+    92.925003,
+    3.443393
+   ],
+   "bevel": 0,
+   "coords": "bf175853bf3aea2fcc3ae72aaaa3c681fe043b6ec29ff4b80ff2d9c01818d13a"
+  },
+  "Folded foliage": {
+   "group": "Ground and boundary",
+   "part": "Folded foliage",
+   "vertices": 45675,
+   "sampleSpan": [
+    1.928764,
+    0.377447,
+    0.603471
+   ],
+   "span": [
+    103.561302,
+    103.599579,
+    3.759898
+   ],
+   "bevel": 0,
+   "coords": "af9307308a9326de5d1a840d4b20959a18b2cef7d94cb1aaa220f13156b1d7ac"
+  },
+  "Footing": {
+   "group": "Masonry and cornices",
+   "part": "Footing",
+   "vertices": 16,
+   "sampleSpan": [
+    73.649994,
+    37.650002,
+    1.65
+   ],
+   "span": [
+    73.649994,
+    73.649994,
+    1.65
+   ],
+   "bevel": 0.1,
+   "coords": "dd94479dfd630b90c3592c6bacbc34d5c486b9cd8284d0f865beba41dc56d289"
+  },
+  "Water table": {
+   "group": "Masonry and cornices",
+   "part": "Water table",
+   "vertices": 16,
+   "sampleSpan": [
+    73.728149,
+    37.836147,
+    0.3936
+   ],
+   "span": [
+    73.78965,
+    73.837646,
+    0.3936
+   ],
+   "bevel": 0.0567,
+   "coords": "13112e395381e1e06e27f70dfedf08f40d6263229c3fc46245a4ef21f1c430f3"
+  },
+  "Floor slab": {
+   "group": "Masonry and cornices",
+   "part": "Floor slab",
+   "vertices": 24,
+   "sampleSpan": [
+    72.399994,
+    36.400002,
+    0.35
+   ],
+   "span": [
+    72.399994,
+    72.399994,
+    13.450001
+   ],
+   "bevel": 0,
+   "coords": "23387f11c4f5a872a940957bb004324833e9ecaa9568cef05527ebb144157737"
+  },
+  "Wall leaf": {
+   "group": "Masonry and cornices",
+   "part": "Wall leaf",
+   "vertices": 64,
+   "sampleSpan": [
+    73.0,
+    1.0,
+    26.200001
+   ],
+   "span": [
+    73.0,
+    73.0,
+    26.200001
+   ],
+   "bevel": 0.035,
+   "coords": "c5929ea23e17135280f9bc2f49f4994553ba0c91aeb27618fa8e4dbf4478cc13"
+  },
+  "Entablature": {
+   "group": "Masonry and cornices",
+   "part": "Entablature",
+   "vertices": 72,
+   "sampleSpan": [
+    73.459198,
+    37.459198,
+    0.2132
+   ],
+   "span": [
+    74.3284,
+    74.3284,
+    14.067599
+   ],
+   "bevel": 0.0405,
+   "coords": "c2acc0094d9c876eb20ab16c5ded093c298986a03c883193ad4f5a6407130680"
+  },
+  "Corner pilaster": {
+   "group": "Masonry and cornices",
+   "part": "Corner pilaster",
+   "vertices": 64,
+   "sampleSpan": [
+    0.7225,
+    0.7225,
+    26.200001
+   ],
+   "span": [
+    73.722504,
+    73.722504,
+    26.200001
+   ],
+   "bevel": 0.05265,
+   "coords": "be278be9fc073dbc710eb0f02a618a0bfc9e48cf182bf6e75e62e6ec2e562368"
+  },
+  "Roof decking": {
+   "group": "Roof and rainwater",
+   "part": "Roof decking",
+   "vertices": 64,
+   "sampleSpan": [
+    76.100006,
+    20.009998,
+    11.15
+   ],
+   "span": [
+    76.100006,
+    76.100006,
+    24.25
+   ],
+   "bevel": 0,
+   "coords": "85b78ab502d5d237af0291b084200ad0ddd45067425a41ba5175565afdd4d639"
+  },
+  "Pantiles": {
+   "group": "Roof and rainwater",
+   "part": "Pantiles",
+   "vertices": 27952,
+   "sampleSpan": [
+    1.319409,
+    1.319408,
+    0.752235
+   ],
+   "span": [
+    76.100006,
+    76.100006,
+    23.799999
+   ],
+   "bevel": 0,
+   "coords": "6ed2847458c48d06a18750e2ee0006343be0c6e80cd9c737a52eebf3617c096e"
+  },
+  "Terracotta rolls": {
+   "group": "Roof and rainwater",
+   "part": "Terracotta rolls",
+   "vertices": 60336,
+   "sampleSpan": [
+    0.425228,
+    0.732883,
+    0.578968
+   ],
+   "span": [
+    76.2733,
+    76.270432,
+    24.014717
+   ],
+   "bevel": 0,
+   "coords": "3608e96a0ea32a30146c32b28c9debc4dd20cc0191012c54d3fdc978bef2c718"
+  },
+  "Timber fascia": {
+   "group": "Roof and rainwater",
+   "part": "Timber fascia",
+   "vertices": 64,
+   "sampleSpan": [
+    76.100006,
+    0.416,
+    0.584
+   ],
+   "span": [
+    76.515999,
+    76.515999,
+    13.684
+   ],
+   "bevel": 0.0486,
+   "coords": "51bfc8c82a116f21938a9e52204d72e0b53ec56a4af4c1ed78e112bc83bd8a31"
+  },
+  "Half round gutter": {
+   "group": "Roof and rainwater",
+   "part": "Half round gutter",
+   "vertices": 192,
+   "sampleSpan": [
+    76.100006,
+    0.373814,
+    0.373814
+   ],
+   "span": [
+    77.253815,
+    77.253815,
+    13.473813
+   ],
+   "bevel": 0,
+   "coords": "844decb07cca13137bd3effebc325b06f0cdf8e53d2bd49aa695d2014dc61a2c"
+  },
+  "Eave corbel": {
+   "group": "Roof and rainwater",
+   "part": "Eave corbel",
+   "vertices": 1536,
+   "sampleSpan": [
+    0.296,
+    1.650002,
+    0.352001
+   ],
+   "span": [
+    76.25,
+    76.25,
+    13.452002
+   ],
+   "bevel": 0.0486,
+   "coords": "66a71d522e505e721b42e0eeca6a98a1efb6269c62289d262b9cf803cbdc8106"
+  },
+  "Ridge caps": {
+   "group": "Roof and rainwater",
+   "part": "Ridge caps",
+   "vertices": 4272,
+   "sampleSpan": [
+    1.705252,
+    1.702311,
+    1.311285
+   ],
+   "span": [
+    76.708862,
+    76.710556,
+    24.481155
+   ],
+   "bevel": 0,
+   "coords": "4c552e604e62f8d5ae1db2c4c9bf7dc973cd1fb85a0b0e6cd2cc05eee0f7db6c"
+  },
+  "Downpipe": {
+   "group": "Roof and rainwater",
+   "part": "Downpipe",
+   "vertices": 40,
+   "sampleSpan": [
+    0.343719,
+    0.343719,
+    25.949999
+   ],
+   "span": [
+    41.343719,
+    36.343719,
+    25.950001
+   ],
+   "bevel": 0,
+   "coords": "75c968449e2c6ea6b7b0af5e7628416c20290f9f86a147190c07fccc5b6ababe"
+  },
+  "Swan neck": {
+   "group": "Roof and rainwater",
+   "part": "Swan neck",
+   "vertices": 40,
+   "sampleSpan": [
+    1.569168,
+    0.351074,
+    1.364342
+   ],
+   "span": [
+    42.569172,
+    36.351074,
+    14.464342
+   ],
+   "bevel": 0,
+   "coords": "ce12c6e502db5962d11cfcb0e5a74807c8a3f503a34322cb1543e5d59ff76c6c"
+  },
+  "Pipe collar": {
+   "group": "Roof and rainwater",
+   "part": "Pipe collar",
+   "vertices": 140,
+   "sampleSpan": [
+    0.46402,
+    0.46402,
+    0.24
+   ],
+   "span": [
+    41.46402,
+    36.46402,
+    24.24
+   ],
+   "bevel": 0,
+   "coords": "3d2a3bb9dec81cf6c8723797c40fe456efc3c5cbd83b2bfafaf59d82bba35c43"
+  },
+  "Stack": {
+   "group": "Roof and rainwater",
+   "part": "Stack",
+   "vertices": 8,
+   "sampleSpan": [
+    3.25,
+    3.0,
+    9.999998
+   ],
+   "span": [
+    3.25,
+    3.0,
+    9.999998
+   ],
+   "bevel": 0.09,
+   "coords": "bfbca2cd90f65f262a0e28e6e7c82a5d31a5467f92f0aef26fa97dc5d0b55a64"
+  },
+  "Stack cornice": {
+   "group": "Roof and rainwater",
+   "part": "Stack cornice",
+   "vertices": 24,
+   "sampleSpan": [
+    3.515759,
+    3.222778,
+    0.368999
+   ],
+   "span": [
+    3.906399,
+    3.613422,
+    1.948997
+   ],
+   "bevel": 0.0567,
+   "coords": "6b1b7aec78dc653723886447e5abbb58a0efa07a1d83e082e87e17d4f115c4e0"
+  },
+  "Flue pot": {
+   "group": "Roof and rainwater",
+   "part": "Flue pot",
+   "vertices": 96,
+   "sampleSpan": [
+    1.200001,
+    1.200001,
+    1.899998
+   ],
+   "span": [
+    2.84,
+    1.200001,
+    1.899998
+   ],
+   "bevel": 0,
+   "coords": "524aa222c36bff4b2cb630fcd3bf039d6b617a419fef69f153198337f99f2119"
+  },
+  "Flue rim": {
+   "group": "Roof and rainwater",
+   "part": "Flue rim",
+   "vertices": 96,
+   "sampleSpan": [
+    1.377998,
+    1.377998,
+    0.389999
+   ],
+   "span": [
+    3.017998,
+    1.377998,
+    0.389999
+   ],
+   "bevel": 0,
+   "coords": "873faaae8de744b5d12a134c9a7139f73be07350eb5668d4737de504b8aff8bc"
+  },
+  "Flue shadow": {
+   "group": "Roof and rainwater",
+   "part": "Flue shadow",
+   "vertices": 96,
+   "sampleSpan": [
+    0.98,
+    0.98,
+    0.029999
+   ],
+   "span": [
+    2.619999,
+    0.98,
+    0.029999
+   ],
+   "bevel": 0,
+   "coords": "9e31e8cf24962258716c0de33a488ddd24fabdf9dbfe72388980a93151da1aff"
+  },
+  "Reveal shadow": {
+   "group": "Villa Marina | private rooms",
+   "part": "Reveal shadow",
+   "vertices": 88,
+   "sampleSpan": [
+    4.974,
+    0.240002,
+    6.405001
+   ],
+   "span": [
+    69.283997,
+    0.240002,
+    20.795
+   ],
+   "bevel": 0,
+   "coords": "322ec7634e60e7ac38f4682f503d00b806dc15712f83ff5a135e243822397957"
+  },
+  "Lower glazing": {
+   "group": "Villa Marina | private rooms",
+   "part": "Lower glazing",
+   "vertices": 88,
+   "sampleSpan": [
+    4.75,
+    0.079998,
+    4.54755
+   ],
+   "span": [
+    69.059998,
+    0.079998,
+    18.93755
+   ],
+   "bevel": 0,
+   "coords": "0c68bf3ba9c3b9a4bac5550416ce9502f1b400c1972d1e65cb0e326826680a9e"
+  },
+  "Clerestory": {
+   "group": "Villa Marina | private rooms",
+   "part": "Clerestory",
+   "vertices": 88,
+   "sampleSpan": [
+    4.75,
+    0.079998,
+    1.85745
+   ],
+   "span": [
+    69.059998,
+    0.079998,
+    16.1161
+   ],
+   "bevel": 0,
+   "coords": "750ab82d6494ae38c8947d4d6a2cdc6c73c55905072cbe2b2bb6988a00df685a"
+  },
+  "Stone jamb": {
+   "group": "Villa Marina | private rooms",
+   "part": "Stone jamb",
+   "vertices": 176,
+   "sampleSpan": [
+    0.415999,
+    0.645,
+    6.605001
+   ],
+   "span": [
+    69.912003,
+    0.645,
+    20.995001
+   ],
+   "bevel": 0.04455,
+   "coords": "c850d886533da49c8af6b17a8d8eb0e2459291eda1f675a0bb4dfcd28d192d72"
+  },
+  "Window stile": {
+   "group": "Villa Marina | private rooms",
+   "part": "Window stile",
+   "vertices": 176,
+   "sampleSpan": [
+    0.176,
+    0.261002,
+    6.405001
+   ],
+   "span": [
+    69.108002,
+    0.261002,
+    20.795
+   ],
+   "bevel": 0.02025,
+   "coords": "daf7a41f4bddccde7d0f67c881b00869b7d679e7fca8864f3a6f176dece8ee19"
+  },
+  "Hinged shutter": {
+   "group": "Villa Marina | private rooms",
+   "part": "Hinged shutter",
+   "vertices": 128,
+   "sampleSpan": [
+    1.82,
+    0.34,
+    6.405001
+   ],
+   "span": [
+    73.524994,
+    0.34,
+    6.405001
+   ],
+   "bevel": 0.05,
+   "coords": "5a76527dccfe0c5b2da6292fb0ce280581e26e2b4669ae5dc544a5036958dfe1"
+  },
+  "Louvre": {
+   "group": "Villa Marina | private rooms",
+   "part": "Louvre",
+   "vertices": 2048,
+   "sampleSpan": [
+    1.4,
+    0.170998,
+    0.208
+   ],
+   "span": [
+    73.104996,
+    0.170998,
+    5.757999
+   ],
+   "bevel": 0.02835,
+   "coords": "ecdd84f95b27e468dd7fd439ed528a5c9acdf2787276c6992e600312e67b7247"
+  },
+  "Shutter pintle": {
+   "group": "Villa Marina | private rooms",
+   "part": "Shutter pintle",
+   "vertices": 256,
+   "sampleSpan": [
+    0.56,
+    0.120003,
+    0.130001
+   ],
+   "span": [
+    70.964996,
+    0.120003,
+    5.475
+   ],
+   "bevel": 0,
+   "coords": "435bee685f01ba85aadc0287f50a4908830cb00706d0d57a38774ece4aa0c21a"
+  },
+  "Sash rail": {
+   "group": "Villa Marina | private rooms",
+   "part": "Sash rail",
+   "vertices": 352,
+   "sampleSpan": [
+    4.75,
+    0.189602,
+    0.134298
+   ],
+   "span": [
+    69.059998,
+    0.189602,
+    20.929298
+   ],
+   "bevel": 0.01782,
+   "coords": "f79e73e82febfaefd2634458274af19e78a9b3ead3f00d5351b2d6121242ab8e"
+  },
+  "Mullion": {
+   "group": "Villa Marina | private rooms",
+   "part": "Mullion",
+   "vertices": 88,
+   "sampleSpan": [
+    0.1817,
+    0.197498,
+    6.405001
+   ],
+   "span": [
+    64.056702,
+    0.197498,
+    20.795
+   ],
+   "bevel": 0.0162,
+   "coords": "ad84afe8e85988a8cbbc53219ae98aadb93b7fea422805f877bb232c8c4a5d3d"
+  },
+  "Drip sill": {
+   "group": "Villa Marina | private rooms",
+   "part": "Drip sill",
+   "vertices": 88,
+   "sampleSpan": [
+    6.220801,
+    1.201504,
+    0.352001
+   ],
+   "span": [
+    70.518616,
+    1.201504,
+    14.742
+   ],
+   "bevel": 0.0648,
+   "coords": "4283bb5e4c24c26c2ab013037bfc7e36ae6f92b379b1b63a0504ceac85dc6f82"
+  },
+  "Fanlight": {
+   "group": "Villa Marina | private rooms",
+   "part": "Fanlight",
+   "vertices": 600,
+   "sampleSpan": [
+    4.75,
+    0.130001,
+    2.375
+   ],
+   "span": [
+    69.059998,
+    0.299999,
+    16.700001
+   ],
+   "bevel": 0,
+   "coords": "42945e6356ddbee53072f19f2534999572c0b52bc803b314e035d1c87ea88884"
+  },
+  "Arch voussoirs": {
+   "group": "Villa Marina | private rooms",
+   "part": "Arch voussoirs",
+   "vertices": 1920,
+   "sampleSpan": [
+    0.469239,
+    0.671501,
+    0.440363
+   ],
+   "span": [
+    69.940002,
+    0.849998,
+    17.139999
+   ],
+   "bevel": 0.02025,
+   "coords": "a7f68d0d60ded797c9fe1f1d50befec1e2f24ddf942a601fe7a58e8c8235a3f1"
+  },
+  "Keystone": {
+   "group": "Villa Marina | private rooms",
+   "part": "Keystone",
+   "vertices": 96,
+   "sampleSpan": [
+    0.82,
+    0.779003,
+    0.8036
+   ],
+   "span": [
+    64.695007,
+    0.951199,
+    14.731999
+   ],
+   "bevel": 0.0324,
+   "coords": "b98dcc3a94a5a4f693827b8ca259433c8fb3a213a28b48f3a32b693e5655be22"
+  },
+  "Radial muntin": {
+   "group": "Villa Marina | private rooms",
+   "part": "Radial muntin",
+   "vertices": 1100,
+   "sampleSpan": [
+    2.128437,
+    0.140034,
+    1.311565
+   ],
+   "span": [
+    68.436966,
+    0.14201,
+    16.642033
+   ],
+   "bevel": 0,
+   "coords": "d582fc2042d4f81a4d506efd6114361fac403936675fd25927fb76e4dd07d459"
+  },
+  "Flower box": {
+   "group": "Villa Marina | private rooms",
+   "part": "Flower box",
+   "vertices": 24,
+   "sampleSpan": [
+    5.57,
+    1.309998,
+    1.0
+   ],
+   "span": [
+    60.320004,
+    1.309998,
+    1.0
+   ],
+   "bevel": 0.08,
+   "coords": "13b04d03491edcb112378b064e420e248866f59dc814d55d5665f18e0f02291c"
+  },
+  "Rim": {
+   "group": "Villa Marina | private rooms",
+   "part": "Rim",
+   "vertices": 24,
+   "sampleSpan": [
+    5.82,
+    1.527611,
+    0.2952
+   ],
+   "span": [
+    60.570004,
+    1.527611,
+    0.2952
+   ],
+   "bevel": 0.0405,
+   "coords": "cc6bd8b89bc3406f6be1f10e4e15351df5b2632436cbfec0a2b87e6b2c82af2e"
+  },
+  "Box strap": {
+   "group": "Villa Marina | private rooms",
+   "part": "Box strap",
+   "vertices": 48,
+   "sampleSpan": [
+    0.152,
+    1.75,
+    1.200001
+   ],
+   "span": [
+    58.466805,
+    1.75,
+    1.200001
+   ],
+   "bevel": 0.0162,
+   "coords": "ce89c8ca8f7acbaa2f9e5e20c119c45042389ffe3081a0c39652b72a2fa8802c"
+  },
+  "Clipped shrub.001": {
+   "group": "Villa Marina | private rooms",
+   "part": "Clipped shrub",
+   "vertices": 930,
+   "sampleSpan": [
+    0.438751,
+    0.2925,
+    0.057253
+   ],
+   "span": [
+    60.376003,
+    1.169998,
+    0.898367
+   ],
+   "bevel": 0,
+   "coords": "469a9b334110b28a40d5bdc587639c26441019edf54f2ad1dc131fd27819722a"
+  },
+  "Folded foliage.001": {
+   "group": "Villa Marina | private rooms",
+   "part": "Folded foliage",
+   "vertices": 3730,
+   "sampleSpan": [
+    0.632143,
+    0.775837,
+    0.701248
+   ],
+   "span": [
+    61.250992,
+    2.472538,
+    2.634947
+   ],
+   "bevel": 0,
+   "coords": "f20fb733da524e39de64fecc4d2723e977857b857ba7d0d1d8815c86ac8d4099"
+  },
+  "Petals": {
+   "group": "Villa Marina | private rooms",
+   "part": "Petals",
+   "vertices": 3500,
+   "sampleSpan": [
+    0.277128,
+    0.239998,
+    0.067499
+   ],
+   "span": [
+    59.984238,
+    1.57531,
+    0.783092
+   ],
+   "bevel": 0,
+   "coords": "85328d5c10b93d1ea3dd6b2fd0c5a2ed89733cd63f282daa19848d349099c6b2"
+  },
+  "Pollen": {
+   "group": "Villa Marina | private rooms",
+   "part": "Pollen",
+   "vertices": 700,
+   "sampleSpan": [
+    0.181866,
+    0.157501,
+    0.0425
+   ],
+   "span": [
+    59.644753,
+    1.236023,
+    0.595919
+   ],
+   "bevel": 0,
+   "coords": "1cf1ca19bb82e5438e6c6cce103cb2a8aed597ddea8e41c7f5084867426db567"
+  },
+  "Oak entrance": {
+   "group": "Villa Marina | private rooms",
+   "part": "Oak entrance",
+   "vertices": 8,
+   "sampleSpan": [
+    5.5,
+    0.390003,
+    7.82
+   ],
+   "span": [
+    5.5,
+    0.390003,
+    7.82
+   ],
+   "bevel": 0.06,
+   "coords": "a8f44057342070eb13a869c591e5a8fc10a3e307391328229a2a8529a351d6e9"
+  },
+  "Portal": {
+   "group": "Villa Marina | private rooms",
+   "part": "Portal",
+   "vertices": 16,
+   "sampleSpan": [
+    0.656006,
+    0.961399,
+    7.82
+   ],
+   "span": [
+    6.812012,
+    0.961399,
+    7.82
+   ],
+   "bevel": 0.0405,
+   "coords": "b01672fce4bf9375080489ea2d61d38d4867b7d570f1fd17b5d62f30168525fb"
+  },
+  "Raised panel": {
+   "group": "Villa Marina | private rooms",
+   "part": "Raised panel",
+   "vertices": 48,
+   "sampleSpan": [
+    2.200005,
+    0.16,
+    2.123333
+   ],
+   "span": [
+    4.785004,
+    0.16,
+    6.736667
+   ],
+   "bevel": 0.07,
+   "coords": "d30a070a44a1f043d47917f551be74b89aa6270f5765192737e555914f20b8b6"
+  },
+  "Recessed panel": {
+   "group": "Villa Marina | private rooms",
+   "part": "Recessed panel",
+   "vertices": 48,
+   "sampleSpan": [
+    1.650002,
+    0.07,
+    1.606667
+   ],
+   "span": [
+    4.235001,
+    0.07,
+    6.22
+   ],
+   "bevel": 0.04,
+   "coords": "c28f03871e9ffcdc94d24beae48a64a58823a428ce65e6956fdee750f445bee9"
+  },
+  "Door knob": {
+   "group": "Villa Marina | private rooms",
+   "part": "Door knob",
+   "vertices": 84,
+   "sampleSpan": [
+    0.202026,
+    0.145344,
+    0.036287
+   ],
+   "span": [
+    1.241394,
+    0.470345,
+    0.38
+   ],
+   "bevel": 0,
+   "coords": "305ce94fe4d6bb6d13cca009cf8f7e934e0dbd70228a8edb6e0dd82154aa980c"
+  },
+  "Escutcheon": {
+   "group": "Villa Marina | private rooms",
+   "part": "Escutcheon",
+   "vertices": 16,
+   "sampleSpan": [
+    0.360001,
+    0.120003,
+    0.86
+   ],
+   "span": [
+    1.240005,
+    0.120003,
+    0.86
+   ],
+   "bevel": 0.06,
+   "coords": "26e4f5b6110cc100972c3323939954e7c83a666982b1dc1bf239dc7945d91dfe"
+  },
+  "Fanlight bars": {
+   "group": "Villa Marina | private rooms",
+   "part": "Fanlight bars",
+   "vertices": 100,
+   "sampleSpan": [
+    2.460289,
+    0.153881,
+    1.511333
+   ],
+   "span": [
+    4.841858,
+    0.156055,
+    2.818167
+   ],
+   "bevel": 0,
+   "coords": "3185df9b76e504fc30893bfb19679bc3d4d6fcb6477b01e373b8c7bd41db938a"
+  },
+  "Sconce arm": {
+   "group": "Villa Marina | private rooms",
+   "part": "Sconce arm",
+   "vertices": 40,
+   "sampleSpan": [
+    0.237045,
+    1.450001,
+    0.237045
+   ],
+   "span": [
+    8.597046,
+    1.450001,
+    0.237045
+   ],
+   "bevel": 0,
+   "coords": "31e665d09d29dba0fdd6709cb8438f018eea8281ecad351116bf9146e2e7e5e1"
+  },
+  "Lantern foot.001": {
+   "group": "Villa Marina | private rooms",
+   "part": "Lantern foot",
+   "vertices": 24,
+   "sampleSpan": [
+    0.965927,
+    0.965927,
+    0.2
+   ],
+   "span": [
+    9.325928,
+    0.965927,
+    0.2
+   ],
+   "bevel": 0,
+   "coords": "522c52d7e36fed140d9d1f07aecf0d841c83aa18127b38b1193aa4bf01914520"
+  },
+  "Opaline lamp.001": {
+   "group": "Villa Marina | private rooms",
+   "part": "Opaline lamp",
+   "vertices": 24,
+   "sampleSpan": [
+    1.043198,
+    1.043198,
+    1.0
+   ],
+   "span": [
+    9.403198,
+    1.043198,
+    1.0
+   ],
+   "bevel": 0,
+   "coords": "5a7e36e4625a6493f4da309b2e6c4738e8d9fba1d2a8dbdf9ba111ceafffa087"
+  },
+  "Lamp cage.001": {
+   "group": "Villa Marina | private rooms",
+   "part": "Lamp cage",
+   "vertices": 240,
+   "sampleSpan": [
+    0.228012,
+    0.098701,
+    1.012741
+   ],
+   "span": [
+    9.55801,
+    1.050865,
+    1.012876
+   ],
+   "bevel": 0,
+   "coords": "7f2e2166a98ce930fa59babc7de3f42a9ab43724476a45ddb73826358149c35e"
+  },
+  "Lantern cap.001": {
+   "group": "Villa Marina | private rooms",
+   "part": "Lantern cap",
+   "vertices": 24,
+   "sampleSpan": [
+    1.332977,
+    1.332977,
+    0.51
+   ],
+   "span": [
+    9.692978,
+    1.332977,
+    0.51
+   ],
+   "bevel": 0,
+   "coords": "33067d71198bd18cf2c3275a056f2701dc5e7f5f6d5442f53db5d07ffae8f670"
+  },
+  "Lantern finial.001": {
+   "group": "Villa Marina | private rooms",
+   "part": "Lantern finial",
+   "vertices": 84,
+   "sampleSpan": [
+    0.127594,
+    0.067081,
+    0.028647
+   ],
+   "span": [
+    8.588257,
+    0.217079,
+    0.3
+   ],
+   "bevel": 0,
+   "coords": "6203dae4c7ff0533875540a86bc09b29ce2b6306b79b8b9e8653d309e81aa51b"
+  },
+  "Stair riser": {
+   "group": "Villa Marina | loggia",
+   "part": "Stair riser",
+   "vertices": 24,
+   "sampleSpan": [
+    37.509998,
+    6.880001,
+    1.61
+   ],
+   "span": [
+    38.669998,
+    9.380001,
+    1.61
+   ],
+   "bevel": 0.055,
+   "coords": "f8603c049aaf4665c2343ab490228263c51b98b0c51cea8f23954e04d802ad8d"
+  },
+  "Stair nosing": {
+   "group": "Villa Marina | loggia",
+   "part": "Stair nosing",
+   "vertices": 24,
+   "sampleSpan": [
+    37.73,
+    7.100002,
+    0.1722
+   ],
+   "span": [
+    38.889999,
+    9.600002,
+    1.2722
+   ],
+   "bevel": 0.0405,
+   "coords": "5bcd48fd6268e0d059ae60c9635a46720a9630c3ae293ef17a3947283cb1325c"
+  },
+  "Pedestal": {
+   "group": "Villa Marina | loggia",
+   "part": "Pedestal",
+   "vertices": 40,
+   "sampleSpan": [
+    1.865326,
+    1.865322,
+    0.5084
+   ],
+   "span": [
+    37.865326,
+    1.865322,
+    0.5084
+   ],
+   "bevel": 0.06075,
+   "coords": "57edd3a0d3f89c3c8f30ca5ebdd232d4f1a9c7af6160fb7cabfe6ed6c3827782"
+  },
+  "Abacus": {
+   "group": "Villa Marina | loggia",
+   "part": "Abacus",
+   "vertices": 40,
+   "sampleSpan": [
+    1.865326,
+    1.865322,
+    0.4264
+   ],
+   "span": [
+    37.865326,
+    1.865322,
+    0.4264
+   ],
+   "bevel": 0.05265,
+   "coords": "36eed709db8b47a188c4202a392126732db73742987ee93ab7c9f217e27db78f"
+  },
+  "Column moulding": {
+   "group": "Villa Marina | loggia",
+   "part": "Column moulding",
+   "vertices": 1200,
+   "sampleSpan": [
+    1.767151,
+    1.767151,
+    0.2378
+   ],
+   "span": [
+    37.767151,
+    1.767151,
+    6.32
+   ],
+   "bevel": 0,
+   "coords": "816168187016f04a3d92c82dafa9ad573ddffea01f37ca5c0e58f87861a727a1"
+  },
+  "Tapered limestone column": {
+   "group": "Villa Marina | loggia",
+   "part": "Tapered limestone column",
+   "vertices": 320,
+   "sampleSpan": [
+    1.308998,
+    1.308998,
+    5.614799
+   ],
+   "span": [
+    37.308994,
+    1.308998,
+    5.614799
+   ],
+   "bevel": 0,
+   "coords": "f29076bac8476519d9d468e9437794a607bf8cd28d70380ee096a990083afbe9"
+  },
+  "Arch voussoirs.001": {
+   "group": "Villa Marina | loggia",
+   "part": "Arch voussoirs",
+   "vertices": 640,
+   "sampleSpan": [
+    0.691994,
+    1.639999,
+    0.706771
+   ],
+   "span": [
+    36.035999,
+    1.639999,
+    4.518001
+   ],
+   "bevel": 0.02025,
+   "coords": "36e6abdd8ac257bc3ea4508271a5cd37a93267bca9d4411e8d1ef0346e523d43"
+  },
+  "Arcade spandrel": {
+   "group": "Villa Marina | loggia",
+   "part": "Arcade spandrel",
+   "vertices": 640,
+   "sampleSpan": [
+    0.055626,
+    1.312,
+    4.718
+   ],
+   "span": [
+    36.035999,
+    1.312,
+    4.718
+   ],
+   "bevel": 0,
+   "coords": "2727fb01cc989e2bb9f822425150343b0b28877bd6bb6a01d13943ea92429e42"
+  },
+  "Keystone.001": {
+   "group": "Villa Marina | loggia",
+   "part": "Keystone",
+   "vertices": 32,
+   "sampleSpan": [
+    0.82,
+    1.476002,
+    0.974159
+   ],
+   "span": [
+    27.820004,
+    1.476002,
+    0.974159
+   ],
+   "bevel": 0.0324,
+   "coords": "94a713f1e982ad0854d8f319cd75ca7c922732b5fa301d998fe6dc32192c77ee"
+  },
+  "Arcade cornice": {
+   "group": "Villa Marina | loggia",
+   "part": "Arcade cornice",
+   "vertices": 8,
+   "sampleSpan": [
+    38.100002,
+    1.837997,
+    0.68
+   ],
+   "span": [
+    38.100002,
+    1.837997,
+    0.68
+   ],
+   "bevel": 0.0729,
+   "coords": "1f0d8a09a99726881198462e784217117ccf00df9c573a66d551ac1e3cd4fb85"
+  },
+  "Roof decking.001": {
+   "group": "Veranda",
+   "part": "Roof decking",
+   "vertices": 8,
+   "sampleSpan": [
+    39.0,
+    8.399998,
+    2.21
+   ],
+   "span": [
+    39.0,
+    8.399998,
+    2.21
+   ],
+   "bevel": 0,
+   "coords": "4ec8f0cf95bcb19917292673e3fba59694fe2396731ae4abf523d9d6d7d112cd"
+  },
+  "Pantiles.001": {
+   "group": "Veranda",
+   "part": "Pantiles",
+   "vertices": 1824,
+   "sampleSpan": [
+    0.217999,
+    1.476997,
+    0.350675
+   ],
+   "span": [
+    39.0,
+    8.399998,
+    1.76
+   ],
+   "bevel": 0,
+   "coords": "23fdb89a8ac9ea62af7fe924bc0d9289f02aa05bda4dd77de4baa5f2e61aeb16"
+  },
+  "Terracotta rolls.001": {
+   "group": "Veranda",
+   "part": "Terracotta rolls",
+   "vertices": 3996,
+   "sampleSpan": [
+    0.424393,
+    1.529755,
+    0.582125
+   ],
+   "span": [
+    38.944401,
+    8.452213,
+    1.991533
+   ],
+   "bevel": 0,
+   "coords": "4e10cd73bb5f0e6f7ca1605a6fa1ddb623bc969ecdfb5665bf7670c247bddef4"
+  },
+  "Timber fascia.001": {
+   "group": "Veranda",
+   "part": "Timber fascia",
+   "vertices": 8,
+   "sampleSpan": [
+    39.0,
+    0.416,
+    0.584
+   ],
+   "span": [
+    39.0,
+    0.416,
+    0.584
+   ],
+   "bevel": 0.0486,
+   "coords": "d90055eefbb409df0613660bb90dbf7d42b2960586b01bcdcba2dc775fe3e9de"
+  },
+  "Half round gutter.001": {
+   "group": "Veranda",
+   "part": "Half round gutter",
+   "vertices": 24,
+   "sampleSpan": [
+    39.0,
+    0.373814,
+    0.373813
+   ],
+   "span": [
+    39.0,
+    0.373814,
+    0.373813
+   ],
+   "bevel": 0,
+   "coords": "362efc66319ddf6c1f75fa97a85eeaf98f41c03f5bc0f31e2f5d1a59a4f5224f"
+  },
+  "Eave corbel.001": {
+   "group": "Veranda",
+   "part": "Eave corbel",
+   "vertices": 160,
+   "sampleSpan": [
+    0.296005,
+    1.649998,
+    0.352
+   ],
+   "span": [
+    38.295998,
+    1.649998,
+    0.352
+   ],
+   "bevel": 0.0486,
+   "coords": "91e6b90b61df8bb523e944039897e11ce375124216b3f61ace02380407bcb2cc"
+  },
+  "Veranda beam": {
+   "group": "Veranda",
+   "part": "Veranda beam",
+   "vertices": 8,
+   "sampleSpan": [
+    38.449997,
+    0.7225,
+    0.7161
+   ],
+   "span": [
+    38.449997,
+    0.7225,
+    0.7161
+   ],
+   "bevel": 0.0486,
+   "coords": "5dba9ec7a23c7e4a4bc6d7575e4cc298eff869e2c0871205e1c40a9a185a3e38"
+  },
+  "Scalloped verge": {
+   "group": "Veranda",
+   "part": "Scalloped verge",
+   "vertices": 40,
+   "sampleSpan": [
+    0.425949,
+    8.486683,
+    2.158483
+   ],
+   "span": [
+    39.425949,
+    8.486683,
+    2.158483
+   ],
+   "bevel": 0,
+   "coords": "60c02fbaffd80eabc5efd8eb7a99c08c609aec4152c5dc73deaf9c233ee1d8bf"
+  },
+  "Stair riser.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Stair riser",
+   "vertices": 24,
+   "sampleSpan": [
+    8.000001,
+    4.900002,
+    1.61
+   ],
+   "span": [
+    9.160001,
+    7.400002,
+    1.61
+   ],
+   "bevel": 0.055,
+   "coords": "583e8c6d02534d5f7c6923e83b9d5109b3bf05f058371f9865afbdab71f5c050"
+  },
+  "Stair nosing.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Stair nosing",
+   "vertices": 24,
+   "sampleSpan": [
+    8.219999,
+    5.120003,
+    0.1722
+   ],
+   "span": [
+    9.379999,
+    7.620003,
+    1.2722
+   ],
+   "bevel": 0.0405,
+   "coords": "b2c5f4e5da8e634f5fd706a43bf5a6d291a2f882cc3fa1c0778742bcb915288e"
+  },
+  "Oak entrance.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Oak entrance",
+   "vertices": 8,
+   "sampleSpan": [
+    5.599999,
+    0.389999,
+    7.64
+   ],
+   "span": [
+    5.599999,
+    0.389999,
+    7.64
+   ],
+   "bevel": 0.06,
+   "coords": "9b0cc11ab4a20453c99457a3da89ec6a709465a6c378a5351e0cc9beb81e0e85"
+  },
+  "Portal.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Portal",
+   "vertices": 16,
+   "sampleSpan": [
+    0.656,
+    0.961403,
+    7.64
+   ],
+   "span": [
+    6.912,
+    0.961403,
+    7.64
+   ],
+   "bevel": 0.0405,
+   "coords": "112dafc758cdcc5ceec9f3ed2ed6459760f17d961ded6cc3683b06bfbed80cbe"
+  },
+  "Raised panel.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Raised panel",
+   "vertices": 48,
+   "sampleSpan": [
+    2.240001,
+    0.160004,
+    2.063334
+   ],
+   "span": [
+    4.872,
+    0.160004,
+    6.556667
+   ],
+   "bevel": 0.07,
+   "coords": "e62d846aac72ef4cf7d42db169fc86c86d97490b6c020997d9355dc71228979d"
+  },
+  "Recessed panel.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Recessed panel",
+   "vertices": 48,
+   "sampleSpan": [
+    1.679999,
+    0.07,
+    1.546667
+   ],
+   "span": [
+    4.312,
+    0.07,
+    6.04
+   ],
+   "bevel": 0.04,
+   "coords": "cb473afaad8659c4a21046a95f611014da2bc816eb46edb2acf828e377ad9516"
+  },
+  "Door knob.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Door knob",
+   "vertices": 84,
+   "sampleSpan": [
+    0.202029,
+    0.145348,
+    0.036287
+   ],
+   "span": [
+    1.241401,
+    0.470345,
+    0.38
+   ],
+   "bevel": 0,
+   "coords": "6a3074140dfeac5301c26d6284f2be69e615de741c24ef25eb6e0c90b0a8eff5"
+  },
+  "Escutcheon.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Escutcheon",
+   "vertices": 16,
+   "sampleSpan": [
+    0.360001,
+    0.119995,
+    0.86
+   ],
+   "span": [
+    1.240001,
+    0.119995,
+    0.86
+   ],
+   "bevel": 0.06,
+   "coords": "80000a1a816b74c0d7f7f0ff064033aa646e8414b2bd1b024084d0b61dddd56a"
+  },
+  "Fanlight.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Fanlight",
+   "vertices": 150,
+   "sampleSpan": [
+    5.599999,
+    0.300003,
+    2.8
+   ],
+   "span": [
+    25.84,
+    0.300003,
+    3.33
+   ],
+   "bevel": 0,
+   "coords": "e0dd6f03cc61872ff8a900df37925e2049c609ac04a2026373d107fceadafbfd"
+  },
+  "Arch voussoirs.002": {
+   "group": "Villa Marina | garden wing",
+   "part": "Arch voussoirs",
+   "vertices": 480,
+   "sampleSpan": [
+    0.666471,
+    0.849998,
+    0.536883
+   ],
+   "span": [
+    26.911999,
+    0.849998,
+    3.77
+   ],
+   "bevel": 0.02025,
+   "coords": "575d45737ebaa4faf5a979317a4466d82317bd8bb4c9b49ce668482e412c010e"
+  },
+  "Keystone.002": {
+   "group": "Villa Marina | garden wing",
+   "part": "Keystone",
+   "vertices": 24,
+   "sampleSpan": [
+    0.82,
+    0.951195,
+    1.000401
+   ],
+   "span": [
+    21.130001,
+    0.951195,
+    1.312
+   ],
+   "bevel": 0.0324,
+   "coords": "2e569cd4f7014dbb0cd125e4beb994c800925a61a1dcef54df5cd7b2e5e4346b"
+  },
+  "Fanlight bars.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Fanlight bars",
+   "vertices": 100,
+   "sampleSpan": [
+    2.503583,
+    0.153877,
+    1.536333
+   ],
+   "span": [
+    4.928453,
+    0.156044,
+    2.868167
+   ],
+   "bevel": 0,
+   "coords": "fc9a6cbc6990c52530e1d583e3175d3998393a11c024eb3967fdef32de5212fd"
+  },
+  "Sconce arm.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Sconce arm",
+   "vertices": 40,
+   "sampleSpan": [
+    0.237045,
+    1.449997,
+    0.237045
+   ],
+   "span": [
+    8.697045,
+    1.449997,
+    0.237045
+   ],
+   "bevel": 0,
+   "coords": "afec0f1a58bb68c030f80d98ebf2a7741b8b9a5a558b8357513d7c07fc477561"
+  },
+  "Lantern foot.002": {
+   "group": "Villa Marina | garden wing",
+   "part": "Lantern foot",
+   "vertices": 24,
+   "sampleSpan": [
+    0.965925,
+    0.965927,
+    0.2
+   ],
+   "span": [
+    9.425926,
+    0.965927,
+    0.2
+   ],
+   "bevel": 0,
+   "coords": "74e09275c9192d68af08114246ff7abb0298294019bf4f9a840a1c0486076c08"
+  },
+  "Opaline lamp.002": {
+   "group": "Villa Marina | garden wing",
+   "part": "Opaline lamp",
+   "vertices": 24,
+   "sampleSpan": [
+    1.0432,
+    1.043198,
+    1.0
+   ],
+   "span": [
+    9.503201,
+    1.043198,
+    1.0
+   ],
+   "bevel": 0,
+   "coords": "9257419a2cff9fa6efb676a52a0b4c80deffd6de0ad2b429ae6e8a6d3bdd3e90"
+  },
+  "Lamp cage.002": {
+   "group": "Villa Marina | garden wing",
+   "part": "Lamp cage",
+   "vertices": 240,
+   "sampleSpan": [
+    0.228009,
+    0.098709,
+    1.012741
+   ],
+   "span": [
+    9.65801,
+    1.050873,
+    1.012876
+   ],
+   "bevel": 0,
+   "coords": "2fb10b1ebba92d98ba698b02f2cea9d4abe8b6a796cc2fd4e5bf8102a600b39c"
+  },
+  "Lantern cap.002": {
+   "group": "Villa Marina | garden wing",
+   "part": "Lantern cap",
+   "vertices": 24,
+   "sampleSpan": [
+    1.332977,
+    1.332977,
+    0.51
+   ],
+   "span": [
+    9.792977,
+    1.332977,
+    0.51
+   ],
+   "bevel": 0,
+   "coords": "58e3690e7dc30f61460fc17912433df2fca545deb93d4fa7dc7308f5eb8b7cbe"
+  },
+  "Lantern finial.002": {
+   "group": "Villa Marina | garden wing",
+   "part": "Lantern finial",
+   "vertices": 84,
+   "sampleSpan": [
+    0.127597,
+    0.067085,
+    0.028647
+   ],
+   "span": [
+    8.688253,
+    0.217087,
+    0.3
+   ],
+   "bevel": 0,
+   "coords": "0a28b157c3f9ba3d3bd30873bf57d247f75a66737c806f0180050b1565cdc2a8"
+  },
+  "Reveal shadow.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Reveal shadow",
+   "vertices": 16,
+   "sampleSpan": [
+    5.684002,
+    0.239998,
+    6.150001
+   ],
+   "span": [
+    15.684,
+    0.239998,
+    6.150001
+   ],
+   "bevel": 0,
+   "coords": "a52f13ef37e5247ab16b698683d54b07d3f166ed8a3a5f2532f381db6cda46b8"
+  },
+  "Lower glazing.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Lower glazing",
+   "vertices": 16,
+   "sampleSpan": [
+    5.459999,
+    0.080002,
+    4.3665
+   ],
+   "span": [
+    15.459999,
+    0.080002,
+    4.3665
+   ],
+   "bevel": 0,
+   "coords": "84cf8c4c70088d0808f7f5617e9009e610b5e1fe4d3249960caea52f49d02356"
+  },
+  "Clerestory.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Clerestory",
+   "vertices": 16,
+   "sampleSpan": [
+    5.459999,
+    0.080002,
+    1.783501
+   ],
+   "span": [
+    15.459999,
+    0.080002,
+    1.783501
+   ],
+   "bevel": 0,
+   "coords": "c4db18c7e6af3895d2b95cc81c84e3095944cc59be9f3a2b4b85df5601e1c8fa"
+  },
+  "Stone jamb.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Stone jamb",
+   "vertices": 32,
+   "sampleSpan": [
+    0.416,
+    0.644997,
+    6.35
+   ],
+   "span": [
+    16.311998,
+    0.644997,
+    6.35
+   ],
+   "bevel": 0.04455,
+   "coords": "90987745d38462f747e8f188dfd4571f68eca6177d7fb7712451a4d250cbba65"
+  },
+  "Window stile.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Window stile",
+   "vertices": 32,
+   "sampleSpan": [
+    0.175999,
+    0.261002,
+    6.150001
+   ],
+   "span": [
+    15.507998,
+    0.261002,
+    6.150001
+   ],
+   "bevel": 0.02025,
+   "coords": "0d004d60ce77144b07876241d4f7e88aa88f149ebc3e562c6557498bcccf96ba"
+  },
+  "Hinged shutter.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Hinged shutter",
+   "vertices": 32,
+   "sampleSpan": [
+    1.82,
+    0.340004,
+    6.150001
+   ],
+   "span": [
+    20.360001,
+    0.340004,
+    6.150001
+   ],
+   "bevel": 0.05,
+   "coords": "4e8f4d897c12cbe7b86d33c57416570a41df0350e4ecabf20b715cac1405acb3"
+  },
+  "Louvre.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Louvre",
+   "vertices": 480,
+   "sampleSpan": [
+    1.4,
+    0.171005,
+    0.208
+   ],
+   "span": [
+    19.940001,
+    0.171005,
+    5.388
+   ],
+   "bevel": 0.02835,
+   "coords": "e9af834c1bbe666501361039ff3827bd02940b2f28c17b662a5630bdc0a5a64c"
+  },
+  "Shutter pintle.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Shutter pintle",
+   "vertices": 64,
+   "sampleSpan": [
+    0.559999,
+    0.119995,
+    0.13
+   ],
+   "span": [
+    17.800001,
+    0.119995,
+    5.22
+   ],
+   "bevel": 0,
+   "coords": "8cc5346d98a61f031beb5896b15a5a327f137b60e6f75552c7bea26814a58b32"
+  },
+  "Sash rail.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Sash rail",
+   "vertices": 64,
+   "sampleSpan": [
+    5.459999,
+    0.189598,
+    0.1343
+   ],
+   "span": [
+    15.459999,
+    0.189598,
+    6.284301
+   ],
+   "bevel": 0.01782,
+   "coords": "85742f2a2da15da873ba3cbda00448951d41704a5d6229617ca65731aa69fa26"
+  },
+  "Mullion.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Mullion",
+   "vertices": 16,
+   "sampleSpan": [
+    0.181698,
+    0.197502,
+    6.150001
+   ],
+   "span": [
+    10.1817,
+    0.197502,
+    6.150001
+   ],
+   "bevel": 0.0162,
+   "coords": "bef255dc7443d73d4599da57376b9f306d58bd775e113e76698f7e643562d39a"
+  },
+  "Drip sill.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Drip sill",
+   "vertices": 16,
+   "sampleSpan": [
+    6.910919,
+    1.2015,
+    0.352
+   ],
+   "span": [
+    16.910919,
+    1.2015,
+    0.352
+   ],
+   "bevel": 0.0648,
+   "coords": "21221060f2717c3953e0ff03cb8d7c531de17c155ce41946042fb6c560623dfa"
+  },
+  "Radial muntin.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Radial muntin",
+   "vertices": 200,
+   "sampleSpan": [
+    2.435879,
+    0.14003,
+    1.489063
+   ],
+   "span": [
+    14.800127,
+    0.142014,
+    2.792031
+   ],
+   "bevel": 0,
+   "coords": "5754a56b4dc34815deceaecf4038a638a7849d0c8c188a535efcadd32fbf5270"
+  },
+  "Flower box.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Flower box",
+   "vertices": 16,
+   "sampleSpan": [
+    6.279999,
+    1.309998,
+    1.0
+   ],
+   "span": [
+    16.279999,
+    1.309998,
+    1.0
+   ],
+   "bevel": 0.08,
+   "coords": "ca355821739ac1ea2e3b590dbad2d80d9577d0f4b3d29ca458abf8bb78bc23be"
+  },
+  "Rim.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Rim",
+   "vertices": 16,
+   "sampleSpan": [
+    6.529999,
+    1.527618,
+    0.2952
+   ],
+   "span": [
+    16.529999,
+    1.527618,
+    0.2952
+   ],
+   "bevel": 0.0405,
+   "coords": "b2b42e1b58c76726719573ef856967b509e01ef5c616f092677d634527d37052"
+  },
+  "Box strap.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Box strap",
+   "vertices": 32,
+   "sampleSpan": [
+    0.152,
+    1.75,
+    1.2
+   ],
+   "span": [
+    14.1712,
+    1.75,
+    1.2
+   ],
+   "bevel": 0.0162,
+   "coords": "4f99b81255df788afca3f32862cb50e32dff0b1218c9bfcafd4521f57a89fab2"
+  },
+  "Clipped shrub.002": {
+   "group": "Villa Marina | garden wing",
+   "part": "Clipped shrub",
+   "vertices": 744,
+   "sampleSpan": [
+    0.438751,
+    0.292503,
+    0.035964
+   ],
+   "span": [
+    29.7038,
+    4.791801,
+    3.064133
+   ],
+   "bevel": 0,
+   "coords": "d4847d80a364ece153810ad01601a173f9f23b1f61370ed9283106a356fefbaf"
+  },
+  "Folded foliage.002": {
+   "group": "Villa Marina | garden wing",
+   "part": "Folded foliage",
+   "vertices": 3290,
+   "sampleSpan": [
+    0.543926,
+    0.937279,
+    0.338266
+   ],
+   "span": [
+    30.809969,
+    5.928215,
+    3.111954
+   ],
+   "bevel": 0,
+   "coords": "b3be6c453e6484070106389f523361f7d65552a6b4e8f28c6465da76a8b823a7"
+  },
+  "Petals.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Petals",
+   "vertices": 3360,
+   "sampleSpan": [
+    0.277128,
+    0.239998,
+    0.0675
+   ],
+   "span": [
+    29.557667,
+    5.01033,
+    2.031667
+   ],
+   "bevel": 0,
+   "coords": "27e00c00d37c1514bc5e49e1bf2427c38ccfdcc1c79984a2fb9b2a17244094e8"
+  },
+  "Pollen.001": {
+   "group": "Villa Marina | garden wing",
+   "part": "Pollen",
+   "vertices": 672,
+   "sampleSpan": [
+    0.181866,
+    0.157494,
+    0.0425
+   ],
+   "span": [
+    29.218185,
+    4.671051,
+    1.869627
+   ],
+   "bevel": 0,
+   "coords": "9585a55b3360eebeb5a1a9349e60425f405c3e926f21bec632f6cd43970bee9f"
+  },
+  "Planter": {
+   "group": "Villa Marina | garden wing",
+   "part": "Planter",
+   "vertices": 96,
+   "sampleSpan": [
+    2.639999,
+    2.639999,
+    1.9008
+   ],
+   "span": [
+    13.34,
+    2.639999,
+    1.9008
+   ],
+   "bevel": 0,
+   "coords": "22296c0320f8d197dbf4172f0721a51b5ee32c54395093d50ce34a626ef4f448"
+  },
+  "Planter rim": {
+   "group": "Villa Marina | garden wing",
+   "part": "Planter rim",
+   "vertices": 96,
+   "sampleSpan": [
+    2.8776,
+    2.877602,
+    0.33
+   ],
+   "span": [
+    13.5776,
+    2.877602,
+    0.33
+   ],
+   "bevel": 0,
+   "coords": "23d5089a56b5f5462db104be9e86101bf527ad84de44cf3d63d72b682483e6df"
+  },
+  "Peat": {
+   "group": "Villa Marina | garden wing",
+   "part": "Peat",
+   "vertices": 96,
+   "sampleSpan": [
+    2.534399,
+    2.534401,
+    0.06
+   ],
+   "span": [
+    13.2344,
+    2.534401,
+    0.06
+   ],
+   "bevel": 0,
+   "coords": "d852f15c8ca544e98a2bcdb6df19bfe96c003688cc2f73a6abca5762b053cddc"
+  },
+  "Reveal shadow.002": {
+   "group": "Villa Marina | east",
+   "part": "Reveal shadow",
+   "vertices": 96,
+   "sampleSpan": [
+    0.239998,
+    5.323997,
+    6.45
+   ],
+   "span": [
+    41.240002,
+    69.723999,
+    21.799999
+   ],
+   "bevel": 0,
+   "coords": "93022885ddeb6804c9f11d2fb7f24693be2ffcc9fa9711f0005b1aef684926c9"
+  },
+  "Lower glazing.002": {
+   "group": "Villa Marina | east",
+   "part": "Lower glazing",
+   "vertices": 96,
+   "sampleSpan": [
+    0.080002,
+    5.099998,
+    4.5795
+   ],
+   "span": [
+    41.080002,
+    69.5,
+    19.886
+   ],
+   "bevel": 0,
+   "coords": "2523a53aebd71e06c33139435e540e175e99d747257a60d96b76c3d3e7dc0cbf"
+  },
+  "Clerestory.002": {
+   "group": "Villa Marina | east",
+   "part": "Clerestory",
+   "vertices": 96,
+   "sampleSpan": [
+    0.080002,
+    5.099998,
+    1.8705
+   ],
+   "span": [
+    41.080002,
+    69.5,
+    16.33655
+   ],
+   "bevel": 0,
+   "coords": "77f6b09422b61078de61d158d101738239df6ab6d8b91b8dfc4c46bb2ab7470d"
+  },
+  "Stone jamb.002": {
+   "group": "Villa Marina | east",
+   "part": "Stone jamb",
+   "vertices": 192,
+   "sampleSpan": [
+    0.644997,
+    0.416,
+    6.65
+   ],
+   "span": [
+    41.644997,
+    70.351997,
+    22.0
+   ],
+   "bevel": 0.04455,
+   "coords": "e549f8d78887afb7b9f282578d6d9f7f12ed40e804a4bfa4a91287473066e627"
+  },
+  "Window stile.002": {
+   "group": "Villa Marina | east",
+   "part": "Window stile",
+   "vertices": 192,
+   "sampleSpan": [
+    0.261002,
+    0.176003,
+    6.45
+   ],
+   "span": [
+    41.260998,
+    69.548004,
+    21.799999
+   ],
+   "bevel": 0.02025,
+   "coords": "dafa438021399164256befb2f271c17d96cac3ca24922d57603f59a87ca3492a"
+  },
+  "Sash rail.002": {
+   "group": "Villa Marina | east",
+   "part": "Sash rail",
+   "vertices": 384,
+   "sampleSpan": [
+    0.189598,
+    5.099998,
+    0.1343
+   ],
+   "span": [
+    41.189602,
+    69.5,
+    21.934299
+   ],
+   "bevel": 0.01782,
+   "coords": "c9413e2cfdaf08a8047c5058c60b60ff03f57ec4f745f399118fce4e226dba72"
+  },
+  "Mullion.002": {
+   "group": "Villa Marina | east",
+   "part": "Mullion",
+   "vertices": 96,
+   "sampleSpan": [
+    0.197502,
+    0.181702,
+    6.45
+   ],
+   "span": [
+    41.197502,
+    64.056702,
+    21.799999
+   ],
+   "bevel": 0.0162,
+   "coords": "7469c36eaa800f7ef3f6a4435404e8ffdccb19502cf2d2e2cfe07b4c01c14a2b"
+  },
+  "Drip sill.002": {
+   "group": "Villa Marina | east",
+   "part": "Drip sill",
+   "vertices": 96,
+   "sampleSpan": [
+    1.2015,
+    6.560997,
+    0.352
+   ],
+   "span": [
+    42.2015,
+    70.946304,
+    15.552
+   ],
+   "bevel": 0.0648,
+   "coords": "29bbcab59ff59925bf37aa496a379d7938ec970b440e7ae149ad4d4e356058b2"
+  },
+  "Fanlight.002": {
+   "group": "Villa Marina | east",
+   "part": "Fanlight",
+   "vertices": 600,
+   "sampleSpan": [
+    0.129997,
+    5.099998,
+    2.55
+   ],
+   "span": [
+    41.130001,
+    69.5,
+    16.504999
+   ],
+   "bevel": 0,
+   "coords": "8aa0e6de314ae77211893b50edd4d8c676786be70c6b047cb9d939f526eb43fe"
+  },
+  "Arch voussoirs.003": {
+   "group": "Villa Marina | east",
+   "part": "Arch voussoirs",
+   "vertices": 1920,
+   "sampleSpan": [
+    0.671494,
+    0.471394,
+    0.467739
+   ],
+   "span": [
+    41.671497,
+    70.379997,
+    16.945
+   ],
+   "bevel": 0.02025,
+   "coords": "54d231c23595a293aa851a1594f2f684850654b53c1f63e5dcfe853c18192f34"
+  },
+  "Keystone.003": {
+   "group": "Villa Marina | east",
+   "part": "Keystone",
+   "vertices": 96,
+   "sampleSpan": [
+    0.778992,
+    0.82,
+    0.803599
+   ],
+   "span": [
+    41.778999,
+    64.695007,
+    14.613601
+   ],
+   "bevel": 0.0324,
+   "coords": "d440f3c1b5df5685217d8643a363ca35615d0a0451d87a037d9d077f4d66a3f2"
+  },
+  "Radial muntin.002": {
+   "group": "Villa Marina | east",
+   "part": "Radial muntin",
+   "vertices": 1200,
+   "sampleSpan": [
+    0.14003,
+    2.279991,
+    1.399064
+   ],
+   "span": [
+    41.142014,
+    68.818016,
+    16.567032
+   ],
+   "bevel": 0,
+   "coords": "744cead230f5fd60963118e9860401381145141ca31e1eac5aa3f670642b8522"
+  },
+  "Flower box.002": {
+   "group": "Villa Marina | east",
+   "part": "Flower box",
+   "vertices": 16,
+   "sampleSpan": [
+    1.309998,
+    5.919998,
+    1.0
+   ],
+   "span": [
+    1.309998,
+    24.419998,
+    1.0
+   ],
+   "bevel": 0.08,
+   "coords": "37eb8452a0df2cfc248473b688adcdd53a49793fc65d3ecfbab3331af8dc4e0d"
+  },
+  "Rim.002": {
+   "group": "Villa Marina | east",
+   "part": "Rim",
+   "vertices": 16,
+   "sampleSpan": [
+    1.527618,
+    6.169998,
+    0.2952
+   ],
+   "span": [
+    1.527618,
+    24.669998,
+    0.2952
+   ],
+   "bevel": 0.0405,
+   "coords": "619710d5d3ac68b8f275167e899083b769223b65bd09e16d6b32a9f110f43255"
+  },
+  "Box strap.002": {
+   "group": "Villa Marina | east",
+   "part": "Box strap",
+   "vertices": 32,
+   "sampleSpan": [
+    1.75,
+    0.151997,
+    1.2
+   ],
+   "span": [
+    1.75,
+    22.4408,
+    1.2
+   ],
+   "bevel": 0.0162,
+   "coords": "d4c24942158f0eafa312f33234434ddb2e08d9d2c332cc502e49f3e483d9d8c5"
+  },
+  "Clipped shrub.003": {
+   "group": "Villa Marina | east",
+   "part": "Clipped shrub",
+   "vertices": 744,
+   "sampleSpan": [
+    0.292503,
+    0.438751,
+    0.036005
+   ],
+   "span": [
+    41.510597,
+    60.503597,
+    2.48832
+   ],
+   "bevel": 0,
+   "coords": "af24fbcc997049adf13d71f1699e38ea59ae79704adcc76776dea1f2d8f8fc66"
+  },
+  "Folded foliage.003": {
+   "group": "Villa Marina | east",
+   "part": "Folded foliage",
+   "vertices": 3420,
+   "sampleSpan": [
+    0.767586,
+    0.314419,
+    0.44057
+   ],
+   "span": [
+    42.878338,
+    61.48037,
+    2.669501
+   ],
+   "bevel": 0,
+   "coords": "ab5101c0aa3e29c57322425f62da015130527530cfbc8a0734310acc151a56df"
+  },
+  "Petals.002": {
+   "group": "Villa Marina | east",
+   "part": "Petals",
+   "vertices": 3220,
+   "sampleSpan": [
+    0.239998,
+    0.27713,
+    0.0675
+   ],
+   "span": [
+    42.003597,
+    60.011787,
+    1.167495
+   ],
+   "bevel": 0,
+   "coords": "f9cdb8ebd560497875ed7096977757d7b520a4616b6b513a7c63ae15dccac135"
+  },
+  "Pollen.002": {
+   "group": "Villa Marina | east",
+   "part": "Pollen",
+   "vertices": 644,
+   "sampleSpan": [
+    0.157494,
+    0.181866,
+    0.0425
+   ],
+   "span": [
+    41.677101,
+    59.659508,
+    0.998169
+   ],
+   "bevel": 0,
+   "coords": "702aa4b71b3ecac0408e65020f161f47e0f1ffc9fcc7271da84876c64434342e"
+  },
+  "Hinged shutter.002": {
+   "group": "Villa Marina | east",
+   "part": "Hinged shutter",
+   "vertices": 64,
+   "sampleSpan": [
+    0.340004,
+    1.82,
+    6.6
+   ],
+   "span": [
+    0.340004,
+    37.449997,
+    6.6
+   ],
+   "bevel": 0.05,
+   "coords": "0eee107f820e9a2513e5add8999823fbc3074eaa74dab6ef1f0e8117855f32d7"
+  },
+  "Louvre.002": {
+   "group": "Villa Marina | east",
+   "part": "Louvre",
+   "vertices": 1024,
+   "sampleSpan": [
+    0.171005,
+    1.399998,
+    0.208
+   ],
+   "span": [
+    0.171005,
+    37.029999,
+    5.757999
+   ],
+   "bevel": 0.02835,
+   "coords": "1a41866d8351364567a21b5b7e64af264dc74a4a47ac6985b84a80c825ced40b"
+  },
+  "Shutter pintle.002": {
+   "group": "Villa Marina | east",
+   "part": "Shutter pintle",
+   "vertices": 128,
+   "sampleSpan": [
+    0.119995,
+    0.560001,
+    0.130001
+   ],
+   "span": [
+    0.119995,
+    34.889999,
+    5.67
+   ],
+   "bevel": 0,
+   "coords": "28a16883d79417577219b84c14491612a999393e1273ebef16d767db505b33ac"
+  },
+  "Balcony slab": {
+   "group": "Villa Marina | east",
+   "part": "Balcony slab",
+   "vertices": 8,
+   "sampleSpan": [
+    4.18,
+    18.879999,
+    0.531
+   ],
+   "span": [
+    4.18,
+    18.879999,
+    0.531
+   ],
+   "bevel": 0.06075,
+   "coords": "ca5f79709fad678a56b39310d600a31b9d60764f2d52f7b2ae29e15181eb3529"
+  },
+  "Balcony coping": {
+   "group": "Villa Marina | east",
+   "part": "Balcony coping",
+   "vertices": 8,
+   "sampleSpan": [
+    3.949997,
+    18.379999,
+    0.1722
+   ],
+   "span": [
+    3.949997,
+    18.379999,
+    0.1722
+   ],
+   "bevel": 0.0405,
+   "coords": "8369aef126c427d760e8566a703f4f08ea091284604fdb8902d29984b9adb1cb"
+  },
+  "Wrought rail.001": {
+   "group": "Villa Marina | east",
+   "part": "Wrought rail",
+   "vertices": 72,
+   "sampleSpan": [
+    0.178207,
+    18.099998,
+    0.1539
+   ],
+   "span": [
+    3.919998,
+    18.099998,
+    3.3639
+   ],
+   "bevel": 0.02835,
+   "coords": "497f9c80507352aaba1afba2adab814e7c883a081b079130bf3d482ef3cd71f5"
+  },
+  "Iron baluster.001": {
+   "group": "Villa Marina | east",
+   "part": "Iron baluster",
+   "vertices": 352,
+   "sampleSpan": [
+    0.147423,
+    0.147423,
+    3.550001
+   ],
+   "span": [
+    3.847427,
+    18.02742,
+    3.550001
+   ],
+   "bevel": 0,
+   "coords": "5018a0facdc5e354993a13be1941be8bf7753ad513431bd4480a840ce9448408"
+  },
+  "Gilt finial.001": {
+   "group": "Villa Marina | east",
+   "part": "Gilt finial",
+   "vertices": 378,
+   "sampleSpan": [
+    0.074905,
+    0.142464,
+    0.035294
+   ],
+   "span": [
+    3.954842,
+    18.128611,
+    0.3696
+   ],
+   "bevel": 0,
+   "coords": "13617acbcaddb33fa8d931115f2e962f26cf62c357dabd1e948bf0764e9a5e7f"
+  },
+  "Iron scroll": {
+   "group": "Villa Marina | east",
+   "part": "Iron scroll",
+   "vertices": 3744,
+   "sampleSpan": [
+    0.107872,
+    0.173275,
+    0.347067
+   ],
+   "span": [
+    0.110229,
+    17.629566,
+    2.681004
+   ],
+   "bevel": 0,
+   "coords": "76112a1a8b3778a965eb961c400fe93c8517f261e2e5b4075240ba5a8281d1f8"
+  },
+  "Balcony bracket": {
+   "group": "Villa Marina | east",
+   "part": "Balcony bracket",
+   "vertices": 12,
+   "sampleSpan": [
+    3.699997,
+    0.646004,
+    2.3368
+   ],
+   "span": [
+    3.699997,
+    16.326002,
+    2.3368
+   ],
+   "bevel": 0.03645,
+   "coords": "2fe3c987b40b25a5abdadcf588dab49e9c0905adbb608bc6f3d4154b16aaf1ef"
+  },
+  "Planter.001": {
+   "group": "Villa Marina | east",
+   "part": "Planter",
+   "vertices": 96,
+   "sampleSpan": [
+    2.879997,
+    2.879997,
+    2.0736
+   ],
+   "span": [
+    2.879997,
+    32.880001,
+    2.0736
+   ],
+   "bevel": 0,
+   "coords": "3e8232f727913c729c38595f9a284a8415227ca1bf9d1064ca5fbe83ea3053e8"
+  },
+  "Planter rim.001": {
+   "group": "Villa Marina | east",
+   "part": "Planter rim",
+   "vertices": 96,
+   "sampleSpan": [
+    3.139198,
+    3.139198,
+    0.33
+   ],
+   "span": [
+    3.139198,
+    33.139202,
+    0.33
+   ],
+   "bevel": 0,
+   "coords": "6822f7939849e3551cb6c65361601fc1643be875b8aa12d57ff88df3b89dcc6d"
+  },
+  "Peat.001": {
+   "group": "Villa Marina | east",
+   "part": "Peat",
+   "vertices": 96,
+   "sampleSpan": [
+    2.764801,
+    2.764801,
+    0.06
+   ],
+   "span": [
+    2.764801,
+    32.764801,
+    0.06
+   ],
+   "bevel": 0,
+   "coords": "14ae39cbfd4136f753e0d7cb11b5de282c3c8af587d0d2cf96baba3c7f162f4e"
+  },
+  "Honed flagstones": {
+   "group": "Terrace | pool and planting",
+   "part": "Honed flagstones",
+   "vertices": 3536,
+   "sampleSpan": [
+    2.913822,
+    2.218159,
+    0.182151
+   ],
+   "span": [
+    81.574997,
+    92.955002,
+    0.219909
+   ],
+   "bevel": 0.063,
+   "coords": "0b9f315955e0f89035a436c83934c8c3bf1e85b9ad4d0e4afff76bc8c55ec6ab"
+  },
+  "Pool coping": {
+   "group": "Terrace | pool and planting",
+   "part": "Pool coping",
+   "vertices": 8,
+   "sampleSpan": [
+    41.0,
+    30.0,
+    0.56
+   ],
+   "span": [
+    41.0,
+    30.0,
+    0.56
+   ],
+   "bevel": 0.16,
+   "coords": "e2496cf2a48608cf172e7c067e59a1f58daf63e207d3b482c11dc6a58d9acd7d"
+  },
+  "Enamel band": {
+   "group": "Terrace | pool and planting",
+   "part": "Enamel band",
+   "vertices": 8,
+   "sampleSpan": [
+    37.699997,
+    26.699997,
+    0.13
+   ],
+   "span": [
+    37.699997,
+    26.699997,
+    0.13
+   ],
+   "bevel": 0.09,
+   "coords": "7e7c8fa24d97733d3cc65945c5905c258e6cb38992ef45c829505042fbff0309"
+  },
+  "Tiled basin": {
+   "group": "Terrace | pool and planting",
+   "part": "Tiled basin",
+   "vertices": 8,
+   "sampleSpan": [
+    37.0,
+    26.0,
+    0.08
+   ],
+   "span": [
+    37.0,
+    26.0,
+    0.08
+   ],
+   "bevel": 0,
+   "coords": "b8eb269f4f582a7efdb5a674e8e1b38c119830923c4cf92a68b2dd77fdf73069"
+  },
+  "Water glints": {
+   "group": "Terrace | pool and planting",
+   "part": "Water glints",
+   "vertices": 910,
+   "sampleSpan": [
+    0.357666,
+    0.070496,
+    0.006
+   ],
+   "span": [
+    32.932068,
+    23.565548,
+    0.024
+   ],
+   "bevel": 0,
+   "coords": "898d2d74e7d24cb244d68990eb20bcdb0a6af96890f625ddf3163762e433f530"
+  },
+  "Pool ladder": {
+   "group": "Terrace | pool and planting",
+   "part": "Pool ladder",
+   "vertices": 128,
+   "sampleSpan": [
+    0.270004,
+    0.270004,
+    1.82
+   ],
+   "span": [
+    3.87001,
+    3.070007,
+    1.955
+   ],
+   "bevel": 0,
+   "coords": "bb419b0cd42ce1588a6dc18c9232d5feb4f5030e68d4bf2e64abdf307314781d"
+  },
+  "Submerged step": {
+   "group": "Terrace | pool and planting",
+   "part": "Submerged step",
+   "vertices": 32,
+   "sampleSpan": [
+    0.73,
+    11.0,
+    0.05
+   ],
+   "span": [
+    4.48,
+    11.0,
+    0.05
+   ],
+   "bevel": 0.02,
+   "coords": "67db0f3859ee25ce80fb70d4c7ec5efbe30536871b3b1a6cb9841c96a0b30dd0"
+  },
+  "Planter.002": {
+   "group": "Terrace | pool and planting",
+   "part": "Planter",
+   "vertices": 144,
+   "sampleSpan": [
+    2.979996,
+    2.98,
+    2.1456
+   ],
+   "span": [
+    2.979996,
+    26.980001,
+    2.1456
+   ],
+   "bevel": 0,
+   "coords": "ede33aaf1be2e7ad55fd58e960311329855a31e142a59b36760bdddfe4b95375"
+  },
+  "Planter rim.002": {
+   "group": "Terrace | pool and planting",
+   "part": "Planter rim",
+   "vertices": 144,
+   "sampleSpan": [
+    3.248199,
+    3.248199,
+    0.33
+   ],
+   "span": [
+    3.248199,
+    27.248199,
+    0.33
+   ],
+   "bevel": 0,
+   "coords": "83500186438cb9c61af5bd2aa7119f0f5e47530ea97a6c34a927f2f28e3c4ac6"
+  },
+  "Peat.002": {
+   "group": "Terrace | pool and planting",
+   "part": "Peat",
+   "vertices": 144,
+   "sampleSpan": [
+    2.860794,
+    2.860801,
+    0.06
+   ],
+   "span": [
+    2.860794,
+    26.860802,
+    0.06
+   ],
+   "bevel": 0,
+   "coords": "149e3709d28787b54ae0173f8f0efadb6daf83faaee058bf3bae3c878ebc7fcf"
+  },
+  "Clipped shrub.004": {
+   "group": "Terrace | pool and planting",
+   "part": "Clipped shrub",
+   "vertices": 7936,
+   "sampleSpan": [
+    1.106323,
+    0.737551,
+    0.172474
+   ],
+   "span": [
+    97.389107,
+    89.080498,
+    20.711014
+   ],
+   "bevel": 0,
+   "coords": "c52a29dbabc746bfce1b628ae8e5f9521e3649ec6149939f68f2e86ffdbd5aa0"
+  },
+  "Folded foliage.004": {
+   "group": "Terrace | pool and planting",
+   "part": "Folded foliage",
+   "vertices": 77105,
+   "sampleSpan": [
+    1.020081,
+    1.074857,
+    0.945377
+   ],
+   "span": [
+    101.189995,
+    90.321861,
+    34.605789
+   ],
+   "bevel": 0,
+   "coords": "8bda19c47e0993f23c27cbdb4200d1ba817c6fa41a063753a87b184474264a42"
+  },
+  "Petals.003": {
+   "group": "Terrace | pool and planting",
+   "part": "Petals",
+   "vertices": 22190,
+   "sampleSpan": [
+    0.277122,
+    0.24,
+    0.0675
+   ],
+   "span": [
+    79.315826,
+    86.405609,
+    3.535604
+   ],
+   "bevel": 0,
+   "coords": "6537e176f64188854bbf90d432aac6d36c54f60e69b35ffabf2c344909908efa"
+  },
+  "Pollen.003": {
+   "group": "Terrace | pool and planting",
+   "part": "Pollen",
+   "vertices": 4438,
+   "sampleSpan": [
+    0.181862,
+    0.157499,
+    0.0425
+   ],
+   "span": [
+    78.976349,
+    86.066322,
+    3.351609
+   ],
+   "bevel": 0,
+   "coords": "f1f94b7ed41a3834ab732c4f26354d860f12f31233dc77ed2603232c9f719988"
+  },
+  "Palm bark": {
+   "group": "Terrace | pool and planting",
+   "part": "Palm bark",
+   "vertices": 1000,
+   "sampleSpan": [
+    1.145721,
+    1.145718,
+    1.022846
+   ],
+   "span": [
+    3.492149,
+    48.145721,
+    27.067642
+   ],
+   "bevel": 0,
+   "coords": "c5b0ee4cc760ef8f620fb0915c147181f6d09e6196012db1a7e081f8ef919a44"
+  },
+  "Palm rachis": {
+   "group": "Terrace | pool and planting",
+   "part": "Palm rachis",
+   "vertices": 5760,
+   "sampleSpan": [
+    0.898369,
+    0.207565,
+    0.946596
+   ],
+   "span": [
+    16.264771,
+    61.146523,
+    17.256283
+   ],
+   "bevel": 0,
+   "coords": "42c256ae7a2ff8c4c871e314dae4174ee0a3255265a8ed524477daef367f5961"
+  },
+  "Orange trunk": {
+   "group": "Terrace | pool and planting",
+   "part": "Orange trunk",
+   "vertices": 20,
+   "sampleSpan": [
+    1.834332,
+    1.342957,
+    10.618506
+   ],
+   "span": [
+    1.834332,
+    1.342957,
+    10.618506
+   ],
+   "bevel": 0,
+   "coords": "cb33e45b01f09fca92c018b3570355b2acf8be0c1aaedf87cad446240783723d"
+  },
+  "Orange bough": {
+   "group": "Terrace | pool and planting",
+   "part": "Orange bough",
+   "vertices": 220,
+   "sampleSpan": [
+    4.061804,
+    0.591522,
+    3.733759
+   ],
+   "span": [
+    6.571342,
+    6.52018,
+    9.459236
+   ],
+   "bevel": 0,
+   "coords": "e0dbe88011e585993f6ab6fe3b2cd28530944442067e586266d96946bc21c41e"
+  },
+  "Orange crown": {
+   "group": "Terrace | pool and planting",
+   "part": "Orange crown",
+   "vertices": 1386,
+   "sampleSpan": [
+    1.956497,
+    1.011826,
+    0.355228
+   ],
+   "span": [
+    11.184011,
+    11.086746,
+    10.276419
+   ],
+   "bevel": 0,
+   "coords": "d2a0cc9253ebfcfb1a33f1542d0969ae0d0a8fc0ca36861f3af48da4b1f6ac7a"
+  },
+  "Oranges": {
+   "group": "Terrace | pool and planting",
+   "part": "Oranges",
+   "vertices": 2871,
+   "sampleSpan": [
+    0.521198,
+    0.264618,
+    0.120087
+   ],
+   "span": [
+    10.500198,
+    11.192085,
+    10.603031
+   ],
+   "bevel": 0,
+   "coords": "f375f2d172ac47df85d5dcbdbc85116b465d7c255607db96f52f0b289b602f6a"
+  },
+  "Cypress trunk": {
+   "group": "Terrace | pool and planting",
+   "part": "Cypress trunk",
+   "vertices": 384,
+   "sampleSpan": [
+    0.880005,
+    0.879999,
+    7.46679
+   ],
+   "span": [
+    93.880005,
+    82.880005,
+    9.427536
+   ],
+   "bevel": 0,
+   "coords": "74d377ae89b6462ec896b2ac49c549beb3a0f24fcd91e393a5270b88421c2e2d"
+  },
+  "Hedge": {
+   "group": "Terrace | pool and planting",
+   "part": "Hedge",
+   "vertices": 32,
+   "sampleSpan": [
+    65.0,
+    1.68,
+    2.0
+   ],
+   "span": [
+    66.339996,
+    62.139999,
+    2.0
+   ],
+   "bevel": 0.32,
+   "coords": "2faa0c6ea78768e47573053052ceeaa40704eabe75091b06362f6833fbfbf9b2"
+  },
+  "Bench foot": {
+   "group": "Terrace | pool and planting",
+   "part": "Bench foot",
+   "vertices": 128,
+   "sampleSpan": [
+    0.339996,
+    0.340004,
+    1.72
+   ],
+   "span": [
+    29.339996,
+    2.220001,
+    1.72
+   ],
+   "bevel": 0,
+   "coords": "db368baf365963a57b6eeb596eb2edce906fc6f416ec5d720f582bb357cb9ceb"
+  },
+  "Bench back": {
+   "group": "Terrace | pool and planting",
+   "part": "Bench back",
+   "vertices": 80,
+   "sampleSpan": [
+    0.295914,
+    0.761909,
+    2.642972
+   ],
+   "span": [
+    29.295914,
+    0.761909,
+    2.642972
+   ],
+   "bevel": 0,
+   "coords": "10efff4e4b1f5991ab01c77d68ea26cfc375cf38385350227b9153429c357110"
+  },
+  "Seat slat": {
+   "group": "Terrace | pool and planting",
+   "part": "Seat slat",
+   "vertices": 64,
+   "sampleSpan": [
+    7.959999,
+    0.580002,
+    0.31
+   ],
+   "span": [
+    30.960003,
+    2.590004,
+    0.31
+   ],
+   "bevel": 0.06,
+   "coords": "58e02d73d27cd4cdb9daa6b5b853e61ac1f6e1084b9cd5b6eec89888e0fcaa6f"
+  },
+  "Back slat": {
+   "group": "Terrace | pool and planting",
+   "part": "Back slat",
+   "vertices": 48,
+   "sampleSpan": [
+    7.959999,
+    0.260002,
+    0.59
+   ],
+   "span": [
+    30.960003,
+    0.540001,
+    1.97
+   ],
+   "bevel": 0.06,
+   "coords": "bfc1e109ec21e403825d73461ad6b49b41308637d6e66853090b384b9f25dfd5"
+  }
+ }
+}

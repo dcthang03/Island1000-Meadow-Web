@@ -1,0 +1,63 @@
+{
+  "readyMs": 1466,
+  "fps": 42.049197561080675,
+  "medianDraw": 14.100000001490116,
+  "p95Draw": 17,
+  "count": 84,
+  "sprites": 84,
+  "transfer": 4469359,
+  "art": [
+    [
+      "architectural_realism_v1/harbor-blender/quay.webp",
+      218622
+    ],
+    [
+      "architectural_realism_v1/harbor-blender/ship-out.webp",
+      42646
+    ],
+    [
+      "architectural_realism_v1/landmarks-blender/day/01-thu-vien.webp",
+      43258
+    ],
+    [
+      "architectural_realism_v1/landmarks-blender/day/02-dai-thien-van.webp",
+      37342
+    ],
+    [
+      "architectural_realism_v1/landmarks-blender/day/03-bao-tang.webp",
+      33738
+    ],
+    [
+      "architectural_realism_v1/landmarks-blender/day/07-thien-vien.webp",
+      38248
+    ],
+    [
+      "architectural_realism_v1/landmarks-blender/day/00-quoc-hoi.webp",
+      103878
+    ],
+    [
+      "architectural_realism_v1/landmarks-blender/day/05-nha-thi-dau.webp",
+      41130
+    ],
+    [
+      "architectural_realism_v1/landmarks-blender/day/04-nhac-vien.webp",
+      42626
+    ],
+    [
+      "architectural_realism_v1/landmarks-blender/day/06-quang-truong.webp",
+      45714
+    ],
+    [
+      "architectural_realism_v1/landmarks-blender/day/09-den-thien-cau.webp",
+      36320
+    ],
+    [
+      "architectural_realism_v1/landmarks-blender/day/08-vuon-thuc-vat.webp",
+      47968
+    ],
+    [
+      "architectural_realism_v1/houses-blender/city.webp",
+      1839370
+    ]
+  ]
+}

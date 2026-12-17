@@ -5,6 +5,11 @@ let carsOn = true
 const fleet = [], nodes = new Map(), traffic = document.getElementById('traffic')
 let lastTime = 0
 function populate(edges) {
+  if(transit){
+    fleet.push(...transit.fleet)
+    requestAnimationFrame(animate)
+    return
+  }
   function node(id) {
     if (!nodes.has(id)) {
       let [x, y] = id.split(',').map(Number);
@@ -32,6 +37,7 @@ function populate(edges) {
 }
 
 function advance(dt) {
+  if(transit)return transit.advance(dt)
   for (let car of fleet) {
     let {e, t} = car, b = e.b, left = e.len - t
     if (e.a.owner === car && t > 25) e.a.owner = null
@@ -65,6 +71,7 @@ function advance(dt) {
 }
 
 function pose(car) {
+  if(transit)return {...car.p,car}
   let {e, t, next} = car, {u, v, a, b, len} = e
   let x = a.x + u * t - v * 5, y = a.y + v * t + u * 5
   // Keep the centre five units to the right of the road axis.

@@ -1,0 +1,6268 @@
+{
+  "00-quoc-hoi": {
+    "id": "00-quoc-hoi",
+    "label": "Quốc hội Hải Đăng",
+    "phase": "B",
+    "kind": "parliament",
+    "blend": "blender/models/parliament/00-quoc-hoi.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 8.44,
+    "history": [
+      [
+        "2026-12-17 14:12:44",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:12:44",
+        "Failed"
+      ],
+      [
+        "2026-12-17 14:12:46",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:12:46",
+        "Failed"
+      ],
+      [
+        "2026-12-17 14:13:07",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:13:08",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:13:08",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:13:16",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/landmarks-blender/day/00-quoc-hoi.webp",
+      "assets/models/landmarks-blender/lights/00-quoc-hoi.webp"
+    ],
+    "dimensions": [
+      [
+        1152,
+        1080
+      ],
+      [
+        800,
+        750
+      ]
+    ],
+    "frames": [],
+    "signature": "e578ad69fd452860e429fc50a2bc7f82f0b589969d9f7c0a95816938d59bb80d",
+    "blendHash": "69ae3917795fb8d943b6c4c2641f4fa813937f621f6806450fddfc3e61e5dbe6",
+    "alpha": [
+      152,
+      260,
+      1001,
+      984
+    ],
+    "totalSeconds": 9.28,
+    "bytes": [
+      105594,
+      30764
+    ]
+  },
+  "01-thu-vien": {
+    "id": "01-thu-vien",
+    "label": "Thư viện Hải Âu",
+    "phase": "C",
+    "kind": "landmarks",
+    "blend": "blender/models/landmarks/01-thu-vien.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 3.63,
+    "history": [
+      [
+        "2026-12-17 14:16:14",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:16:14",
+        "Failed"
+      ],
+      [
+        "2026-12-17 14:16:24",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:16:24",
+        "Failed"
+      ],
+      [
+        "2026-12-17 14:17:28",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:17:29",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:17:29",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:17:33",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/landmarks-blender/day/01-thu-vien.webp",
+      "assets/models/landmarks-blender/lights/01-thu-vien.webp"
+    ],
+    "dimensions": [
+      [
+        800,
+        750
+      ],
+      [
+        480,
+        450
+      ]
+    ],
+    "frames": [],
+    "signature": "6d24ddbeacaf32e215473d2f52d5010b294102d609792b1462fb3de55628d0a5",
+    "blendHash": "6a37af31eaf2bbf601b211328a76eda8cf04f0a36f096f67b28efcb1dcaaf691",
+    "alpha": [
+      172,
+      332,
+      628,
+      649
+    ],
+    "totalSeconds": 4.46,
+    "bytes": [
+      43792,
+      8664
+    ]
+  },
+  "02-dai-thien-van": {
+    "id": "02-dai-thien-van",
+    "label": "Đài thiên văn Kinh Tuyến",
+    "phase": "C",
+    "kind": "landmarks",
+    "blend": "blender/models/landmarks/02-dai-thien-van.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 3.24,
+    "history": [
+      [
+        "2026-12-17 14:16:14",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:16:14",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:16:14",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:16:19",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:17:33",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:17:33",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:17:33",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:17:36",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/landmarks-blender/day/02-dai-thien-van.webp",
+      "assets/models/landmarks-blender/lights/02-dai-thien-van.webp"
+    ],
+    "dimensions": [
+      [
+        800,
+        750
+      ],
+      [
+        480,
+        450
+      ]
+    ],
+    "frames": [],
+    "signature": "5dcf673d38c0790577a2282625cd4238c0dc0095156b3ce0701aa181802b8636",
+    "blendHash": "a93bb6d6b2977ab3e96a77823cf75a01694586c2f1c485d3e355e3f278d4e2df",
+    "alpha": [
+      176,
+      280,
+      623,
+      647
+    ],
+    "totalSeconds": 3.67,
+    "bytes": [
+      38160,
+      7698
+    ]
+  },
+  "03-bao-tang": {
+    "id": "03-bao-tang",
+    "label": "Bảo tàng Hình Khối",
+    "phase": "C",
+    "kind": "landmarks",
+    "blend": "blender/models/landmarks/03-bao-tang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 3.03,
+    "history": [
+      [
+        "2026-12-17 14:16:19",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:16:19",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:16:19",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:16:22",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:17:36",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:17:37",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:17:37",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:17:40",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/landmarks-blender/day/03-bao-tang.webp",
+      "assets/models/landmarks-blender/lights/03-bao-tang.webp"
+    ],
+    "dimensions": [
+      [
+        800,
+        750
+      ],
+      [
+        480,
+        450
+      ]
+    ],
+    "frames": [],
+    "signature": "dd889b986665ea53b97e59ad2dfa4b927bac48b305086779c68aa38abdee1f5d",
+    "blendHash": "246ee1530ebd57abb63221408cb07c15625db951f11e4ae051d0942ce3d34cc0",
+    "alpha": [
+      161,
+      362,
+      638,
+      655
+    ],
+    "totalSeconds": 3.32,
+    "bytes": [
+      34022,
+      8722
+    ]
+  },
+  "04-nhac-vien": {
+    "id": "04-nhac-vien",
+    "label": "Nhạc viện Sóng Vàng",
+    "phase": "C",
+    "kind": "landmarks",
+    "blend": "blender/models/landmarks/04-nhac-vien.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 3.8,
+    "history": [
+      [
+        "2026-12-17 14:16:26",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:16:27",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:16:27",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:16:30",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:17:41",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:17:42",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:17:42",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:17:46",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/landmarks-blender/day/04-nhac-vien.webp",
+      "assets/models/landmarks-blender/lights/04-nhac-vien.webp"
+    ],
+    "dimensions": [
+      [
+        800,
+        750
+      ],
+      [
+        480,
+        450
+      ]
+    ],
+    "frames": [],
+    "signature": "11ac7d8b090cb37e0f0a23645cc3e3a6dfc627e8fe1b4f753c36b6179654f161",
+    "blendHash": "1cfa4dea910d22415aca882eadfa16cc31c4de1252037f5ffc2924bfc52a71a4",
+    "alpha": [
+      165,
+      337,
+      635,
+      651
+    ],
+    "totalSeconds": 4.5,
+    "bytes": [
+      43342,
+      10026
+    ]
+  },
+  "05-nha-thi-dau": {
+    "id": "05-nha-thi-dau",
+    "label": "Nhà thi đấu Vành Nguyệt",
+    "phase": "C",
+    "kind": "landmarks",
+    "blend": "blender/models/landmarks/05-nha-thi-dau.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 2.97,
+    "history": [
+      [
+        "2026-12-17 14:16:30",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:16:31",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:16:31",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:16:34",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:17:46",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:17:46",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:17:46",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:17:49",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/landmarks-blender/day/05-nha-thi-dau.webp",
+      "assets/models/landmarks-blender/lights/05-nha-thi-dau.webp"
+    ],
+    "dimensions": [
+      [
+        800,
+        750
+      ],
+      [
+        480,
+        450
+      ]
+    ],
+    "frames": [],
+    "signature": "20df6e6e032c8fdd961c6f2b8b7aafdebac7a9292f71ccc0dfd933ef20b6f6db",
+    "blendHash": "e6c94f8d25389b5d2d08d73267bc637059530318ce54f5b1db9a9352ee70b642",
+    "alpha": [
+      134,
+      359,
+      666,
+      669
+    ],
+    "totalSeconds": 3.51,
+    "bytes": [
+      40894,
+      4018
+    ]
+  },
+  "06-quang-truong": {
+    "id": "06-quang-truong",
+    "label": "Quảng trường Chuông Đồng",
+    "phase": "C",
+    "kind": "landmarks",
+    "blend": "blender/models/landmarks/06-quang-truong.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 3.08,
+    "history": [
+      [
+        "2026-12-17 14:16:34",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:16:34",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:16:34",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:16:38",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:17:49",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:17:50",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:17:50",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:17:53",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/landmarks-blender/day/06-quang-truong.webp",
+      "assets/models/landmarks-blender/lights/06-quang-truong.webp"
+    ],
+    "dimensions": [
+      [
+        800,
+        750
+      ],
+      [
+        480,
+        450
+      ]
+    ],
+    "frames": [],
+    "signature": "b00c5f3e9dcb057cb35203434efc506d8d2f3cccc79ee5c11794f578a23b7853",
+    "blendHash": "f3663ec0018ebb5d3b57f329801f85d08049d91e22701b281924c5af77e02101",
+    "alpha": [
+      158,
+      261,
+      642,
+      657
+    ],
+    "totalSeconds": 3.64,
+    "bytes": [
+      45966,
+      4386
+    ]
+  },
+  "07-thien-vien": {
+    "id": "07-thien-vien",
+    "label": "Thiền viện Tĩnh Liên",
+    "phase": "C",
+    "kind": "landmarks",
+    "blend": "blender/models/landmarks/07-thien-vien.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 3.51,
+    "history": [
+      [
+        "2026-12-17 14:16:39",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:16:40",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:16:40",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:16:43",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:17:55",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:17:55",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:17:55",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:17:59",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/landmarks-blender/day/07-thien-vien.webp",
+      "assets/models/landmarks-blender/lights/07-thien-vien.webp"
+    ],
+    "dimensions": [
+      [
+        800,
+        750
+      ],
+      [
+        480,
+        450
+      ]
+    ],
+    "frames": [],
+    "signature": "aa95cfe74f639f5c00468714691e65d980497217c468883d537dc0308820862c",
+    "blendHash": "f2ebe286749e540d909c0e34af8bc061946d5322ca3d953ffaf73764a91fd905",
+    "alpha": [
+      167,
+      348,
+      633,
+      650
+    ],
+    "totalSeconds": 4.17,
+    "bytes": [
+      38186,
+      2652
+    ]
+  },
+  "08-vuon-thuc-vat": {
+    "id": "08-vuon-thuc-vat",
+    "label": "Vườn thực vật Lục Bảo",
+    "phase": "C",
+    "kind": "landmarks",
+    "blend": "blender/models/landmarks/08-vuon-thuc-vat.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 3.27,
+    "history": [
+      [
+        "2026-12-17 14:16:43",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:16:44",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:16:44",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:16:48",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:17:59",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:18:00",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:18:00",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:18:03",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/landmarks-blender/day/08-vuon-thuc-vat.webp",
+      "assets/models/landmarks-blender/lights/08-vuon-thuc-vat.webp"
+    ],
+    "dimensions": [
+      [
+        800,
+        750
+      ],
+      [
+        480,
+        450
+      ]
+    ],
+    "frames": [],
+    "signature": "a64166b1cb6adf730035232be97f1a2a6fd4da09127bc5631253d8c594c890f6",
+    "blendHash": "65a6286a3f29307969e1afc945c696bfd57e65c56bbbdde931c9c5ebfc34b79c",
+    "alpha": [
+      153,
+      380,
+      647,
+      659
+    ],
+    "totalSeconds": 4.14,
+    "bytes": [
+      47770,
+      564
+    ]
+  },
+  "09-den-thien-cau": {
+    "id": "09-den-thien-cau",
+    "label": "Đền Thiên Cầu",
+    "phase": "C",
+    "kind": "landmarks",
+    "blend": "blender/models/landmarks/09-den-thien-cau.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 3.21,
+    "history": [
+      [
+        "2026-12-17 14:16:48",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:16:48",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:16:48",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:16:51",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:18:03",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:18:03",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:18:03",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:18:07",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/landmarks-blender/day/09-den-thien-cau.webp",
+      "assets/models/landmarks-blender/lights/09-den-thien-cau.webp"
+    ],
+    "dimensions": [
+      [
+        800,
+        750
+      ],
+      [
+        480,
+        450
+      ]
+    ],
+    "frames": [],
+    "signature": "5257aaf833b8e74ced82d3dc0f861853ccfcec1be046048b0d93cd6db214ad09",
+    "blendHash": "2b331321d979a68da7bf8fe311efb53959d2f3495296cc47e92ba793bfcc0c75",
+    "alpha": [
+      163,
+      339,
+      637,
+      654
+    ],
+    "totalSeconds": 3.56,
+    "bytes": [
+      36192,
+      262
+    ]
+  },
+  "quay": {
+    "id": "quay",
+    "label": "Thương cảng Meadow",
+    "phase": "D",
+    "kind": "harbor",
+    "blend": "blender/models/harbor/quay.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 9.85,
+    "history": [
+      [
+        "2026-12-17 14:19:06",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:19:07",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:19:07",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:19:17",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/harbor-blender/quay.webp",
+      "assets/models/harbor-blender/quay-lights.webp"
+    ],
+    "dimensions": [
+      [
+        1848,
+        1100
+      ],
+      [
+        1260,
+        750
+      ]
+    ],
+    "frames": [],
+    "signature": "e56ca2348555c6539e3362b7662c147f52816f4713d9fad280ece5c9689fd07d",
+    "blendHash": "3147bf276789f9f54546758ea478ca79a882d1e2bdf2cfec2d928e5df4d42a21",
+    "alpha": [
+      194,
+      190,
+      1653,
+      928
+    ],
+    "totalSeconds": 11.11,
+    "bytes": [
+      221182,
+      16198
+    ]
+  },
+  "steamship": {
+    "id": "steamship",
+    "label": "Tàu hơi nước Meadow",
+    "phase": "E",
+    "kind": "ships",
+    "blend": "blender/models/ships/steamship.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 83.29,
+    "history": [
+      [
+        "2026-12-17 14:20:38",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:20:38",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:20:38",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:22:02",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/harbor-blender/ship-out.webp",
+      "assets/models/harbor-blender/ship-in.webp",
+      "assets/models/harbor-blender/ship-turn.webp",
+      "assets/models/harbor-blender/ship-out-lights.webp",
+      "assets/models/harbor-blender/ship-in-lights.webp",
+      "assets/models/harbor-blender/ship-turn-lights.webp"
+    ],
+    "dimensions": [
+      [
+        576,
+        480
+      ],
+      [
+        432,
+        360
+      ],
+      [
+        2304,
+        1440
+      ],
+      [
+        576,
+        480
+      ],
+      [
+        432,
+        360
+      ],
+      [
+        2304,
+        1440
+      ]
+    ],
+    "frames": [
+      "0D",
+      "1D",
+      "2D",
+      "3D",
+      "4D",
+      "5D",
+      "6D",
+      "7D",
+      "8D",
+      "9D",
+      "10D",
+      "11D",
+      "12D",
+      "13D",
+      "14D",
+      "15D",
+      "16D",
+      "17D",
+      "18D",
+      "19D",
+      "20D",
+      "21D",
+      "22D",
+      "23D",
+      "24D",
+      "25D",
+      "26D",
+      "27D",
+      "28D",
+      "29D",
+      "30D",
+      "31D",
+      "32D",
+      "33D",
+      "34D",
+      "35D",
+      "36D",
+      "37D",
+      "38D",
+      "39D",
+      "40D",
+      "41D",
+      "42D",
+      "43D",
+      "44D",
+      "45D",
+      "46D",
+      "47D",
+      "48D",
+      "0L",
+      "1L",
+      "2L",
+      "3L",
+      "4L",
+      "5L",
+      "6L",
+      "7L",
+      "8L",
+      "9L",
+      "10L",
+      "11L",
+      "12L",
+      "13L",
+      "14L",
+      "15L",
+      "16L",
+      "17L",
+      "18L",
+      "19L",
+      "20L",
+      "21L",
+      "22L",
+      "23L",
+      "24L",
+      "25L",
+      "26L",
+      "27L",
+      "28L",
+      "29L",
+      "30L",
+      "31L",
+      "32L",
+      "33L",
+      "34L",
+      "35L",
+      "36L",
+      "37L",
+      "38L",
+      "39L",
+      "40L",
+      "41L",
+      "42L",
+      "43L",
+      "44L",
+      "45L",
+      "46L",
+      "47L",
+      "48L"
+    ],
+    "signature": "0b55821439d114f2d386a6e885af5f872d82855e7fd947aeefef66862aacae24",
+    "blendHash": "b8623d1d6b5b84df69242a91e28ca7a4b7089840100f064d0edbcdb276cd71ad",
+    "totalSeconds": 83.57,
+    "alpha": [
+      104,
+      94,
+      461,
+      425
+    ],
+    "bytes": [
+      43714,
+      30018,
+      690608,
+      7060,
+      6448,
+      134910
+    ]
+  },
+  "cottage": {
+    "id": "cottage",
+    "label": "Nhà vườn · Nắng",
+    "phase": "A",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/01-nha-vuon-nang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 5.031,
+    "history": [
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/01-nha-vuon-nang.webp",
+      "assets/models/houses-blender/lights/01-nha-vuon-nang.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "blendHash": "5c63dd4158bfd625642120806d4ac61e10809797415c4b3acc47424e4e5f78d4",
+    "alpha": [
+      47,
+      427,
+      848,
+      980
+    ],
+    "bytes": [
+      117872,
+      5174
+    ],
+    "timingSource": "Phase A saved-model test, Read blend to raw lights PNG, reports/approved-timing.json"
+  },
+  "town": {
+    "id": "town",
+    "label": "Nhà phố · Nắng",
+    "phase": "A",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/02-nha-pho-nang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.36,
+    "history": [
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/02-nha-pho-nang.webp",
+      "assets/models/houses-blender/lights/02-nha-pho-nang.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "blendHash": "cbde226c25ff5405652fd958f892e67a9a73c3e2c967a02ce07d4fd32d8d6542",
+    "alpha": [
+      47,
+      308,
+      849,
+      980
+    ],
+    "bytes": [
+      131524,
+      30756
+    ],
+    "timingSource": "Phase A saved-model test, Read blend to raw lights PNG, reports/approved-timing.json"
+  },
+  "brick": {
+    "id": "brick",
+    "label": "Nhà gạch · Nắng",
+    "phase": "A",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/03-nha-gach-nang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 5.328,
+    "history": [
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/03-nha-gach-nang.webp",
+      "assets/models/houses-blender/lights/03-nha-gach-nang.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "blendHash": "ff0d1b05ee4e7aebb585c1f7dfab81d18503d24e5c0eca106e26a796a7cbabb7",
+    "alpha": [
+      48,
+      315,
+      849,
+      980
+    ],
+    "bytes": [
+      128484,
+      24948
+    ],
+    "timingSource": "Phase A saved-model test, Read blend to raw lights PNG, reports/approved-timing.json"
+  },
+  "04-nha-hien-nang": {
+    "id": "04-nha-hien-nang",
+    "label": "Nhà hiên · Nắng",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/04-nha-hien-nang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.84,
+    "history": [
+      [
+        "2026-12-17 14:24:14",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:24:15",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:24:15",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:24:20",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/04-nha-hien-nang.webp",
+      "assets/models/houses-blender/lights/04-nha-hien-nang.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "1f826f03639954825443a2dd9399a1d4245ca347ff1df85c44695090ba59ee94",
+    "blendHash": "08203b3e2af64008e45dd11553987be922a66abc978082a79601b51a6808a07b",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      464,
+      849,
+      980
+    ],
+    "totalSeconds": 5.32,
+    "bytes": [
+      118830,
+      7442
+    ]
+  },
+  "05-nha-lech-tang-nang": {
+    "id": "05-nha-lech-tang-nang",
+    "label": "Nhà lệch tầng · Nắng",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/05-nha-lech-tang-nang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.55,
+    "history": [
+      [
+        "2026-12-17 14:24:20",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:24:20",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:24:20",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:24:25",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/05-nha-lech-tang-nang.webp",
+      "assets/models/houses-blender/lights/05-nha-lech-tang-nang.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "c297fbedca80a5ac2eebeba2ef851a3e5097139aa2d17d0ee8e333266ae62cde",
+    "blendHash": "81e741a0e67b2f32a3ab3a591c3e5a5b63d6b68f9816233b507da3cb15c8176d",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      322,
+      849,
+      980
+    ],
+    "totalSeconds": 5.17,
+    "bytes": [
+      133890,
+      25074
+    ]
+  },
+  "06-nha-mai-doi-nang": {
+    "id": "06-nha-mai-doi-nang",
+    "label": "Nhà mái đôi · Nắng",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/06-nha-mai-doi-nang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.41,
+    "history": [
+      [
+        "2026-12-17 14:24:25",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:24:25",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:24:25",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:24:30",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/06-nha-mai-doi-nang.webp",
+      "assets/models/houses-blender/lights/06-nha-mai-doi-nang.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "ca0e690e2d7e72111816a72915e41f6dc27f49fbc4044ca649661fb0ccff8ec6",
+    "blendHash": "a997e4fade5f5ce05151d6a8b9317ad1a6d9d8aefb883b0329899a0c7fb135a0",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      430,
+      849,
+      980
+    ],
+    "totalSeconds": 4.93,
+    "bytes": [
+      117140,
+      13652
+    ]
+  },
+  "07-nha-san-trong-nang": {
+    "id": "07-nha-san-trong-nang",
+    "label": "Nhà sân trong · Nắng",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/07-nha-san-trong-nang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.42,
+    "history": [
+      [
+        "2026-12-17 14:24:30",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:24:30",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:24:30",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:24:35",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/07-nha-san-trong-nang.webp",
+      "assets/models/houses-blender/lights/07-nha-san-trong-nang.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "efc14486ddc114569a0e61624a470dc01f280009cc67d920bf7fe2b33d1408d0",
+    "blendHash": "d3c634f04c2f3f51effabb2acf2fd825a994503c3eae8fa0331ca71651f546d2",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      442,
+      849,
+      980
+    ],
+    "totalSeconds": 4.93,
+    "bytes": [
+      119760,
+      17162
+    ]
+  },
+  "08-nha-san-thuong-nang": {
+    "id": "08-nha-san-thuong-nang",
+    "label": "Nhà sân thượng · Nắng",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/08-nha-san-thuong-nang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.44,
+    "history": [
+      [
+        "2026-12-17 14:24:35",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:24:35",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:24:35",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:24:40",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/08-nha-san-thuong-nang.webp",
+      "assets/models/houses-blender/lights/08-nha-san-thuong-nang.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "3336d31cf22eee12daddbe00bcf464e1f38e4424770bab1afa5f7cc1edbe3338",
+    "blendHash": "c33ca725fd594041feb6cd50e4dab08bad32e94c0df844902c1cd010195a582e",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      366,
+      849,
+      980
+    ],
+    "totalSeconds": 4.9,
+    "bytes": [
+      127444,
+      24496
+    ]
+  },
+  "09-nha-goc-nang": {
+    "id": "09-nha-goc-nang",
+    "label": "Nhà góc · Nắng",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/09-nha-goc-nang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 5.09,
+    "history": [
+      [
+        "2026-12-17 14:24:41",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:24:42",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:24:42",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:24:47",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/09-nha-goc-nang.webp",
+      "assets/models/houses-blender/lights/09-nha-goc-nang.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "065b3d487da1cc146935d8bcfa1e5c62abfe72a3d10ec6a2c2a21e105446cb5c",
+    "blendHash": "85f1268a6618d4acf799c0067a56f455cf6585831a6e4ffc8a9086e2ed3a6177",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      325,
+      849,
+      980
+    ],
+    "totalSeconds": 5.63,
+    "bytes": [
+      143418,
+      27574
+    ]
+  },
+  "10-nha-ho-boi-nang": {
+    "id": "10-nha-ho-boi-nang",
+    "label": "Nhà hồ bơi · Nắng",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/10-nha-ho-boi-nang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.47,
+    "history": [
+      [
+        "2026-12-17 14:24:47",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:24:47",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:24:47",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:24:52",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/10-nha-ho-boi-nang.webp",
+      "assets/models/houses-blender/lights/10-nha-ho-boi-nang.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "5607bfe58d27f8bca1dd76052f604592c31c3b655289b868f91c312940670b7c",
+    "blendHash": "0fb3f703c3f13ea1ea3ce6e9abbacc3259380fb9e8fdeffb9af0bf944d55b45a",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      442,
+      849,
+      980
+    ],
+    "totalSeconds": 4.94,
+    "bytes": [
+      126012,
+      17792
+    ]
+  },
+  "11-nha-vuon-bien": {
+    "id": "11-nha-vuon-bien",
+    "label": "Nhà vườn · Biển",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/11-nha-vuon-bien.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.57,
+    "history": [
+      [
+        "2026-12-17 14:24:52",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:24:52",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:24:52",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:24:57",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/11-nha-vuon-bien.webp",
+      "assets/models/houses-blender/lights/11-nha-vuon-bien.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "6bb84960db80340ae2419b0c206b9f8e73082bde1348949f043828240560ecc8",
+    "blendHash": "1654012bcbe40022b8675752e6973573a3c01a5d3aa6724f03737c60385c0a52",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      349,
+      848,
+      980
+    ],
+    "totalSeconds": 5.01,
+    "bytes": [
+      120048,
+      31080
+    ]
+  },
+  "12-nha-pho-bien": {
+    "id": "12-nha-pho-bien",
+    "label": "Nhà phố · Biển",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/12-nha-pho-bien.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.58,
+    "history": [
+      [
+        "2026-12-17 14:24:57",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:24:57",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:24:57",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:25:02",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/12-nha-pho-bien.webp",
+      "assets/models/houses-blender/lights/12-nha-pho-bien.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "e31387a4c42c2893de9c3b159b59c657ce8c35c3f8127bf0a75931c06b3c23f3",
+    "blendHash": "dec35786264cf8fb377574fa11993d52419fe7081a966349f2ae3db3d3e06a1c",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      226,
+      849,
+      980
+    ],
+    "totalSeconds": 5.05,
+    "bytes": [
+      165240,
+      46840
+    ]
+  },
+  "13-nha-gach-bien": {
+    "id": "13-nha-gach-bien",
+    "label": "Nhà gạch · Biển",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/13-nha-gach-bien.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 5.46,
+    "history": [
+      [
+        "2026-12-17 14:25:02",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:25:03",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:25:03",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:25:08",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/13-nha-gach-bien.webp",
+      "assets/models/houses-blender/lights/13-nha-gach-bien.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "488e9eb9d8b6250b45756fc9453a2e21137a384c088268c5df835003c2bcaeb2",
+    "blendHash": "2115850692c0f2ed5ff9c7ef0f890078dc5ac45ab4191069cfb59df72b1fac2f",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      248,
+      848,
+      980
+    ],
+    "totalSeconds": 6.41,
+    "bytes": [
+      157240,
+      41200
+    ]
+  },
+  "14-nha-hien-bien": {
+    "id": "14-nha-hien-bien",
+    "label": "Nhà hiên · Biển",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/14-nha-hien-bien.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.96,
+    "history": [
+      [
+        "2026-12-17 14:25:10",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:25:10",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:25:10",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:25:15",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/14-nha-hien-bien.webp",
+      "assets/models/houses-blender/lights/14-nha-hien-bien.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "5b12b49f943456fa50f744b93e2a19c80a1e79efa3f778c5c6f53e2e0b536e9f",
+    "blendHash": "7dfc6208b7a154df979eb43feabff5514ddb63dc7f2bef43f41428c4538a295d",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      351,
+      849,
+      980
+    ],
+    "totalSeconds": 5.33,
+    "bytes": [
+      114092,
+      25442
+    ]
+  },
+  "15-nha-lech-tang-bien": {
+    "id": "15-nha-lech-tang-bien",
+    "label": "Nhà lệch tầng · Biển",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/15-nha-lech-tang-bien.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.66,
+    "history": [
+      [
+        "2026-12-17 14:25:15",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:25:16",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:25:16",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:25:20",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/15-nha-lech-tang-bien.webp",
+      "assets/models/houses-blender/lights/15-nha-lech-tang-bien.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "944ec14f3f754c608ab88edf9aa538a11a402d4c01c260a97090ece2452ae8f3",
+    "blendHash": "bbd25a85aef022f84b2552abc0c829fc076e5b0dff195b9452ca5db3dd55fd52",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      243,
+      849,
+      980
+    ],
+    "totalSeconds": 5.09,
+    "bytes": [
+      142080,
+      40400
+    ]
+  },
+  "16-nha-mai-doi-bien": {
+    "id": "16-nha-mai-doi-bien",
+    "label": "Nhà mái đôi · Biển",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/16-nha-mai-doi-bien.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.69,
+    "history": [
+      [
+        "2026-12-17 14:25:20",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:25:21",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:25:21",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:25:26",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/16-nha-mai-doi-bien.webp",
+      "assets/models/houses-blender/lights/16-nha-mai-doi-bien.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "a67c24ad8f617de4f0cb7eb901d6d071144ffb5338c2c94e930e6c141cac80a6",
+    "blendHash": "94b2b9e3a0afc4ef426c47ea536c87778e246f4dd650a64b9e73dbe465daa50c",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      360,
+      849,
+      980
+    ],
+    "totalSeconds": 5.11,
+    "bytes": [
+      124560,
+      29834
+    ]
+  },
+  "17-nha-san-trong-bien": {
+    "id": "17-nha-san-trong-bien",
+    "label": "Nhà sân trong · Biển",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/17-nha-san-trong-bien.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.75,
+    "history": [
+      [
+        "2026-12-17 14:25:26",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:25:26",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:25:26",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:25:31",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/17-nha-san-trong-bien.webp",
+      "assets/models/houses-blender/lights/17-nha-san-trong-bien.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "fe4fc297df9f5afec9c38252af91612202ff9c18f32dae49c1f7bf0fec297477",
+    "blendHash": "164e94ef76e74325dbc3df9c4708ea102b763bca6ee0e60613a1e73e374a6dd6",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      317,
+      849,
+      980
+    ],
+    "totalSeconds": 5.15,
+    "bytes": [
+      128490,
+      32864
+    ]
+  },
+  "18-nha-san-thuong-bien": {
+    "id": "18-nha-san-thuong-bien",
+    "label": "Nhà sân thượng · Biển",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/18-nha-san-thuong-bien.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.82,
+    "history": [
+      [
+        "2026-12-17 14:25:31",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:25:31",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:25:31",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:25:36",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/18-nha-san-thuong-bien.webp",
+      "assets/models/houses-blender/lights/18-nha-san-thuong-bien.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "df8a7a8cbab2cab5bc1710afcc577f127be58b5c312047cd7824cb14a4db8b4f",
+    "blendHash": "85097e1d745ffa338d971b8025786e61f56e6a76017f3dabe789cfb4af2a4547",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      368,
+      849,
+      980
+    ],
+    "totalSeconds": 5.2,
+    "bytes": [
+      111760,
+      27750
+    ]
+  },
+  "19-nha-goc-bien": {
+    "id": "19-nha-goc-bien",
+    "label": "Nhà góc · Biển",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/19-nha-goc-bien.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 5.08,
+    "history": [
+      [
+        "2026-12-17 14:25:38",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:25:38",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:25:38",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:25:43",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/19-nha-goc-bien.webp",
+      "assets/models/houses-blender/lights/19-nha-goc-bien.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "c5b9f8af884d11a29b6a0f1febe064e931452229befe6b60416138c9fae62b7c",
+    "blendHash": "1d3beda4eefc9b4e06a7d8fa071d7436abca5ba7dedd753235c617f3b566eebc",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      213,
+      848,
+      980
+    ],
+    "totalSeconds": 5.46,
+    "bytes": [
+      161610,
+      41396
+    ]
+  },
+  "20-nha-ho-boi-bien": {
+    "id": "20-nha-ho-boi-bien",
+    "label": "Nhà hồ bơi · Biển",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/20-nha-ho-boi-bien.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.63,
+    "history": [
+      [
+        "2026-12-17 14:25:43",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:25:43",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:25:43",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:25:48",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/20-nha-ho-boi-bien.webp",
+      "assets/models/houses-blender/lights/20-nha-ho-boi-bien.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "218d53e089a18f9e8d55449b78fcdf79d8e35e62e7a376055527b00ca78e0e8a",
+    "blendHash": "b739769577356ecc3e2b334ab20b72c0332b59502a0eece35eb1ac1fc0e51305",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      325,
+      849,
+      980
+    ],
+    "totalSeconds": 5.01,
+    "bytes": [
+      128736,
+      35608
+    ]
+  },
+  "21-nha-vuon-thong": {
+    "id": "21-nha-vuon-thong",
+    "label": "Nhà vườn · Thông",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/21-nha-vuon-thong.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.4,
+    "history": [
+      [
+        "2026-12-17 14:25:48",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:25:48",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:25:48",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:25:53",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/21-nha-vuon-thong.webp",
+      "assets/models/houses-blender/lights/21-nha-vuon-thong.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "92b1fefd10e950573f134d7f8958d08016de62dd341a401c0adae0fac3493edb",
+    "blendHash": "8882f6a25a8b5dd843abd14e6bc9dc29e38309eca9b3b86c2541b2b48415c108",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      404,
+      848,
+      980
+    ],
+    "totalSeconds": 4.74,
+    "bytes": [
+      105124,
+      9696
+    ]
+  },
+  "22-nha-pho-thong": {
+    "id": "22-nha-pho-thong",
+    "label": "Nhà phố · Thông",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/22-nha-pho-thong.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.73,
+    "history": [
+      [
+        "2026-12-17 14:25:53",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:25:53",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:25:53",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:25:58",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/22-nha-pho-thong.webp",
+      "assets/models/houses-blender/lights/22-nha-pho-thong.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "fa9737a6887b222217b61be4797afc7ad28972507aaa586ad09d30d3675cb927",
+    "blendHash": "8801cbbe8d0362c99f0764594ea983644183c541676096146cf4f20e056e1894",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      101,
+      848,
+      980
+    ],
+    "totalSeconds": 5.2,
+    "bytes": [
+      189236,
+      46894
+    ]
+  },
+  "23-nha-gach-thong": {
+    "id": "23-nha-gach-thong",
+    "label": "Nhà gạch · Thông",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/23-nha-gach-thong.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 5.04,
+    "history": [
+      [
+        "2026-12-17 14:25:58",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:25:59",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:25:59",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:26:04",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/23-nha-gach-thong.webp",
+      "assets/models/houses-blender/lights/23-nha-gach-thong.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "4578dcf89593f8138de3a4098398c154755258027e2393e57018d775526fab28",
+    "blendHash": "e50d087f4c66cb5ae2f93763668f1d59df3cd9bb03970f0f295dee3f2b65e081",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      311,
+      849,
+      980
+    ],
+    "totalSeconds": 5.73,
+    "bytes": [
+      127216,
+      19816
+    ]
+  },
+  "24-nha-hien-thong": {
+    "id": "24-nha-hien-thong",
+    "label": "Nhà hiên · Thông",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/24-nha-hien-thong.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.78,
+    "history": [
+      [
+        "2026-12-17 14:26:05",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:26:06",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:26:06",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:26:11",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/24-nha-hien-thong.webp",
+      "assets/models/houses-blender/lights/24-nha-hien-thong.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "0a8c3af878700fad0d07d8a2077a3834b31d57b827b1eec9b361d548fda35cf7",
+    "blendHash": "a5c1d12aecf9ee365fed9aade2ea86d8f9b64d3d1e4b262eba3b7fa0d64bb65d",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      416,
+      849,
+      980
+    ],
+    "totalSeconds": 5.12,
+    "bytes": [
+      103328,
+      6630
+    ]
+  },
+  "25-nha-lech-tang-thong": {
+    "id": "25-nha-lech-tang-thong",
+    "label": "Nhà lệch tầng · Thông",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/25-nha-lech-tang-thong.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.47,
+    "history": [
+      [
+        "2026-12-17 14:26:11",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:26:11",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:26:11",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:26:15",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/25-nha-lech-tang-thong.webp",
+      "assets/models/houses-blender/lights/25-nha-lech-tang-thong.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "f18d85e1c22348b9c148bd40ec9046d0ff51cbef20d90f049be2e99c6e35601c",
+    "blendHash": "c42ead6efb6b3595c4c6933e6a86b1b8cd94cfb5400ed413de6cd5b8ba1b7bff",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      294,
+      849,
+      980
+    ],
+    "totalSeconds": 4.81,
+    "bytes": [
+      117694,
+      20338
+    ]
+  },
+  "26-nha-mai-doi-thong": {
+    "id": "26-nha-mai-doi-thong",
+    "label": "Nhà mái đôi · Thông",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/26-nha-mai-doi-thong.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.39,
+    "history": [
+      [
+        "2026-12-17 14:26:15",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:26:16",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:26:16",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:26:20",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/26-nha-mai-doi-thong.webp",
+      "assets/models/houses-blender/lights/26-nha-mai-doi-thong.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "8c73cda5c87b1795784d9dc94d2df5064802885c8b8036bb638bbd56f8f1841e",
+    "blendHash": "1a3d41a8363c3ff838bfac95bdba57e39efa5c6c5f927ebb4bab597e446f9c15",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      48,
+      413,
+      849,
+      980
+    ],
+    "totalSeconds": 4.73,
+    "bytes": [
+      101884,
+      11676
+    ]
+  },
+  "27-nha-san-trong-thong": {
+    "id": "27-nha-san-trong-thong",
+    "label": "Nhà sân trong · Thông",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/27-nha-san-trong-thong.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.53,
+    "history": [
+      [
+        "2026-12-17 14:26:20",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:26:20",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:26:20",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:26:25",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/27-nha-san-trong-thong.webp",
+      "assets/models/houses-blender/lights/27-nha-san-trong-thong.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "3d9319e6d627f265892d94152a4d7be29782f3e4eccf92ba7071dfb18ab9a544",
+    "blendHash": "1ee6960192b836814aadf6f14f7507d3ddd34e41c94167fceea0e33f55f5fd77",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      400,
+      849,
+      980
+    ],
+    "totalSeconds": 4.87,
+    "bytes": [
+      106498,
+      14614
+    ]
+  },
+  "28-nha-san-thuong-thong": {
+    "id": "28-nha-san-thuong-thong",
+    "label": "Nhà sân thượng · Thông",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/28-nha-san-thuong-thong.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.56,
+    "history": [
+      [
+        "2026-12-17 14:26:25",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:26:25",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:26:25",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:26:30",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/28-nha-san-thuong-thong.webp",
+      "assets/models/houses-blender/lights/28-nha-san-thuong-thong.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "74dd64a77529b6d55afb40bef952dec0af548392f9203aa0ec661435486362b0",
+    "blendHash": "61e796769afa08b1255584270325d49a7cdf458f7671fafb01cd8d685edce69a",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      357,
+      849,
+      980
+    ],
+    "totalSeconds": 4.88,
+    "bytes": [
+      119914,
+      20346
+    ]
+  },
+  "29-nha-goc-thong": {
+    "id": "29-nha-goc-thong",
+    "label": "Nhà góc · Thông",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/29-nha-goc-thong.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 5.0,
+    "history": [
+      [
+        "2026-12-17 14:26:31",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:26:32",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:26:32",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:26:37",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/29-nha-goc-thong.webp",
+      "assets/models/houses-blender/lights/29-nha-goc-thong.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "fea6fad0ffbcf2ba77233aaf9bc1d5ca724208cc05a647b5cd0653a7abaa2d91",
+    "blendHash": "278b578549fad5a4544455fe8431d39d3b82761a0f9fdd5e34e54cf1ac9dd77b",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      302,
+      849,
+      980
+    ],
+    "totalSeconds": 5.36,
+    "bytes": [
+      123636,
+      20824
+    ]
+  },
+  "30-nha-ho-boi-thong": {
+    "id": "30-nha-ho-boi-thong",
+    "label": "Nhà hồ bơi · Thông",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/30-nha-ho-boi-thong.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.45,
+    "history": [
+      [
+        "2026-12-17 14:26:37",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:26:37",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:26:37",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:26:42",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/30-nha-ho-boi-thong.webp",
+      "assets/models/houses-blender/lights/30-nha-ho-boi-thong.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "24ba5523daeff49e93ba3bb827ed6184259353609acef264897d1fab56284375",
+    "blendHash": "3a83ce5e13cad73e2e6ed7d2cb5c6aec6bdb269ca7de019f72eb11397fdfd1b9",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      397,
+      849,
+      980
+    ],
+    "totalSeconds": 4.78,
+    "bytes": [
+      107130,
+      14078
+    ]
+  },
+  "31-nha-vuon-dao": {
+    "id": "31-nha-vuon-dao",
+    "label": "Nhà vườn · Đào",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/31-nha-vuon-dao.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.59,
+    "history": [
+      [
+        "2026-12-17 14:26:42",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:26:42",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:26:42",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:26:47",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/31-nha-vuon-dao.webp",
+      "assets/models/houses-blender/lights/31-nha-vuon-dao.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "40b81760e98a5c41f8eb4eba5affb13b956ff6de1713fdbef9272db5ab37915d",
+    "blendHash": "ed35d5f4eb10bea32d22574ecdf7215a53d07828ec649428effddc2069fa03bc",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      309,
+      849,
+      980
+    ],
+    "totalSeconds": 5.09,
+    "bytes": [
+      122390,
+      22604
+    ]
+  },
+  "32-nha-pho-dao": {
+    "id": "32-nha-pho-dao",
+    "label": "Nhà phố · Đào",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/32-nha-pho-dao.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.53,
+    "history": [
+      [
+        "2026-12-17 14:26:47",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:26:47",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:26:47",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:26:52",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/32-nha-pho-dao.webp",
+      "assets/models/houses-blender/lights/32-nha-pho-dao.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "c23a8e37690dcfd3279e3d0c72622c07ee37110b2040c8caac6953325aff1c97",
+    "blendHash": "8e5cb4acb4fade047ebc3dbc0941da780bc042c8ff3daf01a5d276e9b3df0422",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      309,
+      849,
+      980
+    ],
+    "totalSeconds": 5.06,
+    "bytes": [
+      134440,
+      32896
+    ]
+  },
+  "33-nha-gach-dao": {
+    "id": "33-nha-gach-dao",
+    "label": "Nhà gạch · Đào",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/33-nha-gach-dao.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 5.38,
+    "history": [
+      [
+        "2026-12-17 14:26:52",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:26:53",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:26:53",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:26:58",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/33-nha-gach-dao.webp",
+      "assets/models/houses-blender/lights/33-nha-gach-dao.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "0de99eb7c3883419d2c66ba7663fef978338c6bc67596718591bcad49f86d10f",
+    "blendHash": "8fb98faa6f8be6f177ff0276b15771ec02c31952c1e5d4515116b6f7aeed8884",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      204,
+      849,
+      980
+    ],
+    "totalSeconds": 6.56,
+    "bytes": [
+      161880,
+      30226
+    ]
+  },
+  "34-nha-hien-dao": {
+    "id": "34-nha-hien-dao",
+    "label": "Nhà hiên · Đào",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/34-nha-hien-dao.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.96,
+    "history": [
+      [
+        "2026-12-17 14:27:00",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:27:01",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:27:01",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:27:05",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/34-nha-hien-dao.webp",
+      "assets/models/houses-blender/lights/34-nha-hien-dao.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "bade2aaff78b335f7ffe8fb28060555c99ae7bc2780be0d2621f1cd761c46546",
+    "blendHash": "e404c6751e7f8b048f6420a93e246bb983c9bbf5fa6baae74ce0188a1bdd7d72",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      321,
+      849,
+      980
+    ],
+    "totalSeconds": 5.41,
+    "bytes": [
+      120276,
+      20468
+    ]
+  },
+  "35-nha-lech-tang-dao": {
+    "id": "35-nha-lech-tang-dao",
+    "label": "Nhà lệch tầng · Đào",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/35-nha-lech-tang-dao.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.76,
+    "history": [
+      [
+        "2026-12-17 14:27:06",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:27:06",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:27:06",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:27:11",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/35-nha-lech-tang-dao.webp",
+      "assets/models/houses-blender/lights/35-nha-lech-tang-dao.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "ca37bf4e81417800db8eab32d440b4b0b1293718a5eb0c269cdd383115b7c0e1",
+    "blendHash": "ca10c25296d77c90ee5e1fdacd5108b5df623292eae379f5ca8972214e7c8f87",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      48,
+      204,
+      849,
+      980
+    ],
+    "totalSeconds": 5.32,
+    "bytes": [
+      145070,
+      35792
+    ]
+  },
+  "36-nha-mai-doi-dao": {
+    "id": "36-nha-mai-doi-dao",
+    "label": "Nhà mái đôi · Đào",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/36-nha-mai-doi-dao.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.62,
+    "history": [
+      [
+        "2026-12-17 14:27:11",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:27:11",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:27:11",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:27:16",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/36-nha-mai-doi-dao.webp",
+      "assets/models/houses-blender/lights/36-nha-mai-doi-dao.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "6c2ba45e7f8ae3d9d986acb343bea53fcbb1be9eb93a60ce966a6f2240164cf7",
+    "blendHash": "254021e7361e951ed5d91d1b3269dc74c1cc325316fc851c7771ac407321d45b",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      326,
+      849,
+      980
+    ],
+    "totalSeconds": 5.22,
+    "bytes": [
+      133142,
+      25554
+    ]
+  },
+  "37-nha-san-trong-dao": {
+    "id": "37-nha-san-trong-dao",
+    "label": "Nhà sân trong · Đào",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/37-nha-san-trong-dao.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.54,
+    "history": [
+      [
+        "2026-12-17 14:27:16",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:27:17",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:27:17",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:27:21",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/37-nha-san-trong-dao.webp",
+      "assets/models/houses-blender/lights/37-nha-san-trong-dao.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "414762d2478b5a21affd2da0e4e588033769ded54ecfa7b971a3c56409664655",
+    "blendHash": "0e12ebe24d29e8c6000eabfd78edc6b4b87af678779225fc642f2d9b20de2b3a",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      48,
+      308,
+      849,
+      980
+    ],
+    "totalSeconds": 5.05,
+    "bytes": [
+      130916,
+      29730
+    ]
+  },
+  "38-nha-san-thuong-dao": {
+    "id": "38-nha-san-thuong-dao",
+    "label": "Nhà sân thượng · Đào",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/38-nha-san-thuong-dao.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.44,
+    "history": [
+      [
+        "2026-12-17 14:27:21",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:27:22",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:27:22",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:27:26",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/38-nha-san-thuong-dao.webp",
+      "assets/models/houses-blender/lights/38-nha-san-thuong-dao.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "d3fc4cf62b0be763a86f7bbdc38f8c84425ef3b9478e6a40fe49b8b9e1fb2a4e",
+    "blendHash": "e14f5e9ff0618c3392785e54a997e67e3cac3e4cb4356cd2d67442bb33eb89f4",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      366,
+      849,
+      980
+    ],
+    "totalSeconds": 4.86,
+    "bytes": [
+      120784,
+      23248
+    ]
+  },
+  "39-nha-goc-dao": {
+    "id": "39-nha-goc-dao",
+    "label": "Nhà góc · Đào",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/39-nha-goc-dao.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 5.37,
+    "history": [
+      [
+        "2026-12-17 14:27:28",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:27:28",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:27:28",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:27:34",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/39-nha-goc-dao.webp",
+      "assets/models/houses-blender/lights/39-nha-goc-dao.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "67ee291ef9a2ad20f9ab34b38eed79723d7453725d7dae4f06816dd03ec20972",
+    "blendHash": "48f9a9be2c5c8b8c4bea802342082dcfdfce6b970cd20c5fc1ad6ae8779089e0",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      247,
+      849,
+      980
+    ],
+    "totalSeconds": 5.91,
+    "bytes": [
+      147152,
+      34596
+    ]
+  },
+  "40-nha-ho-boi-dao": {
+    "id": "40-nha-ho-boi-dao",
+    "label": "Nhà hồ bơi · Đào",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/40-nha-ho-boi-dao.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.67,
+    "history": [
+      [
+        "2026-12-17 14:27:34",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:27:34",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:27:34",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:27:39",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/40-nha-ho-boi-dao.webp",
+      "assets/models/houses-blender/lights/40-nha-ho-boi-dao.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "22591e45faca374fdb40324e0e58e1e2f3b8c60312fe2ffbf56eadcc4abb15e8",
+    "blendHash": "b1d70a76b7380d5e24794ae78d33cc000e809264e90dc996d7da92143cc0f180",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      306,
+      849,
+      980
+    ],
+    "totalSeconds": 5.1,
+    "bytes": [
+      131800,
+      30300
+    ]
+  },
+  "41-nha-vuon-trang": {
+    "id": "41-nha-vuon-trang",
+    "label": "Nhà vườn · Trăng",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/41-nha-vuon-trang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.52,
+    "history": [
+      [
+        "2026-12-17 14:27:39",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:27:39",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:27:39",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:27:43",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/41-nha-vuon-trang.webp",
+      "assets/models/houses-blender/lights/41-nha-vuon-trang.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "497b18f9db380a817e3786e8b2c563fb45f0ea91d5e4248f844d3e1698fa2291",
+    "blendHash": "368a95c3938e2f860bd3ab58db15b410d2360591eec75a932794b09b096539f9",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      213,
+      849,
+      980
+    ],
+    "totalSeconds": 4.82,
+    "bytes": [
+      141386,
+      38138
+    ]
+  },
+  "42-nha-pho-trang": {
+    "id": "42-nha-pho-trang",
+    "label": "Nhà phố · Trăng",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/42-nha-pho-trang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 5.39,
+    "history": [
+      [
+        "2026-12-17 14:27:43",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:27:44",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:27:44",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:27:49",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/42-nha-pho-trang.webp",
+      "assets/models/houses-blender/lights/42-nha-pho-trang.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "24b58f99374e77babceaeb352cec16fc74d4bdfccd60caf5cd37b8d62e8e9bf0",
+    "blendHash": "f57e345c4f4684542453a231b3071fbbfd11d7c07a9c43ea83b42c0322e6aad6",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      237,
+      849,
+      980
+    ],
+    "totalSeconds": 5.69,
+    "bytes": [
+      126898,
+      45362
+    ]
+  },
+  "43-nha-gach-trang": {
+    "id": "43-nha-gach-trang",
+    "label": "Nhà gạch · Trăng",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/43-nha-gach-trang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 6.25,
+    "history": [
+      [
+        "2026-12-17 14:27:49",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:27:51",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:27:51",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:27:57",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/43-nha-gach-trang.webp",
+      "assets/models/houses-blender/lights/43-nha-gach-trang.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "65c8b663a934b57242da3258ba7287b81fa527fa41303148dcddc44e729b1c03",
+    "blendHash": "21b5b5bdcea08fffebcef79cfba9313a99f34c563ae6b50d173c838b2791fd08",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      138,
+      849,
+      980
+    ],
+    "totalSeconds": 7.58,
+    "bytes": [
+      171894,
+      49116
+    ]
+  },
+  "44-nha-hien-trang": {
+    "id": "44-nha-hien-trang",
+    "label": "Nhà hiên · Trăng",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/44-nha-hien-trang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 5.24,
+    "history": [
+      [
+        "2026-12-17 14:27:58",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:27:59",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:27:59",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:28:04",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/44-nha-hien-trang.webp",
+      "assets/models/houses-blender/lights/44-nha-hien-trang.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "421de10b546e78c03bcc214d156b36eff7193edb6af0f2ca10cab6eac56ca487",
+    "blendHash": "25dda4e6478a835ef98a11e6e9cdcf693ad27114930e06a8f843af0c13e5abda",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      214,
+      849,
+      980
+    ],
+    "totalSeconds": 5.67,
+    "bytes": [
+      136398,
+      40154
+    ]
+  },
+  "45-nha-lech-tang-trang": {
+    "id": "45-nha-lech-tang-trang",
+    "label": "Nhà lệch tầng · Trăng",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/45-nha-lech-tang-trang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 5.61,
+    "history": [
+      [
+        "2026-12-17 14:28:04",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:28:05",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:28:05",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:28:10",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/45-nha-lech-tang-trang.webp",
+      "assets/models/houses-blender/lights/45-nha-lech-tang-trang.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "b42e8ded6126be37f005358970ce79fca5fe0af8d9bc9a69c3673cb8c1afe0ac",
+    "blendHash": "eeddfaa42b1e1f017879455ef9423a72bc985f8af1a0360722a614a0deeead9b",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      129,
+      849,
+      980
+    ],
+    "totalSeconds": 5.96,
+    "bytes": [
+      161102,
+      54490
+    ]
+  },
+  "46-nha-mai-doi-trang": {
+    "id": "46-nha-mai-doi-trang",
+    "label": "Nhà mái đôi · Trăng",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/46-nha-mai-doi-trang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.68,
+    "history": [
+      [
+        "2026-12-17 14:28:10",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:28:11",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:28:11",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:28:15",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/46-nha-mai-doi-trang.webp",
+      "assets/models/houses-blender/lights/46-nha-mai-doi-trang.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "006b051881e80a33381a873bf2c3871dccf83cd86c0181e3add688d85459e534",
+    "blendHash": "52757d1f487f4c4e5515006b7865648b6dda0bd0b58b48b8f0002682d09777e6",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      251,
+      848,
+      980
+    ],
+    "totalSeconds": 5.07,
+    "bytes": [
+      146632,
+      45520
+    ]
+  },
+  "47-nha-san-trong-trang": {
+    "id": "47-nha-san-trong-trang",
+    "label": "Nhà sân trong · Trăng",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/47-nha-san-trong-trang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.58,
+    "history": [
+      [
+        "2026-12-17 14:28:15",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:28:16",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:28:16",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:28:20",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/47-nha-san-trong-trang.webp",
+      "assets/models/houses-blender/lights/47-nha-san-trong-trang.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "f9948469766c53a674e90e04e08f30b13476a1a6f8366c09975ba9c0b43a232a",
+    "blendHash": "49398c40add695c66439bd4b1bcd4ba61da8c6a82d4eb3c2d59c84fc374c1e8e",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      225,
+      849,
+      980
+    ],
+    "totalSeconds": 4.88,
+    "bytes": [
+      126748,
+      43350
+    ]
+  },
+  "48-nha-san-thuong-trang": {
+    "id": "48-nha-san-thuong-trang",
+    "label": "Nhà sân thượng · Trăng",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/48-nha-san-thuong-trang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.36,
+    "history": [
+      [
+        "2026-12-17 14:28:20",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:28:20",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:28:20",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:28:25",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/48-nha-san-thuong-trang.webp",
+      "assets/models/houses-blender/lights/48-nha-san-thuong-trang.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "35dffb658d66ffb325b1be30955d7f4677502df2c06d5395ee32f9b4dd4e462e",
+    "blendHash": "40f5d1cf3f8f65b83c9fc1d23f59d767851014f9b437b994b422fc2eda79c85d",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      368,
+      849,
+      980
+    ],
+    "totalSeconds": 4.64,
+    "bytes": [
+      106140,
+      24088
+    ]
+  },
+  "49-nha-goc-trang": {
+    "id": "49-nha-goc-trang",
+    "label": "Nhà góc · Trăng",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/49-nha-goc-trang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 5.05,
+    "history": [
+      [
+        "2026-12-17 14:28:26",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:28:27",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:28:27",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:28:32",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/49-nha-goc-trang.webp",
+      "assets/models/houses-blender/lights/49-nha-goc-trang.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "9c7512d5c9e0a277762fe3be1d0f109d16034044d0698ce638486afe83b9bc17",
+    "blendHash": "5ce7fe3dc6b889e43c19c7d741dcd4b924fa8ae702e89da323298aa0be729dc7",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      134,
+      848,
+      980
+    ],
+    "totalSeconds": 5.36,
+    "bytes": [
+      133600,
+      48352
+    ]
+  },
+  "50-nha-ho-boi-trang": {
+    "id": "50-nha-ho-boi-trang",
+    "label": "Nhà hồ bơi · Trăng",
+    "phase": "F",
+    "kind": "2x2",
+    "blend": "blender/models/houses/2x2/50-nha-ho-boi-trang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 4.54,
+    "history": [
+      [
+        "2026-12-17 14:28:32",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:28:32",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:28:32",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:28:36",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/2x2/50-nha-ho-boi-trang.webp",
+      "assets/models/houses-blender/lights/50-nha-ho-boi-trang.webp"
+    ],
+    "dimensions": [
+      [
+        896,
+        1024
+      ],
+      [
+        896,
+        1024
+      ]
+    ],
+    "frames": [],
+    "signature": "0a52709c9a3b90d0a50709d6e6c3f6ce4ee0aa0e7b63e8f9af90efb09c9ed023",
+    "blendHash": "e8a1855969f841017740bad94b509d3eb2bc9b2cf04b9af4b554e2704b760384",
+    "maxErrorPx": 6.103515625e-05,
+    "alpha": [
+      47,
+      225,
+      849,
+      980
+    ],
+    "totalSeconds": 4.8,
+    "bytes": [
+      124842,
+      43630
+    ]
+  },
+  "villa": {
+    "id": "villa",
+    "label": "Biệt thự · Nắng",
+    "phase": "A",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/01-biet-thu-nang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 12.031,
+    "history": [
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/01-biet-thu-nang.webp",
+      "assets/models/houses-blender/lights/01-biet-thu-nang.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "blendHash": "5644306a28e10540636cb6f052af5d5bacb75d87a2b217176463a4b15c88bde9",
+    "alpha": [
+      63,
+      459,
+      1729,
+      1535
+    ],
+    "bytes": [
+      417064,
+      56626
+    ],
+    "timingSource": "Phase A saved-model test, Read blend to raw lights PNG, reports/approved-timing.json"
+  },
+  "02-chung-cu-nang": {
+    "id": "02-chung-cu-nang",
+    "label": "Chung cư · Nắng",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/02-chung-cu-nang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 13.97,
+    "history": [
+      [
+        "2026-12-17 14:34:09",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:34:10",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:34:10",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:34:24",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/02-chung-cu-nang.webp",
+      "assets/models/houses-blender/lights/02-chung-cu-nang.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "6341fcb21442eb3d156824a068ee8b0793b1f76444088d8f1a06edca072a68f7",
+    "blendHash": "ac46134e2b9dabbc037d0c50e6e326bf7a8ecd8fce2a542f149a66a2615bd160",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      63,
+      259,
+      1729,
+      1535
+    ],
+    "totalSeconds": 15.52,
+    "bytes": [
+      502300,
+      105690
+    ]
+  },
+  "03-nha-doi-nang": {
+    "id": "03-nha-doi-nang",
+    "label": "Nhà đôi · Nắng",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/03-nha-doi-nang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 12.57,
+    "history": [
+      [
+        "2026-12-17 14:34:24",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:34:26",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:34:26",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:34:38",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/03-nha-doi-nang.webp",
+      "assets/models/houses-blender/lights/03-nha-doi-nang.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "3d2b3a3abea640ac26155aaca91d29e13e5801610b71b82e27f6a9e201c141ac",
+    "blendHash": "ee6c57248e7386ff098cb960eae7f24e08467600e3aab90c3ff8658ab197dbac",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      63,
+      495,
+      1729,
+      1535
+    ],
+    "totalSeconds": 14.02,
+    "bytes": [
+      410586,
+      42736
+    ]
+  },
+  "mansion": {
+    "id": "mansion",
+    "label": "Dinh thự · Nắng",
+    "phase": "A",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/04-dinh-thu-nang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 12.141,
+    "history": [
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/04-dinh-thu-nang.webp",
+      "assets/models/houses-blender/lights/04-dinh-thu-nang.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "blendHash": "555941645bb87824cd391b12faa041997f865fb2002105b009f78d6221d0ad8d",
+    "alpha": [
+      63,
+      440,
+      1729,
+      1535
+    ],
+    "bytes": [
+      365254,
+      56996
+    ],
+    "timingSource": "Phase A saved-model test, Read blend to raw lights PNG, reports/approved-timing.json"
+  },
+  "05-khu-nha-vuon-nang": {
+    "id": "05-khu-nha-vuon-nang",
+    "label": "Khu nhà vườn · Nắng",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/05-khu-nha-vuon-nang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 13.04,
+    "history": [
+      [
+        "2026-12-17 14:34:38",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:34:39",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:34:39",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:34:53",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/05-khu-nha-vuon-nang.webp",
+      "assets/models/houses-blender/lights/05-khu-nha-vuon-nang.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "539a19feed3f5b086fce6aa2c2b5eada59e190d8da55918f38cc36121c23fa80",
+    "blendHash": "22218fee9c2c5de56744878a8d4a2ab70ac12a6eebe544815fabf71eab8958b2",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      64,
+      564,
+      1729,
+      1535
+    ],
+    "totalSeconds": 14.27,
+    "bytes": [
+      383012,
+      39930
+    ]
+  },
+  "06-biet-thu-bien": {
+    "id": "06-biet-thu-bien",
+    "label": "Biệt thự · Biển",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/06-biet-thu-bien.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 13.6,
+    "history": [
+      [
+        "2026-12-17 14:34:54",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:34:55",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:34:55",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:35:09",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/06-biet-thu-bien.webp",
+      "assets/models/houses-blender/lights/06-biet-thu-bien.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "f06415c448111a4d627dc9e1332fab36222887bb7b572c024d2e9af03901d731",
+    "blendHash": "8201ab15f19839d6c6d1947335463ca6a699cf6191b880e3bf1f7fbfdb4c9cb9",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      63,
+      373,
+      1729,
+      1535
+    ],
+    "totalSeconds": 14.57,
+    "bytes": [
+      387962,
+      74440
+    ]
+  },
+  "07-chung-cu-bien": {
+    "id": "07-chung-cu-bien",
+    "label": "Chung cư · Biển",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/07-chung-cu-bien.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 13.22,
+    "history": [
+      [
+        "2026-12-17 14:35:09",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:35:10",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:35:10",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:35:23",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/07-chung-cu-bien.webp",
+      "assets/models/houses-blender/lights/07-chung-cu-bien.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "17ec93a8b3fb865fb434080422fb866e8e4e5e9cf2f0eaa199317a2bd28704a6",
+    "blendHash": "c3dc3a63bd497eb4a6cfaf2386bb0c18f05a03f9c6c642de5370069c3de35bf8",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      64,
+      139,
+      1729,
+      1535
+    ],
+    "totalSeconds": 14.29,
+    "bytes": [
+      498744,
+      122036
+    ]
+  },
+  "08-nha-doi-bien": {
+    "id": "08-nha-doi-bien",
+    "label": "Nhà đôi · Biển",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/08-nha-doi-bien.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 12.63,
+    "history": [
+      [
+        "2026-12-17 14:35:23",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:35:24",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:35:24",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:35:37",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/08-nha-doi-bien.webp",
+      "assets/models/houses-blender/lights/08-nha-doi-bien.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "92a33119e2fc44392e6228c4a0f190d037a2485e4e25e2b3468ff4706ed28e3c",
+    "blendHash": "363eac6be99f5ac71b521d8f7e85d087bb0e54f1db32a3d310e46e4eb80ff92b",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      64,
+      373,
+      1729,
+      1535
+    ],
+    "totalSeconds": 13.63,
+    "bytes": [
+      405374,
+      75194
+    ]
+  },
+  "09-dinh-thu-bien": {
+    "id": "09-dinh-thu-bien",
+    "label": "Dinh thự · Biển",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/09-dinh-thu-bien.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 13.37,
+    "history": [
+      [
+        "2026-12-17 14:35:39",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:35:40",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:35:40",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:35:53",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/09-dinh-thu-bien.webp",
+      "assets/models/houses-blender/lights/09-dinh-thu-bien.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "706a067b4c418a10f713536a40a87533d0fe94a48c0ebada8c75bbd2323565c9",
+    "blendHash": "168e00c699f71d57c5578b84b4c3b77abe5e73371be334201a85266ca340ca69",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      63,
+      377,
+      1728,
+      1535
+    ],
+    "totalSeconds": 14.39,
+    "bytes": [
+      404042,
+      79398
+    ]
+  },
+  "10-khu-nha-vuon-bien": {
+    "id": "10-khu-nha-vuon-bien",
+    "label": "Khu nhà vườn · Biển",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/10-khu-nha-vuon-bien.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 12.62,
+    "history": [
+      [
+        "2026-12-17 14:35:53",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:35:54",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:35:54",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:36:07",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/10-khu-nha-vuon-bien.webp",
+      "assets/models/houses-blender/lights/10-khu-nha-vuon-bien.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "317e925751ec27b05e7d57326acb7ee6f5108a4d15d7bee73e32edcad62def41",
+    "blendHash": "a16ac0dcd1cf83b76d6263c34bff19deb85bf15e29397489a8d2d8d25d0293b1",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      63,
+      465,
+      1729,
+      1535
+    ],
+    "totalSeconds": 13.52,
+    "bytes": [
+      370970,
+      76160
+    ]
+  },
+  "11-biet-thu-thong": {
+    "id": "11-biet-thu-thong",
+    "label": "Biệt thự · Thông",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/11-biet-thu-thong.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 12.4,
+    "history": [
+      [
+        "2026-12-17 14:36:07",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:36:07",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:36:07",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:36:20",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/11-biet-thu-thong.webp",
+      "assets/models/houses-blender/lights/11-biet-thu-thong.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "0662c75258c471cc40dca24fcc880cc2095759ec82e78704c710b79c1839c807",
+    "blendHash": "dfd854cc9bceccd0249108b2c4ca38ff4dee9b1ca3872554fe7df9e3aa887bb3",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      63,
+      472,
+      1729,
+      1535
+    ],
+    "totalSeconds": 13.13,
+    "bytes": [
+      335484,
+      35984
+    ]
+  },
+  "12-chung-cu-thong": {
+    "id": "12-chung-cu-thong",
+    "label": "Chung cư · Thông",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/12-chung-cu-thong.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 13.83,
+    "history": [
+      [
+        "2026-12-17 14:36:21",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:36:22",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:36:22",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:36:36",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/12-chung-cu-thong.webp",
+      "assets/models/houses-blender/lights/12-chung-cu-thong.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "3c51a82d80d19d4a0ee1f23dbf2f0b8de69ef032fce6cbc3577c4c05489daee6",
+    "blendHash": "816087c4c640656f5dcfe7dbf81eaa13a808ed3c2a8a7fd911a642422f87d4d4",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      63,
+      56,
+      1729,
+      1535
+    ],
+    "totalSeconds": 14.78,
+    "bytes": [
+      516112,
+      118252
+    ]
+  },
+  "13-nha-doi-thong": {
+    "id": "13-nha-doi-thong",
+    "label": "Nhà đôi · Thông",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/13-nha-doi-thong.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 12.37,
+    "history": [
+      [
+        "2026-12-17 14:36:36",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:36:37",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:36:37",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:36:49",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/13-nha-doi-thong.webp",
+      "assets/models/houses-blender/lights/13-nha-doi-thong.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "67a59bb8682d491368004853af8002fb4d19a4a75050221bcfe3e8a1145cdfa8",
+    "blendHash": "60b0de5f973325b9890d4a4dcefbe59737f4269b8706a451c6ccdda5286db982",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      63,
+      462,
+      1728,
+      1535
+    ],
+    "totalSeconds": 13.16,
+    "bytes": [
+      336802,
+      34226
+    ]
+  },
+  "14-dinh-thu-thong": {
+    "id": "14-dinh-thu-thong",
+    "label": "Dinh thự · Thông",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/14-dinh-thu-thong.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 13.53,
+    "history": [
+      [
+        "2026-12-17 14:36:49",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:36:50",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:36:50",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:37:04",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/14-dinh-thu-thong.webp",
+      "assets/models/houses-blender/lights/14-dinh-thu-thong.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "f581726417b0911fe0dd7229159772691401359ae5da8b7edf97183330dcbc0a",
+    "blendHash": "16f6a4110e8a388fab0b9b0c48e2cb581a89cd30d6e01a53d98520743cf8d46b",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      63,
+      440,
+      1729,
+      1535
+    ],
+    "totalSeconds": 14.45,
+    "bytes": [
+      340682,
+      37120
+    ]
+  },
+  "15-khu-nha-vuon-thong": {
+    "id": "15-khu-nha-vuon-thong",
+    "label": "Khu nhà vườn · Thông",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/15-khu-nha-vuon-thong.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 13.31,
+    "history": [
+      [
+        "2026-12-17 14:37:06",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:37:07",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:37:07",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:37:20",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/15-khu-nha-vuon-thong.webp",
+      "assets/models/houses-blender/lights/15-khu-nha-vuon-thong.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "5300d7949e515d8604d39cee5bd4a23a5639696fd231d94a36220c9c38138519",
+    "blendHash": "dc6e8387e971d7ebec8066a87190644c195863adf6cca0f4e1faa7a8c122f2e7",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      64,
+      540,
+      1729,
+      1535
+    ],
+    "totalSeconds": 14.11,
+    "bytes": [
+      328954,
+      32066
+    ]
+  },
+  "16-biet-thu-dao": {
+    "id": "16-biet-thu-dao",
+    "label": "Biệt thự · Đào",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/16-biet-thu-dao.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 13.62,
+    "history": [
+      [
+        "2026-12-17 14:37:20",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:37:21",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:37:21",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:37:35",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/16-biet-thu-dao.webp",
+      "assets/models/houses-blender/lights/16-biet-thu-dao.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "86c734c3d762ee2254ff35a38428fa62fcbd2c2afb5e31b1c4e58fedaf2211e1",
+    "blendHash": "c2137be5b6d476c6b3a6f87f48f7b57b1241cde06a59532af912acd5a85c63ff",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      63,
+      330,
+      1729,
+      1535
+    ],
+    "totalSeconds": 15.15,
+    "bytes": [
+      397180,
+      65186
+    ]
+  },
+  "17-chung-cu-dao": {
+    "id": "17-chung-cu-dao",
+    "label": "Chung cư · Đào",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/17-chung-cu-dao.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 14.09,
+    "history": [
+      [
+        "2026-12-17 14:37:35",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:37:37",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:37:37",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:37:51",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/17-chung-cu-dao.webp",
+      "assets/models/houses-blender/lights/17-chung-cu-dao.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "3ad74334fc13fbd8aadf0fe6b9ecc67e82378d4ccacc69e868a5bcc1c28345eb",
+    "blendHash": "3d88d9d525575597a91dbaf98900721eea7c894c168038487fa37a2bb2e93820",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      63,
+      246,
+      1729,
+      1535
+    ],
+    "totalSeconds": 16.02,
+    "bytes": [
+      462122,
+      85046
+    ]
+  },
+  "18-nha-doi-dao": {
+    "id": "18-nha-doi-dao",
+    "label": "Nhà đôi · Đào",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/18-nha-doi-dao.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 14.03,
+    "history": [
+      [
+        "2026-12-17 14:37:53",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:37:54",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:37:54",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:38:08",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/18-nha-doi-dao.webp",
+      "assets/models/houses-blender/lights/18-nha-doi-dao.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "7d96aa84f98d2a537bea3286236750aee4567b61e6c5c0d6d73396f720d477f7",
+    "blendHash": "f503158e42dfea2836cd155dd9b1a6b510816f5bcfa63911c0b4d940a7e5e077",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      63,
+      350,
+      1729,
+      1535
+    ],
+    "totalSeconds": 15.51,
+    "bytes": [
+      396024,
+      56782
+    ]
+  },
+  "19-dinh-thu-dao": {
+    "id": "19-dinh-thu-dao",
+    "label": "Dinh thự · Đào",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/19-dinh-thu-dao.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 13.62,
+    "history": [
+      [
+        "2026-12-17 14:38:08",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:38:10",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:38:10",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:38:24",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/19-dinh-thu-dao.webp",
+      "assets/models/houses-blender/lights/19-dinh-thu-dao.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "158c02d4da4275d2b9f1ee60774e5b87b271e46a292b2563afaad0809ea81876",
+    "blendHash": "97605adbad46b1ed43ecc0e955f5f76f806644887b8e625b2227ca8fa265d96f",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      63,
+      338,
+      1728,
+      1535
+    ],
+    "totalSeconds": 15.47,
+    "bytes": [
+      390822,
+      61506
+    ]
+  },
+  "20-khu-nha-vuon-dao": {
+    "id": "20-khu-nha-vuon-dao",
+    "label": "Khu nhà vườn · Đào",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/20-khu-nha-vuon-dao.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 13.33,
+    "history": [
+      [
+        "2026-12-17 14:38:24",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:38:25",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:38:25",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:38:39",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/20-khu-nha-vuon-dao.webp",
+      "assets/models/houses-blender/lights/20-khu-nha-vuon-dao.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "f24218dd9567abf6b16fdee6e50b705c621db43e061095fb809e8da93cdd1ed4",
+    "blendHash": "716e8d2c9aa3e2c45aa69f05470b524f8c343e4ade5f43c17af269414488094f",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      63,
+      447,
+      1729,
+      1535
+    ],
+    "totalSeconds": 15.01,
+    "bytes": [
+      383686,
+      61556
+    ]
+  },
+  "21-biet-thu-trang": {
+    "id": "21-biet-thu-trang",
+    "label": "Biệt thự · Trăng",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/21-biet-thu-trang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 13.74,
+    "history": [
+      [
+        "2026-12-17 14:38:41",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:38:41",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:38:41",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:38:55",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/21-biet-thu-trang.webp",
+      "assets/models/houses-blender/lights/21-biet-thu-trang.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "c9070bd67d25cc71681a0b29e6c3ff346c0578c26a3d457993a738b8f79c79db",
+    "blendHash": "ebc6f6facac4db723328309f8bba8fe4a36560f44014150afdc57ba5f5bc98bc",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      63,
+      259,
+      1729,
+      1535
+    ],
+    "totalSeconds": 14.56,
+    "bytes": [
+      425804,
+      95560
+    ]
+  },
+  "22-chung-cu-trang": {
+    "id": "22-chung-cu-trang",
+    "label": "Chung cư · Trăng",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/22-chung-cu-trang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 13.28,
+    "history": [
+      [
+        "2026-12-17 14:38:55",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:38:56",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:38:56",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:39:09",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/22-chung-cu-trang.webp",
+      "assets/models/houses-blender/lights/22-chung-cu-trang.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "d317846b409f678f3e6496994774256223fe0e21886e8ae93edc3d50cfa421d5",
+    "blendHash": "0a65932dc03e0a9c37cad0fc559b8fcd1998f685cbeba1a60aed92bfe2bf62e1",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      63,
+      151,
+      1729,
+      1535
+    ],
+    "totalSeconds": 14.16,
+    "bytes": [
+      424620,
+      96732
+    ]
+  },
+  "23-nha-doi-trang": {
+    "id": "23-nha-doi-trang",
+    "label": "Nhà đôi · Trăng",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/23-nha-doi-trang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 13.38,
+    "history": [
+      [
+        "2026-12-17 14:39:09",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:39:10",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:39:10",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:39:24",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/23-nha-doi-trang.webp",
+      "assets/models/houses-blender/lights/23-nha-doi-trang.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "98f8f950bba71bf0960c42879272c0b79ca4fc05cb63d38329c9835ea64026a1",
+    "blendHash": "04f5350e362e840467000b3a1b4f687197d6913157d2289bc89426c3a46b2b30",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      63,
+      280,
+      1729,
+      1535
+    ],
+    "totalSeconds": 14.31,
+    "bytes": [
+      399518,
+      101654
+    ]
+  },
+  "24-dinh-thu-trang": {
+    "id": "24-dinh-thu-trang",
+    "label": "Dinh thự · Trăng",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/24-dinh-thu-trang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 13.36,
+    "history": [
+      [
+        "2026-12-17 14:39:25",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:39:26",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:39:26",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:39:40",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/24-dinh-thu-trang.webp",
+      "assets/models/houses-blender/lights/24-dinh-thu-trang.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "1d9b1d824e22572426ab7489d1a016b4e10cfdedb7212dc2b7b42651c7dbc039",
+    "blendHash": "7b0b1724193e531a8744aba0d6fea3804562f94c7aa23b35dd3c3fcc9af48ad3",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      63,
+      268,
+      1729,
+      1535
+    ],
+    "totalSeconds": 14.19,
+    "bytes": [
+      380904,
+      104430
+    ]
+  },
+  "25-khu-nha-vuon-trang": {
+    "id": "25-khu-nha-vuon-trang",
+    "label": "Khu nhà vườn · Trăng",
+    "phase": "G",
+    "kind": "4x4",
+    "blend": "blender/models/houses/4x4/25-khu-nha-vuon-trang.blend",
+    "status": "Verified",
+    "test": "Blender read, camera, RGBA, atlas or frame, Chrome preview and site",
+    "error": "",
+    "renderSeconds": 13.25,
+    "history": [
+      [
+        "2026-12-17 14:39:40",
+        "Modeling"
+      ],
+      [
+        "2026-12-17 14:39:40",
+        "Modeled"
+      ],
+      [
+        "2026-12-17 14:39:40",
+        "Rendering"
+      ],
+      [
+        "2026-12-17 14:39:54",
+        "Rendered"
+      ],
+      [
+        "2026-12-17 14:40:35",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:44:37",
+        "Integrated"
+      ],
+      [
+        "2026-12-17 14:54:05",
+        "Verified"
+      ]
+    ],
+    "webp": [
+      "assets/models/houses-blender/4x4/25-khu-nha-vuon-trang.webp",
+      "assets/models/houses-blender/lights/25-khu-nha-vuon-trang.webp"
+    ],
+    "dimensions": [
+      [
+        1792,
+        1568
+      ],
+      [
+        1792,
+        1568
+      ]
+    ],
+    "frames": [],
+    "signature": "e8ef8270111aa86a5315831483fc30faea12e136d7c3c07a3b4a85f30f6ad4d2",
+    "blendHash": "2743e187cbc5b55d7de0cab802db2f0c9cd6b447a13cc9da402055986760d5b1",
+    "maxErrorPx": 0.0001373291015625,
+    "alpha": [
+      63,
+      351,
+      1729,
+      1535
+    ],
+    "totalSeconds": 14.11,
+    "bytes": [
+      380292,
+      96928
+    ]
+  }
+}

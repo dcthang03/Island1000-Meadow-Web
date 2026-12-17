@@ -1,0 +1,11 @@
+{
+  "readyMs": 1748,
+  "fps": 39.38558487597393,
+  "medianDraw": 12.5,
+  "p95Draw": 15.600000001490116,
+  "count": 84,
+  "sprites": 84,
+  "ratio": 2,
+  "width": 390,
+  "height": 844
+}

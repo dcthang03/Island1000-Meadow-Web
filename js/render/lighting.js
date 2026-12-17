@@ -1,14 +1,20 @@
 // Bốn thời điểm trong ngày, đổ bóng và đèn cửa sổ.
 
-let phase = 0, hdImage = null, hdId = null, hdTex = null
+let phase = 0, hdImage = null, hdId = null, hdTex = null, hdLights = null
 const glowLayer = document.getElementById('skyLight')
 
 const props = []
 let glass = new Image()
 function loadTime() {
   for (let i = 0; i < 4; i++) if (i !== phase) props[i] = null
-  props[phase] = loadPlate(propFiles[phase])
+  props[phase] = meadow?.sheet || loadPlate(propFiles[phase])
   glass = phase >= 2 ? loadPlate(glassFile) : new Image()
+  requestLights(openLot)
+}
+
+function requestLights(l) {
+  const file = l && phase >= 2 && l.id % 5 !== 0 && houseModels[l.n][homes[l.id]].lights
+  hdLights = file ? loadPlate(file) : null
 }
 
 function requestHD(l) {
@@ -18,6 +24,7 @@ function requestHD(l) {
   }
   hdId = l.id;
   hdImage = loadPlate(houseModels[l.n][homes[l.id]].file)
+  requestLights(l)
 }
 
 function nextSun() {
@@ -66,7 +73,9 @@ function ambience(list) {
   if (!ground.hidden) {
     halo(1317, 590, 62, 30, .88)
   }
-  if (!ground.hidden) for (let [x, y] of poles) if (visibleAt(x, y, 44)) {
+  if (!ground.hidden && streetsReady())stationLight(g,halo)
+  if (!ground.hidden) for (let [u, y] of (streetsReady()?streetPoles:poles)) if (visibleAt(u, y, 44)) {
+    const x=streetsReady()?u-5:u
     halo(x + 5, y - 3, 31, 16, .52);
     halo(x + 5, y - 22, 12, 12, .75)
     g.fillStyle = '#fff8cd';
@@ -90,14 +99,19 @@ function ambience(list) {
     if (l.id % 5 === 0 || jobs.has(jobKey(l.id)) || openLot?.id === l.id && level !== 0) continue
     const m = homes[l.id], small = l.n === 2, w = small ? 112 : 224, h = small ? 128 : 196, cols = small ? 10 : 5, x = l.a - l.b, y = (l.a + l.b) * .53
     if (!visibleAt(x, y, 220) || houseModels[l.n][m].updateMap) continue
-    const scale = l.span / l.d, adj = 0;
-    const stamp = () => g.drawImage(glass, m % cols * w * 2, (small ? 0 : 1280) + Math.floor(m / cols) * h * 2, w * 2, h * 2, x - w * scale / 2, y + adj - (small ? 68 : 80) * scale, w * scale, h * scale)
+    const scale = l.span / l.d
+    const target = [x - w * scale / 2, y - (small ? 68 : 80) * scale, w * scale, h * scale]
     g.save();
     g.shadowBlur = Math.min(26, 5 * s * ratio);
     g.shadowColor = '#ffb531';
-    stamp();
+    if (openLot?.id === l.id && hdId === l.id && hdImage?.naturalWidth && hdLights?.naturalWidth) {
+      g.drawImage(hdLights, ...target)
+    } else {
+      g.drawImage(glass, m % cols * w * 2, (small ? 0 : 1280) + Math.floor(m / cols) * h * 2, w * 2, h * 2, ...target)
+    }
     g.restore()
-    halo(x + 14 - l.d, y + (l.d + 14) * .53, 14, 7, .4)
+    const gateScale = useBlenderHouses ? scale : 1
+    halo(x + (14 - l.d) * gateScale, y + (l.d + 14) * .53 * gateScale, 14, 7, .4)
   }
   g.restore()
 }

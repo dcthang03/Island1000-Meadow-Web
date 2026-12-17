@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thư viện kiến trúc · Island 1000</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/blender-preview.css?v=architectural_realism_v1">
+  <script defer src="data/map.js"></script>
+  <script defer src="assets/models/architectural_realism_v1/houses-blender/library.js"></script>
+  <script defer src="js/core/images.js"></script>
+  <script defer src="data/transit.js"></script>
+  <script defer src="data/streets-art.js"></script>
+  <script defer src="js/world/transit.js"></script>
+  <script defer src="js/world/streets.js"></script>
+  <script defer src="js/blender-preview.js?v=meadow04"></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><path fill="#cdf098" d="M2 24 20 34 38 24V29L20 39 2 29Z"/><path fill="#f9f6df" d="m6 14 7-10 13 7 8 10-14 8v-9L13 10l-7 8Z"/><path fill="#ffaf78" d="m6 21 7-9 5 8v9Z"/></svg>
+      <div>ISLAND 1000<small><a href="street-preview.html" style="color:#d3f39d">Cây, phố và xe buýt ↗</a></small></div>
+    </div>
+    <nav id="tabs" aria-label="Nhóm công trình"></nav>
+    <button id="city" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5"/></svg>City Preview</button>
+  </header>
+  <aside>
+    <div class="search"><input id="filter" placeholder="Tìm tên hoặc ID…" aria-label="Tìm công trình" type="search"><output id="count"></output></div>
+    <div id="rail" aria-label="Chọn công trình"></div>
+  </aside>
+  <section>
+    <div class="bar">
+      <div class="title"><h1 id="caption"></h1><small id="key"></small></div>
+      <div class="switches">
+      <button id="compare" aria-pressed="false">So sánh</button>
+      <button id="grid" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m2 12 10-6 10 6-10 6Zm5-3 10 6m0-6L7 15"/></svg>Footprint</button>
+      <button id="night" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M20.5 14.2A9 9 0 0 1 9.8 3.5a9 9 0 1 0 10.7 10.7Z"/></svg>Ban đêm</button>
+      </div>
+    </div>
+    <main>
+    <canvas id="stage" aria-label="Thư viện Island 1000. Kéo để di chuyển, cuộn để thu phóng."></canvas>
+
+    <div id="labels" hidden><span>Bản trước</span><span>Phiên bản C</span></div>
+    <div class="zoom">
+      <button id="minus" aria-label="Thu nhỏ">−</button><output id="scale"></output><button id="plus" aria-label="Phóng to">+</button>
+      <button id="fit">Vừa khung</button>
+    </div>
+    <div id="error" role="alert" hidden></div>
+    </main>
+    <div id="transport" hidden>
+      <button id="prev" aria-label="Khung trước">−1</button>
+      <button id="play">Phát</button>
+      <button id="next" aria-label="Khung sau">+1</button>
+      <input id="angle" type="range" min="0" max="48" value="0" aria-label="Góc quay tàu từ 0 đến 180 độ">
+      <output id="degrees"></output>
+    </div>
+    <footer>
+      <div id="info"></div>
+      <div id="status"></div>
+    </footer>
+  </section>
+</body>
+</html>

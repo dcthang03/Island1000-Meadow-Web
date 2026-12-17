@@ -1,0 +1,699 @@
+{
+  "00-quoc-hoi": {
+    "meshes": 171,
+    "faces": 163594,
+    "materials": 37,
+    "collections": 5,
+    "hash": "69ae3917795fb8d943b6c4c2641f4fa813937f621f6806450fddfc3e61e5dbe6",
+    "maxProjectionError": 2.307853696947859e-05
+  },
+  "01-thu-vien": {
+    "meshes": 82,
+    "faces": 154697,
+    "materials": 36,
+    "collections": 5,
+    "hash": "6a37af31eaf2bbf601b211328a76eda8cf04f0a36f096f67b28efcb1dcaaf691",
+    "maxProjectionError": 2.307853696947859e-05
+  },
+  "02-dai-thien-van": {
+    "meshes": 85,
+    "faces": 47472,
+    "materials": 34,
+    "collections": 5,
+    "hash": "a93bb6d6b2977ab3e96a77823cf75a01694586c2f1c485d3e355e3f278d4e2df",
+    "maxProjectionError": 2.307853696947859e-05
+  },
+  "03-bao-tang": {
+    "meshes": 23,
+    "faces": 46640,
+    "materials": 21,
+    "collections": 3,
+    "hash": "246ee1530ebd57abb63221408cb07c15625db951f11e4ae051d0942ce3d34cc0",
+    "maxProjectionError": 2.307853696947859e-05
+  },
+  "04-nhac-vien": {
+    "meshes": 80,
+    "faces": 100153,
+    "materials": 41,
+    "collections": 5,
+    "hash": "1cfa4dea910d22415aca882eadfa16cc31c4de1252037f5ffc2924bfc52a71a4",
+    "maxProjectionError": 2.307853696947859e-05
+  },
+  "05-nha-thi-dau": {
+    "meshes": 45,
+    "faces": 122396,
+    "materials": 29,
+    "collections": 3,
+    "hash": "e6c94f8d25389b5d2d08d73267bc637059530318ce54f5b1db9a9352ee70b642",
+    "maxProjectionError": 2.307853696947859e-05
+  },
+  "06-quang-truong": {
+    "meshes": 88,
+    "faces": 88154,
+    "materials": 44,
+    "collections": 4,
+    "hash": "f3663ec0018ebb5d3b57f329801f85d08049d91e22701b281924c5af77e02101",
+    "maxProjectionError": 2.307853696947859e-05
+  },
+  "07-thien-vien": {
+    "meshes": 49,
+    "faces": 126274,
+    "materials": 33,
+    "collections": 4,
+    "hash": "f2ebe286749e540d909c0e34af8bc061946d5322ca3d953ffaf73764a91fd905",
+    "maxProjectionError": 2.307853696947859e-05
+  },
+  "08-vuon-thuc-vat": {
+    "meshes": 47,
+    "faces": 182227,
+    "materials": 30,
+    "collections": 4,
+    "hash": "65a6286a3f29307969e1afc945c696bfd57e65c56bbbdde931c9c5ebfc34b79c",
+    "maxProjectionError": 2.307853696947859e-05
+  },
+  "09-den-thien-cau": {
+    "meshes": 37,
+    "faces": 48638,
+    "materials": 20,
+    "collections": 3,
+    "hash": "2b331321d979a68da7bf8fe311efb53959d2f3495296cc47e92ba793bfcc0c75",
+    "maxProjectionError": 2.307853696947859e-05
+  },
+  "quay": {
+    "meshes": 186,
+    "faces": 239027,
+    "materials": 53,
+    "collections": 10,
+    "hash": "3147bf276789f9f54546758ea478ca79a882d1e2bdf2cfec2d928e5df4d42a21",
+    "maxProjectionError": 2.794027329855453e-05
+  },
+  "steamship": {
+    "meshes": 55,
+    "faces": 29360,
+    "materials": 23,
+    "collections": 5,
+    "hash": "b8623d1d6b5b84df69242a91e28ca7a4b7089840100f064d0edbcdb276cd71ad",
+    "angles": 49,
+    "maxProjectionError": 3.9920806898408046e-05
+  },
+  "cottage": {
+    "meshes": 131,
+    "faces": 84923,
+    "materials": 48,
+    "collections": 8,
+    "hash": "5c63dd4158bfd625642120806d4ac61e10809797415c4b3acc47424e4e5f78d4",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "town": {
+    "meshes": 143,
+    "faces": 83882,
+    "materials": 48,
+    "collections": 8,
+    "hash": "cbde226c25ff5405652fd958f892e67a9a73c3e2c967a02ce07d4fd32d8d6542",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "brick": {
+    "meshes": 131,
+    "faces": 83350,
+    "materials": 49,
+    "collections": 7,
+    "hash": "ff0d1b05ee4e7aebb585c1f7dfab81d18503d24e5c0eca106e26a796a7cbabb7",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "04-nha-hien-nang": {
+    "meshes": 115,
+    "faces": 85981,
+    "materials": 44,
+    "collections": 10,
+    "hash": "08203b3e2af64008e45dd11553987be922a66abc978082a79601b51a6808a07b",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "05-nha-lech-tang-nang": {
+    "meshes": 129,
+    "faces": 102179,
+    "materials": 45,
+    "collections": 12,
+    "hash": "81e741a0e67b2f32a3ab3a591c3e5a5b63d6b68f9816233b507da3cb15c8176d",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "06-nha-mai-doi-nang": {
+    "meshes": 144,
+    "faces": 89804,
+    "materials": 46,
+    "collections": 12,
+    "hash": "a997e4fade5f5ce05151d6a8b9317ad1a6d9d8aefb883b0329899a0c7fb135a0",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "07-nha-san-trong-nang": {
+    "meshes": 126,
+    "faces": 98201,
+    "materials": 46,
+    "collections": 11,
+    "hash": "d3c634f04c2f3f51effabb2acf2fd825a994503c3eae8fa0331ca71651f546d2",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "08-nha-san-thuong-nang": {
+    "meshes": 126,
+    "faces": 84613,
+    "materials": 47,
+    "collections": 10,
+    "hash": "c33ca725fd594041feb6cd50e4dab08bad32e94c0df844902c1cd010195a582e",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "09-nha-goc-nang": {
+    "meshes": 146,
+    "faces": 102169,
+    "materials": 47,
+    "collections": 13,
+    "hash": "85f1268a6618d4acf799c0067a56f455cf6585831a6e4ffc8a9086e2ed3a6177",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "10-nha-ho-boi-nang": {
+    "meshes": 129,
+    "faces": 85125,
+    "materials": 48,
+    "collections": 11,
+    "hash": "0fb3f703c3f13ea1ea3ce6e9abbacc3259380fb9e8fdeffb9af0bf944d55b45a",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "11-nha-vuon-bien": {
+    "meshes": 115,
+    "faces": 73374,
+    "materials": 44,
+    "collections": 10,
+    "hash": "1654012bcbe40022b8675752e6973573a3c01a5d3aa6724f03737c60385c0a52",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "12-nha-pho-bien": {
+    "meshes": 112,
+    "faces": 87508,
+    "materials": 41,
+    "collections": 9,
+    "hash": "dec35786264cf8fb377574fa11993d52419fe7081a966349f2ae3db3d3e06a1c",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "13-nha-gach-bien": {
+    "meshes": 125,
+    "faces": 106443,
+    "materials": 54,
+    "collections": 11,
+    "hash": "2115850692c0f2ed5ff9c7ef0f890078dc5ac45ab4191069cfb59df72b1fac2f",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "14-nha-hien-bien": {
+    "meshes": 115,
+    "faces": 63683,
+    "materials": 46,
+    "collections": 11,
+    "hash": "7dfc6208b7a154df979eb43feabff5514ddb63dc7f2bef43f41428c4538a295d",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "15-nha-lech-tang-bien": {
+    "meshes": 130,
+    "faces": 77112,
+    "materials": 46,
+    "collections": 11,
+    "hash": "bbd25a85aef022f84b2552abc0c829fc076e5b0dff195b9452ca5db3dd55fd52",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "16-nha-mai-doi-bien": {
+    "meshes": 145,
+    "faces": 75742,
+    "materials": 47,
+    "collections": 11,
+    "hash": "94b2b9e3a0afc4ef426c47ea536c87778e246f4dd650a64b9e73dbe465daa50c",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "17-nha-san-trong-bien": {
+    "meshes": 118,
+    "faces": 72898,
+    "materials": 46,
+    "collections": 11,
+    "hash": "164e94ef76e74325dbc3df9c4708ea102b763bca6ee0e60613a1e73e374a6dd6",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "18-nha-san-thuong-bien": {
+    "meshes": 115,
+    "faces": 56636,
+    "materials": 41,
+    "collections": 9,
+    "hash": "85097e1d745ffa338d971b8025786e61f56e6a76017f3dabe789cfb4af2a4547",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "19-nha-goc-bien": {
+    "meshes": 138,
+    "faces": 70198,
+    "materials": 43,
+    "collections": 12,
+    "hash": "1d3beda4eefc9b4e06a7d8fa071d7436abca5ba7dedd753235c617f3b566eebc",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "20-nha-ho-boi-bien": {
+    "meshes": 120,
+    "faces": 66477,
+    "materials": 49,
+    "collections": 11,
+    "hash": "b739769577356ecc3e2b334ab20b72c0332b59502a0eece35eb1ac1fc0e51305",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "21-nha-vuon-thong": {
+    "meshes": 116,
+    "faces": 52195,
+    "materials": 47,
+    "collections": 11,
+    "hash": "8882f6a25a8b5dd843abd14e6bc9dc29e38309eca9b3b86c2541b2b48415c108",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "22-nha-pho-thong": {
+    "meshes": 115,
+    "faces": 73746,
+    "materials": 46,
+    "collections": 10,
+    "hash": "8801cbbe8d0362c99f0764594ea983644183c541676096146cf4f20e056e1894",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "23-nha-gach-thong": {
+    "meshes": 123,
+    "faces": 75023,
+    "materials": 52,
+    "collections": 11,
+    "hash": "e50d087f4c66cb5ae2f93763668f1d59df3cd9bb03970f0f295dee3f2b65e081",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "24-nha-hien-thong": {
+    "meshes": 111,
+    "faces": 49097,
+    "materials": 47,
+    "collections": 11,
+    "hash": "a5c1d12aecf9ee365fed9aade2ea86d8f9b64d3d1e4b262eba3b7fa0d64bb65d",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "25-nha-lech-tang-thong": {
+    "meshes": 112,
+    "faces": 50178,
+    "materials": 45,
+    "collections": 12,
+    "hash": "c42ead6efb6b3595c4c6933e6a86b1b8cd94cfb5400ed413de6cd5b8ba1b7bff",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "26-nha-mai-doi-thong": {
+    "meshes": 137,
+    "faces": 49492,
+    "materials": 45,
+    "collections": 12,
+    "hash": "1a3d41a8363c3ff838bfac95bdba57e39efa5c6c5f927ebb4bab597e446f9c15",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "27-nha-san-trong-thong": {
+    "meshes": 121,
+    "faces": 54074,
+    "materials": 46,
+    "collections": 12,
+    "hash": "1ee6960192b836814aadf6f14f7507d3ddd34e41c94167fceea0e33f55f5fd77",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "28-nha-san-thuong-thong": {
+    "meshes": 113,
+    "faces": 47457,
+    "materials": 47,
+    "collections": 10,
+    "hash": "61e796769afa08b1255584270325d49a7cdf458f7671fafb01cd8d685edce69a",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "29-nha-goc-thong": {
+    "meshes": 130,
+    "faces": 52708,
+    "materials": 47,
+    "collections": 13,
+    "hash": "278b578549fad5a4544455fe8431d39d3b82761a0f9fdd5e34e54cf1ac9dd77b",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "30-nha-ho-boi-thong": {
+    "meshes": 122,
+    "faces": 46882,
+    "materials": 50,
+    "collections": 12,
+    "hash": "3a83ce5e13cad73e2e6ed7d2cb5c6aec6bdb269ca7de019f72eb11397fdfd1b9",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "31-nha-vuon-dao": {
+    "meshes": 145,
+    "faces": 96867,
+    "materials": 53,
+    "collections": 11,
+    "hash": "ed35d5f4eb10bea32d22574ecdf7215a53d07828ec649428effddc2069fa03bc",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "32-nha-pho-dao": {
+    "meshes": 121,
+    "faces": 101752,
+    "materials": 51,
+    "collections": 10,
+    "hash": "8e5cb4acb4fade047ebc3dbc0941da780bc042c8ff3daf01a5d276e9b3df0422",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "33-nha-gach-dao": {
+    "meshes": 146,
+    "faces": 165473,
+    "materials": 58,
+    "collections": 11,
+    "hash": "8fb98faa6f8be6f177ff0276b15771ec02c31952c1e5d4515116b6f7aeed8884",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "34-nha-hien-dao": {
+    "meshes": 133,
+    "faces": 85006,
+    "materials": 48,
+    "collections": 11,
+    "hash": "e404c6751e7f8b048f6420a93e246bb983c9bbf5fa6baae74ce0188a1bdd7d72",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "35-nha-lech-tang-dao": {
+    "meshes": 145,
+    "faces": 102652,
+    "materials": 51,
+    "collections": 12,
+    "hash": "ca10c25296d77c90ee5e1fdacd5108b5df623292eae379f5ca8972214e7c8f87",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "36-nha-mai-doi-dao": {
+    "meshes": 175,
+    "faces": 123787,
+    "materials": 51,
+    "collections": 12,
+    "hash": "254021e7361e951ed5d91d1b3269dc74c1cc325316fc851c7771ac407321d45b",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "37-nha-san-trong-dao": {
+    "meshes": 144,
+    "faces": 99028,
+    "materials": 50,
+    "collections": 11,
+    "hash": "0e12ebe24d29e8c6000eabfd78edc6b4b87af678779225fc642f2d9b20de2b3a",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "38-nha-san-thuong-dao": {
+    "meshes": 132,
+    "faces": 77005,
+    "materials": 52,
+    "collections": 10,
+    "hash": "e14f5e9ff0618c3392785e54a997e67e3cac3e4cb4356cd2d67442bb33eb89f4",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "39-nha-goc-dao": {
+    "meshes": 165,
+    "faces": 106690,
+    "materials": 50,
+    "collections": 13,
+    "hash": "48f9a9be2c5c8b8c4bea802342082dcfdfce6b970cd20c5fc1ad6ae8779089e0",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "40-nha-ho-boi-dao": {
+    "meshes": 145,
+    "faces": 92641,
+    "materials": 53,
+    "collections": 11,
+    "hash": "b1d70a76b7380d5e24794ae78d33cc000e809264e90dc996d7da92143cc0f180",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "41-nha-vuon-trang": {
+    "meshes": 119,
+    "faces": 53486,
+    "materials": 41,
+    "collections": 10,
+    "hash": "368a95c3938e2f860bd3ab58db15b410d2360591eec75a932794b09b096539f9",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "42-nha-pho-trang": {
+    "meshes": 85,
+    "faces": 52798,
+    "materials": 38,
+    "collections": 9,
+    "hash": "f57e345c4f4684542453a231b3071fbbfd11d7c07a9c43ea83b42c0322e6aad6",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "43-nha-gach-trang": {
+    "meshes": 105,
+    "faces": 102558,
+    "materials": 53,
+    "collections": 10,
+    "hash": "21b5b5bdcea08fffebcef79cfba9313a99f34c563ae6b50d173c838b2791fd08",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "44-nha-hien-trang": {
+    "meshes": 107,
+    "faces": 44412,
+    "materials": 40,
+    "collections": 10,
+    "hash": "25dda4e6478a835ef98a11e6e9cdcf693ad27114930e06a8f843af0c13e5abda",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "45-nha-lech-tang-trang": {
+    "meshes": 127,
+    "faces": 54994,
+    "materials": 41,
+    "collections": 11,
+    "hash": "eeddfaa42b1e1f017879455ef9423a72bc985f8af1a0360722a614a0deeead9b",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "46-nha-mai-doi-trang": {
+    "meshes": 147,
+    "faces": 57022,
+    "materials": 47,
+    "collections": 11,
+    "hash": "52757d1f487f4c4e5515006b7865648b6dda0bd0b58b48b8f0002682d09777e6",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "47-nha-san-trong-trang": {
+    "meshes": 104,
+    "faces": 44948,
+    "materials": 38,
+    "collections": 11,
+    "hash": "49398c40add695c66439bd4b1bcd4ba61da8c6a82d4eb3c2d59c84fc374c1e8e",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "48-nha-san-thuong-trang": {
+    "meshes": 106,
+    "faces": 40468,
+    "materials": 41,
+    "collections": 9,
+    "hash": "40f5d1cf3f8f65b83c9fc1d23f59d767851014f9b437b994b422fc2eda79c85d",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "49-nha-goc-trang": {
+    "meshes": 111,
+    "faces": 41370,
+    "materials": 46,
+    "collections": 12,
+    "hash": "5ce7fe3dc6b889e43c19c7d741dcd4b924fa8ae702e89da323298aa0be729dc7",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "50-nha-ho-boi-trang": {
+    "meshes": 108,
+    "faces": 36496,
+    "materials": 43,
+    "collections": 11,
+    "hash": "e8a1855969f841017740bad94b509d3eb2bc9b2cf04b9af4b554e2704b760384",
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "villa": {
+    "meshes": 189,
+    "faces": 274323,
+    "materials": 51,
+    "collections": 10,
+    "hash": "5644306a28e10540636cb6f052af5d5bacb75d87a2b217176463a4b15c88bde9",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "02-chung-cu-nang": {
+    "meshes": 189,
+    "faces": 387291,
+    "materials": 50,
+    "collections": 10,
+    "hash": "ac46134e2b9dabbc037d0c50e6e326bf7a8ecd8fce2a542f149a66a2615bd160",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "03-nha-doi-nang": {
+    "meshes": 177,
+    "faces": 348561,
+    "materials": 50,
+    "collections": 10,
+    "hash": "ee6c57248e7386ff098cb960eae7f24e08467600e3aab90c3ff8658ab197dbac",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "mansion": {
+    "meshes": 172,
+    "faces": 242598,
+    "materials": 49,
+    "collections": 9,
+    "hash": "555941645bb87824cd391b12faa041997f865fb2002105b009f78d6221d0ad8d",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "05-khu-nha-vuon-nang": {
+    "meshes": 218,
+    "faces": 298188,
+    "materials": 50,
+    "collections": 12,
+    "hash": "22218fee9c2c5de56744878a8d4a2ab70ac12a6eebe544815fabf71eab8958b2",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "06-biet-thu-bien": {
+    "meshes": 200,
+    "faces": 210869,
+    "materials": 53,
+    "collections": 11,
+    "hash": "8201ab15f19839d6c6d1947335463ca6a699cf6191b880e3bf1f7fbfdb4c9cb9",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "07-chung-cu-bien": {
+    "meshes": 192,
+    "faces": 259820,
+    "materials": 46,
+    "collections": 10,
+    "hash": "c3dc3a63bd497eb4a6cfaf2386bb0c18f05a03f9c6c642de5370069c3de35bf8",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "08-nha-doi-bien": {
+    "meshes": 189,
+    "faces": 247299,
+    "materials": 49,
+    "collections": 10,
+    "hash": "363eac6be99f5ac71b521d8f7e85d087bb0e54f1db32a3d310e46e4eb80ff92b",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "09-dinh-thu-bien": {
+    "meshes": 220,
+    "faces": 243561,
+    "materials": 53,
+    "collections": 11,
+    "hash": "168e00c699f71d57c5578b84b4c3b77abe5e73371be334201a85266ca340ca69",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "10-khu-nha-vuon-bien": {
+    "meshes": 273,
+    "faces": 217378,
+    "materials": 52,
+    "collections": 13,
+    "hash": "a16ac0dcd1cf83b76d6263c34bff19deb85bf15e29397489a8d2d8d25d0293b1",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "11-biet-thu-thong": {
+    "meshes": 172,
+    "faces": 154940,
+    "materials": 51,
+    "collections": 10,
+    "hash": "dfd854cc9bceccd0249108b2c4ca38ff4dee9b1ca3872554fe7df9e3aa887bb3",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "12-chung-cu-thong": {
+    "meshes": 164,
+    "faces": 193263,
+    "materials": 50,
+    "collections": 10,
+    "hash": "816087c4c640656f5dcfe7dbf81eaa13a808ed3c2a8a7fd911a642422f87d4d4",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "13-nha-doi-thong": {
+    "meshes": 163,
+    "faces": 176804,
+    "materials": 49,
+    "collections": 11,
+    "hash": "60b0de5f973325b9890d4a4dcefbe59737f4269b8706a451c6ccdda5286db982",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "14-dinh-thu-thong": {
+    "meshes": 170,
+    "faces": 185497,
+    "materials": 53,
+    "collections": 12,
+    "hash": "16f6a4110e8a388fab0b9b0c48e2cb581a89cd30d6e01a53d98520743cf8d46b",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "15-khu-nha-vuon-thong": {
+    "meshes": 202,
+    "faces": 162689,
+    "materials": 50,
+    "collections": 13,
+    "hash": "dc6e8387e971d7ebec8066a87190644c195863adf6cca0f4e1faa7a8c122f2e7",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "16-biet-thu-dao": {
+    "meshes": 214,
+    "faces": 320428,
+    "materials": 58,
+    "collections": 11,
+    "hash": "c2137be5b6d476c6b3a6f87f48f7b57b1241cde06a59532af912acd5a85c63ff",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "17-chung-cu-dao": {
+    "meshes": 216,
+    "faces": 411582,
+    "materials": 55,
+    "collections": 11,
+    "hash": "3d88d9d525575597a91dbaf98900721eea7c894c168038487fa37a2bb2e93820",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "18-nha-doi-dao": {
+    "meshes": 218,
+    "faces": 386403,
+    "materials": 57,
+    "collections": 11,
+    "hash": "f503158e42dfea2836cd155dd9b1a6b510816f5bcfa63911c0b4d940a7e5e077",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "19-dinh-thu-dao": {
+    "meshes": 242,
+    "faces": 382149,
+    "materials": 56,
+    "collections": 12,
+    "hash": "97605adbad46b1ed43ecc0e955f5f76f806644887b8e625b2227ca8fa265d96f",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "20-khu-nha-vuon-dao": {
+    "meshes": 300,
+    "faces": 382511,
+    "materials": 53,
+    "collections": 14,
+    "hash": "716e8d2c9aa3e2c45aa69f05470b524f8c343e4ade5f43c17af269414488094f",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "21-biet-thu-trang": {
+    "meshes": 173,
+    "faces": 165956,
+    "materials": 44,
+    "collections": 10,
+    "hash": "ebc6f6facac4db723328309f8bba8fe4a36560f44014150afdc57ba5f5bc98bc",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "22-chung-cu-trang": {
+    "meshes": 174,
+    "faces": 178496,
+    "materials": 44,
+    "collections": 10,
+    "hash": "0a65932dc03e0a9c37cad0fc559b8fcd1998f685cbeba1a60aed92bfe2bf62e1",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "23-nha-doi-trang": {
+    "meshes": 165,
+    "faces": 195406,
+    "materials": 42,
+    "collections": 10,
+    "hash": "04f5350e362e840467000b3a1b4f687197d6913157d2289bc89426c3a46b2b30",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "24-dinh-thu-trang": {
+    "meshes": 155,
+    "faces": 185473,
+    "materials": 46,
+    "collections": 11,
+    "hash": "7b0b1724193e531a8744aba0d6fea3804562f94c7aa23b35dd3c3fcc9af48ad3",
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "25-khu-nha-vuon-trang": {
+    "meshes": 243,
+    "faces": 184920,
+    "materials": 50,
+    "collections": 13,
+    "hash": "2743e187cbc5b55d7de0cab802db2f0c9cd6b447a13cc9da402055986760d5b1",
+    "maxProjectionError": 1.2826538082322259e-05
+  }
+}

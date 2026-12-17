@@ -54,6 +54,7 @@ function constrain() {
   }
 
   function limit(offset, lo, hi, width) {
+    if(transit && !visit && monumentID<0){lo*=s;hi*=s}
     if (width >= hi - lo) return -(lo + hi) / 2
     return Math.max(width / 2 - hi, Math.min(-lo - width / 2, offset))
   }
@@ -80,5 +81,6 @@ function go(i) {
 }
 
 function atTop() {
-  return innerHeight >= bounds[3] - bounds[2] || Y >= -bounds[2] - innerHeight / 2 - .01
+  const k=transit && !visit && monumentID<0 && !overview?s:1
+  return innerHeight >= (bounds[3] - bounds[2])*k || Y >= -bounds[2]*k - innerHeight / 2 - .01
 }

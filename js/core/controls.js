@@ -83,9 +83,28 @@ function pan(d, x, y) {
 function consume(e) {
   if (e.cancelable) e.preventDefault()
 }
+// Keep the world point beneath the pointer fixed. Do not interfere with visits or place cameras.
+let streetPinch=0
+function streetZoom(x,y,factor){
+  if(!transit || visit || monumentID>=0 || !bounds)return
+  const old=s, zoom=Math.min(9,Math.max(Math.min((innerWidth-22)/5180,(innerHeight-128)/2690),s*factor))
+  const a=x-innerWidth/2,b=y-innerHeight/2
+  normalView()
+  s=zoom
+  X=a+(X-a)*s/old
+  Y=b+(Y-b)*s/old
+  constrain()
+  render()
+}
 for (const surface of [ground, houses]) {
+  surface.addEventListener('wheel',e=>{
+    if(!transit||e.ctrlKey||e.metaKey||visit||monumentID>=0)return
+    consume(e)
+    streetZoom(e.clientX,e.clientY,Math.exp(-Math.max(-180,Math.min(180,e.deltaY))*.0025))
+  },{passive:false})
   surface.addEventListener('touchstart', e => {
     drag = null
+    streetPinch=0
     if (e.touches.length !== 1) {
       finger = null;
       consume(e);
@@ -96,6 +115,11 @@ for (const surface of [ground, houses]) {
     if (!finger.edge) consume(e)
   }, {passive: false})
   surface.addEventListener('touchmove', e => {
+    if (e.touches.length===2 && transit) {
+      const [a,b]=e.touches, length=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)
+      if(streetPinch && length>0)streetZoom((a.clientX+b.clientX)/2,(a.clientY+b.clientY)/2,length/streetPinch)
+      streetPinch=length
+    }
     if (e.touches.length !== 1) {
       finger = null;
       consume(e);

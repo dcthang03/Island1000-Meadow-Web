@@ -9,6 +9,17 @@ const berthCard = document.getElementById('berthCard')
 const sailingState = document.getElementById('sailingState')
 const castOff = document.getElementById('castOff')
 const portArt = []
+// Đèn theo tàu ở trên lớp màu trời. Chỉ vẽ lại vùng nhỏ này khi đổi góc.
+const packetLamps = document.createElement('canvas')
+packetLamps.width = 576
+packetLamps.height = 480
+packetLamps.hidden = true
+Object.assign(packetLamps.style, {pointerEvents: 'none', left: '0', top: '0', transformOrigin: '0 0'})
+document.getElementById('skyLight').after(packetLamps)
+let litFrame = -1
+function portPlate(i) {
+  return portArt[i] ??= loadPlate(i < 5 ? wharfFiles[i] : shipLightFiles[i - 5])
+}
 let runTime = 0, underway = false, held = false, lastBell = '', lastFraming = -1
 function harborView() {
   if (visit) return
@@ -71,6 +82,13 @@ function sailPacket() {
   if (!underway) {
     sound('tap');
     sailingBell();
+    // Nạp trước hai hướng còn lại trong lúc tàu lùi.
+    portPlate(3)
+    portPlate(4)
+    if (phase >= 2 && useBlenderHouses) {
+      portPlate(6)
+      portPlate(7)
+    }
     runTime = 0;
     underway = true;
     held = false
@@ -157,12 +175,12 @@ function commercialQuay() {
 }
 
 function quayLights(g, halo) {
-  if (!visibleAt(wharfU, wharfV, 408) || !portArt[1].naturalWidth) return
+  if (!visibleAt(wharfU, wharfV, 408) || !portPlate(1).naturalWidth) return
   g.save()
   g.globalAlpha = phase === 2 ? .95 : .30
   paintQuay(g, portArt[1])
   for (const [x, y, z] of [[-202, -69, 10], [202, -68, 10], [-202, 68, 10], [202, 68, 10], [-167, -155, 9], [-27, -251, 9], [-28, -100, 9], [90, -65, 10], [-89, -65, 10], [-106, 69, 10], [106, 69, 10]]) {
-    const u = wharfU + x + y, v = wharfV + .53 * (x - y) - z * 1.2
+    const u = wharfU + x + y, v = wharfV + .53 * (x - y) - (useBlenderHouses ? 7.91 * 1.06 : z * 1.2)
     halo(u, v, 29, 15, .53);
     halo(u, v - 20, 11, 11, .84)
     g.fillStyle = '#fff0bc';
@@ -190,16 +208,23 @@ function reflections(ms) {
 
 function packet(ms) {
   const {u, v, angle, speed} = shipPose(runTime)
-  if (!visibleAt(u, v, 202) || u <= -2900) return
+  if (!visibleAt(u, v, 202) || u <= -2900) {
+    packetLamps.hidden = true
+    return
+  }
   const opacity = glide((u + 2900) / 185)
   const time = ms * .001
-  const cos = Math.cos(angle), sin = Math.sin(angle)
+  const frame = Math.round(angle * 48 / Math.PI)
+  const bearing = useBlenderHouses ? frame * Math.PI / 48 : angle
+  const cos = Math.cos(bearing), sin = Math.sin(bearing)
   const loc = (x, y, z = 0) => {
     let a = x * cos + y * sin, b = x * sin - y * cos
-    return [u + a - b, v + .53 * (a + b) - z * 1.2]
+    return [u + a - b, v + .53 * (a + b) - z * (useBlenderHouses ? 1.06 : 1.2)]
   }
-  const frame = Math.round(angle * 48 / Math.PI)
-  const im = portArt[frame === 0 ? 2 : frame === 48 ? 3 : 4]
+  const index = frame === 0 ? 2 : frame === 48 ? 3 : 4
+  const im = portPlate(index)
+  const lamps = phase >= 2 && useBlenderHouses && portPlate(index + 3)
+  packetLamps.hidden = !im.naturalWidth || !lamps.naturalWidth
   if (!im.naturalWidth) return
   c.save();
   c.globalAlpha = opacity
@@ -242,21 +267,35 @@ function packet(ms) {
     }
   }
   c.globalAlpha = opacity
-  if (frame === 0 || frame === 48) c.drawImage(im, u - 144, v - 165 + bob, 288, 240)
-  else c.drawImage(im, ((frame - 1) % 8) * 288, Math.floor((frame - 1) / 8) * 240, 288, 240, u - 144, v - 165 + bob, 288, 240)
+  const left = u - 144, top = v - 165 + bob
+  const crop = index === 4 ? [((frame - 1) % 8) * 288, Math.floor((frame - 1) / 8) * 240, 288, 240] : []
+  c.drawImage(im, ...crop, left, top, 288, 240)
+  if (!packetLamps.hidden) {
+    if (litFrame !== frame) {
+      const g = packetLamps.getContext('2d')
+      g.clearRect(0, 0, 576, 480)
+      g.shadowColor = '#ffbd67'
+      g.shadowBlur = 6
+      g.drawImage(lamps, ...crop, 0, 0, 576, 480)
+      litFrame = frame
+    }
+    const {a, e, f} = c.getTransform()
+    packetLamps.style.transform = `translate(${(e + left * a) / ratio}px, ${(f + top * a) / ratio}px) scale(${a / (2 * ratio)})`
+    packetLamps.style.opacity = opacity * (phase === 2 ? 1 : .45)
+  }
   if (!underway) {
     c.lineWidth = .76;
     c.strokeStyle = '#63472b'
     for (const k of [-1, 1]) {
-      const [x, y] = loc(-16, 55 * k, 19)
-      const a = loc(-36, 75 * k, 10)
+      const [x, y] = useBlenderHouses ? loc(-13, 55 * k, 20.3) : loc(-16, 55 * k, 19)
+      const a = loc(-36, 75 * k, useBlenderHouses ? 9.8 : 10)
       c.beginPath();
       c.moveTo(x, y + bob);
       c.quadraticCurveTo((x + a[0]) / 2, (y + a[1]) / 2 + 5, ...a);
       c.stroke()
     }
   }
-  const [sx, sy] = loc(0, -6, 66)
+  const [sx, sy] = loc(0, -6, useBlenderHouses ? 69.16 : 66)
   for (let j = 0; j < 17; j++) {
     const p = (time * (.29 + .07 * q) + j / 17) % 1
     const x = sx + (24 + q * 20) * p + Math.sin(j + .75 * time) * p * 7 - speed * p * 45 * (sin + cos)
@@ -268,7 +307,7 @@ function packet(ms) {
     c.arc(x, y, radius, 0, 7);
     c.fill()
   }
-  if (phase === 2 || phase === 3) for (const k of [-1, 1]) {
+  if (!useBlenderHouses && phase >= 2) for (const k of [-1, 1]) {
     const [x, y] = loc(19 * k, 15, 43)
     c.globalAlpha = opacity;
     c.fillStyle = '#ffdf78';

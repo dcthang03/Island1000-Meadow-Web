@@ -1,0 +1,3606 @@
+{
+  "00-quoc-hoi": {
+    "art_version": "architectural_realism_v1",
+    "profile": "parliament",
+    "meshes": 173,
+    "faces": 164394,
+    "materials": 37,
+    "collections": 5,
+    "hash": "fd03e313498dbcb49568467ab4f70cc83faa14406eaa0198187df28b2e714e93",
+    "dimensions": {
+      "Stone jamb": {
+        "count": 226,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 226,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 113,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Portal": {
+        "count": 6,
+        "mm": 144.0,
+        "factor": 0.72
+      },
+      "Wrought rail": {
+        "count": 9,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Abacus": {
+        "count": 66,
+        "mm": 93.6,
+        "factor": 0.72
+      }
+    },
+    "maxProjectionError": 2.307853696947859e-05
+  },
+  "01-thu-vien": {
+    "art_version": "architectural_realism_v1",
+    "profile": "civic",
+    "meshes": 82,
+    "faces": 154697,
+    "materials": 36,
+    "collections": 5,
+    "hash": "80cd34129a3946bcb6432c6b842ed3d5e36708c2f0985cd5040b80cf3d867071",
+    "dimensions": {
+      "Stone jamb": {
+        "count": 108,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 108,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 54,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Abacus": {
+        "count": 6,
+        "mm": 93.6,
+        "factor": 0.72
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 144.0,
+        "factor": 0.72
+      },
+      "Wrought rail": {
+        "count": 15,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Timber fascia": {
+        "count": 12,
+        "mm": 125.926,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 2.307853696947859e-05
+  },
+  "02-dai-thien-van": {
+    "art_version": "architectural_realism_v1",
+    "profile": "civic",
+    "meshes": 85,
+    "faces": 47472,
+    "materials": 34,
+    "collections": 5,
+    "hash": "6d294351fc33c1f92d390057496a20fddb10f4129c751b2ce1c88b4d64a192c5",
+    "dimensions": {
+      "Stone jamb": {
+        "count": 102,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 102,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 51,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 144.0,
+        "factor": 0.72
+      },
+      "Abacus": {
+        "count": 20,
+        "mm": 93.6,
+        "factor": 0.72
+      },
+      "Timber fascia": {
+        "count": 4,
+        "mm": 125.926,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 2.307853696947859e-05
+  },
+  "03-bao-tang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "civic",
+    "meshes": 23,
+    "faces": 46640,
+    "materials": 21,
+    "collections": 3,
+    "hash": "86b9b382fd1412295bbf6f247d37e46bff806d4cca3737740547492ca5076716",
+    "dimensions": {},
+    "maxProjectionError": 2.307853696947859e-05
+  },
+  "04-nhac-vien": {
+    "art_version": "architectural_realism_v1",
+    "profile": "civic",
+    "meshes": 80,
+    "faces": 100153,
+    "materials": 41,
+    "collections": 5,
+    "hash": "f58b4772d0cc9a5b8b1fac5a34b23540d696852dd4953f71cab7dff5794197f2",
+    "dimensions": {
+      "Stone jamb": {
+        "count": 186,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 186,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 93,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Wrought rail": {
+        "count": 27,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Portal": {
+        "count": 10,
+        "mm": 144.0,
+        "factor": 0.72
+      },
+      "Abacus": {
+        "count": 12,
+        "mm": 93.6,
+        "factor": 0.72
+      },
+      "Timber fascia": {
+        "count": 8,
+        "mm": 125.926,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 2.307853696947859e-05
+  },
+  "05-nha-thi-dau": {
+    "art_version": "architectural_realism_v1",
+    "profile": "civic",
+    "meshes": 45,
+    "faces": 122396,
+    "materials": 29,
+    "collections": 3,
+    "hash": "464d45299e8251d145a9fde41cb6a1391cc250654cdcbab6e8f160f454920351",
+    "dimensions": {
+      "Fenestration": {
+        "count": 72,
+        "mm": 36.0,
+        "factor": 0.6
+      },
+      "Stone jamb": {
+        "count": 14,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 14,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 7,
+        "mm": 34.5,
+        "factor": 0.6
+      }
+    },
+    "maxProjectionError": 2.307853696947859e-05
+  },
+  "06-quang-truong": {
+    "art_version": "architectural_realism_v1",
+    "profile": "civic",
+    "meshes": 90,
+    "faces": 88154,
+    "materials": 44,
+    "collections": 5,
+    "hash": "554559f582981894978e7b94aa04579b45729bff8e6211f41c8b29040f7edfff",
+    "dimensions": {
+      "Stone jamb": {
+        "count": 24,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 24,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 12,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Abacus": {
+        "count": 14,
+        "mm": 93.6,
+        "factor": 0.72
+      },
+      "Timber fascia": {
+        "count": 12,
+        "mm": 125.925,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 2.307853696947859e-05
+  },
+  "07-thien-vien": {
+    "art_version": "architectural_realism_v1",
+    "profile": "civic",
+    "meshes": 49,
+    "faces": 126274,
+    "materials": 33,
+    "collections": 4,
+    "hash": "572d3e1f3a1b92fdcaf0c7d07d178161b1e3bbafd2b3abe1593ec36aa3015b3e",
+    "dimensions": {
+      "Stone jamb": {
+        "count": 72,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 72,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 36,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Wrought rail": {
+        "count": 24,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Handrail": {
+        "count": 48,
+        "mm": 94.5,
+        "factor": 0.63
+      }
+    },
+    "maxProjectionError": 2.307853696947859e-05
+  },
+  "08-vuon-thuc-vat": {
+    "art_version": "architectural_realism_v1",
+    "profile": "civic",
+    "meshes": 47,
+    "faces": 182227,
+    "materials": 30,
+    "collections": 4,
+    "hash": "c3d3f9a825bc36df68695b28f5e4d2b29f77a808dd048cbcafaf84ab76d01e51",
+    "dimensions": {
+      "Portal": {
+        "count": 2,
+        "mm": 144.0,
+        "factor": 0.72
+      }
+    },
+    "maxProjectionError": 2.307853696947859e-05
+  },
+  "09-den-thien-cau": {
+    "art_version": "architectural_realism_v1",
+    "profile": "civic",
+    "meshes": 37,
+    "faces": 48638,
+    "materials": 20,
+    "collections": 3,
+    "hash": "11d528e7c4ebfe6a5e4a28ae867c58564fa2c735c37cc98407908afa2145c5a0",
+    "dimensions": {
+      "Abacus": {
+        "count": 18,
+        "mm": 93.6,
+        "factor": 0.72
+      }
+    },
+    "maxProjectionError": 2.307853696947859e-05
+  },
+  "quay": {
+    "art_version": "architectural_realism_v1",
+    "profile": "harbor",
+    "meshes": 187,
+    "faces": 239027,
+    "materials": 53,
+    "collections": 10,
+    "hash": "dabd1450ff0992eacb39865baa30ca63078d728699b9906d502e28c1ee71af82",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 12,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Stone jamb": {
+        "count": 128,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 128,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 64,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Portal": {
+        "count": 14,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Abacus": {
+        "count": 14,
+        "mm": 89.7,
+        "factor": 0.69
+      },
+      "Timber fascia": {
+        "count": 24,
+        "mm": 124.1,
+        "factor": 0.68
+      }
+    },
+    "maxProjectionError": 2.794027329855453e-05
+  },
+  "steamship": {
+    "art_version": "architectural_realism_v1",
+    "profile": "ships",
+    "meshes": 56,
+    "faces": 36632,
+    "materials": 23,
+    "collections": 5,
+    "hash": "b588639268545557857013df1cb36bc8647db5e1e1ae73f97adbce75f1fe7d53",
+    "dimensions": {
+      "Sash": {
+        "count": 58,
+        "mm": 43.4,
+        "factor": 0.62
+      },
+      "Wrought rail": {
+        "count": 12,
+        "mm": 32.3,
+        "factor": 0.68
+      }
+    },
+    "angles": 49,
+    "maxProjectionError": 3.9920806898408046e-05
+  },
+  "cottage": {
+    "art_version": "architectural_realism_v1",
+    "profile": "cottage",
+    "meshes": 131,
+    "faces": 84923,
+    "materials": 48,
+    "collections": 8,
+    "hash": "6c06657c9765a4fef2514c17aa3620a8e054310d6f0d7c354165f166b8c0d48f",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 9,
+        "mm": 30.875,
+        "factor": 0.65
+      },
+      "Timber fascia": {
+        "count": 3,
+        "mm": 118.625,
+        "factor": 0.65
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 134.0,
+        "factor": 0.67
+      },
+      "Stone jamb": {
+        "count": 10,
+        "mm": 80.6,
+        "factor": 0.62
+      },
+      "Window stile": {
+        "count": 10,
+        "mm": 34.1,
+        "factor": 0.62
+      },
+      "Mullion": {
+        "count": 5,
+        "mm": 32.2,
+        "factor": 0.56
+      },
+      "Abacus": {
+        "count": 2,
+        "mm": 87.1,
+        "factor": 0.67
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "town": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 143,
+    "faces": 83882,
+    "materials": 48,
+    "collections": 8,
+    "hash": "b60a4c2c81cf9e0b0443f58762d0b498f11fb0768d37e76201011b660c64832d",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 24,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Timber fascia": {
+        "count": 14,
+        "mm": 124.1,
+        "factor": 0.68
+      },
+      "Stone jamb": {
+        "count": 36,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 36,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 18,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "brick": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 131,
+    "faces": 83350,
+    "materials": 49,
+    "collections": 7,
+    "hash": "fe73ed1d43c17fcc4f1a390535989320b1de4a2dd25fbf07d9805d9cb654e8f3",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 12,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Timber fascia": {
+        "count": 7,
+        "mm": 124.1,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 28,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 28,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 14,
+        "mm": 35.65,
+        "factor": 0.62
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "04-nha-hien-nang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "cottage",
+    "meshes": 105,
+    "faces": 86374,
+    "materials": 45,
+    "collections": 10,
+    "hash": "aebd48be78131abbb6760e025a8bfbabe1641d7ecd5ebbda74546b701805dc05",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 9,
+        "mm": 30.875,
+        "factor": 0.65
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 134.0,
+        "factor": 0.67
+      },
+      "Stone jamb": {
+        "count": 10,
+        "mm": 80.6,
+        "factor": 0.62
+      },
+      "Window stile": {
+        "count": 10,
+        "mm": 34.1,
+        "factor": 0.62
+      },
+      "Mullion": {
+        "count": 5,
+        "mm": 32.2,
+        "factor": 0.56
+      },
+      "Timber fascia": {
+        "count": 8,
+        "mm": 118.625,
+        "factor": 0.65
+      },
+      "Abacus": {
+        "count": 5,
+        "mm": 87.1,
+        "factor": 0.67
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "05-nha-lech-tang-nang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 129,
+    "faces": 102179,
+    "materials": 45,
+    "collections": 12,
+    "hash": "99a2aadb922295f026535605aaf8c4c7faa3bd50c3ffd060a50cc3883dcbedaa",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 9,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 22,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 22,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 11,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 7,
+        "mm": 124.1,
+        "factor": 0.68
+      },
+      "Abacus": {
+        "count": 2,
+        "mm": 89.7,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "06-nha-mai-doi-nang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 144,
+    "faces": 89804,
+    "materials": 46,
+    "collections": 12,
+    "hash": "d7e8f338bbb555ab1ddf8ff24b4fe1a533fe8222e89880e73fb417cc75b993d4",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 12,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 4,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 16,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 16,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 8,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 4,
+        "mm": 124.1,
+        "factor": 0.68
+      },
+      "Abacus": {
+        "count": 2,
+        "mm": 89.7,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "07-nha-san-trong-nang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 126,
+    "faces": 98201,
+    "materials": 46,
+    "collections": 11,
+    "hash": "b8e44fd2f49c210bae37619fdf0e7e1bf2789c614ea7f015e1f33f802ba97229",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 9,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Stone jamb": {
+        "count": 14,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 14,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 7,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 6,
+        "mm": 124.1,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "08-nha-san-thuong-nang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "cottage",
+    "meshes": 126,
+    "faces": 84613,
+    "materials": 47,
+    "collections": 10,
+    "hash": "2b6f65a68288bf7d951bb5b7329d7f0ebd527359619c8bed2a9ee4bb14246ba1",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 21,
+        "mm": 30.875,
+        "factor": 0.65
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 134.0,
+        "factor": 0.67
+      },
+      "Stone jamb": {
+        "count": 20,
+        "mm": 80.6,
+        "factor": 0.62
+      },
+      "Window stile": {
+        "count": 20,
+        "mm": 34.1,
+        "factor": 0.62
+      },
+      "Mullion": {
+        "count": 10,
+        "mm": 32.2,
+        "factor": 0.56
+      },
+      "Timber fascia": {
+        "count": 4,
+        "mm": 118.625,
+        "factor": 0.65
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "09-nha-goc-nang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "cottage",
+    "meshes": 146,
+    "faces": 102169,
+    "materials": 47,
+    "collections": 13,
+    "hash": "188b4f4291743d461899c4599e6d9f5a2efbd8af066c006f3787598880789161",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 9,
+        "mm": 30.875,
+        "factor": 0.65
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 134.0,
+        "factor": 0.67
+      },
+      "Stone jamb": {
+        "count": 22,
+        "mm": 80.6,
+        "factor": 0.62
+      },
+      "Window stile": {
+        "count": 22,
+        "mm": 34.1,
+        "factor": 0.62
+      },
+      "Mullion": {
+        "count": 11,
+        "mm": 32.2,
+        "factor": 0.56
+      },
+      "Timber fascia": {
+        "count": 5,
+        "mm": 118.625,
+        "factor": 0.65
+      },
+      "Abacus": {
+        "count": 2,
+        "mm": 87.1,
+        "factor": 0.67
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "10-nha-ho-boi-nang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 129,
+    "faces": 85125,
+    "materials": 48,
+    "collections": 11,
+    "hash": "2eb1860c8707976930ae5e4ff30cf1266872afc0faebc2d98cbe0eb8622328d1",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 21,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Stone jamb": {
+        "count": 12,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 12,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 6,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 4,
+        "mm": 124.1,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "11-nha-vuon-bien": {
+    "art_version": "architectural_realism_v1",
+    "profile": "cottage",
+    "meshes": 121,
+    "faces": 73782,
+    "materials": 44,
+    "collections": 10,
+    "hash": "af0852a6dfe35bbad55fbc314e3790da72849bd59dd59d89eab8329c184b8e61",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 27,
+        "mm": 30.875,
+        "factor": 0.65
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 134.0,
+        "factor": 0.67
+      },
+      "Stone jamb": {
+        "count": 22,
+        "mm": 80.6,
+        "factor": 0.62
+      },
+      "Window stile": {
+        "count": 22,
+        "mm": 34.1,
+        "factor": 0.62
+      },
+      "Mullion": {
+        "count": 11,
+        "mm": 32.2,
+        "factor": 0.56
+      },
+      "Timber fascia": {
+        "count": 5,
+        "mm": 118.625,
+        "factor": 0.65
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "12-nha-pho-bien": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 112,
+    "faces": 87508,
+    "materials": 41,
+    "collections": 9,
+    "hash": "7f5cde781d91779c02e05c8774cc9add2baab27682bd11c23a52466df309d347",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 57,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 40,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 40,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 20,
+        "mm": 35.65,
+        "factor": 0.62
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "13-nha-gach-bien": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 131,
+    "faces": 106287,
+    "materials": 54,
+    "collections": 11,
+    "hash": "a7f425cc9bd12fd7cc7f1ea540fe566a31d5b74d69e3cc6b4fd81cae680c1999",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 45,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 34,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 34,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 17,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 3,
+        "mm": 124.1,
+        "factor": 0.68
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "14-nha-hien-bien": {
+    "art_version": "architectural_realism_v1",
+    "profile": "cottage",
+    "meshes": 117,
+    "faces": 67183,
+    "materials": 46,
+    "collections": 11,
+    "hash": "e77f9182e46421b31ca2833746a3a42fd55eb722ea7d8b6dbc3a5c6051678acc",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 18,
+        "mm": 30.875,
+        "factor": 0.65
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 134.0,
+        "factor": 0.67
+      },
+      "Stone jamb": {
+        "count": 22,
+        "mm": 80.6,
+        "factor": 0.62
+      },
+      "Window stile": {
+        "count": 22,
+        "mm": 34.1,
+        "factor": 0.62
+      },
+      "Mullion": {
+        "count": 11,
+        "mm": 32.2,
+        "factor": 0.56
+      },
+      "Timber fascia": {
+        "count": 6,
+        "mm": 118.625,
+        "factor": 0.65
+      },
+      "Abacus": {
+        "count": 5,
+        "mm": 87.1,
+        "factor": 0.67
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "15-nha-lech-tang-bien": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 130,
+    "faces": 77112,
+    "materials": 46,
+    "collections": 11,
+    "hash": "13caf9dad4bafb0a5b1dc92bda0da42958c94e69007eecc7d8626a7ce8bae004",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 48,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 36,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 36,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 18,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 4,
+        "mm": 124.1,
+        "factor": 0.68
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "16-nha-mai-doi-bien": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 145,
+    "faces": 75742,
+    "materials": 47,
+    "collections": 11,
+    "hash": "eb803fca916f7c427b7fae1435a5688e8f370fe0980c5b29589fb367c6396274",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 27,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 4,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 36,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 36,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 18,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 4,
+        "mm": 124.1,
+        "factor": 0.68
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "17-nha-san-trong-bien": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 118,
+    "faces": 72898,
+    "materials": 46,
+    "collections": 11,
+    "hash": "34a5f6328ab1411b3707292e480baf469abb1d82af092a842d880accce542234",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 21,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Stone jamb": {
+        "count": 26,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 26,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 13,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Timber fascia": {
+        "count": 4,
+        "mm": 124.1,
+        "factor": 0.68
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "18-nha-san-thuong-bien": {
+    "art_version": "architectural_realism_v1",
+    "profile": "cottage",
+    "meshes": 115,
+    "faces": 56636,
+    "materials": 41,
+    "collections": 9,
+    "hash": "d752faaa4c8eb9f066a34d556ea3b14f1c4b59a77c51cb8495fe14822cf31c01",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 21,
+        "mm": 30.875,
+        "factor": 0.65
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 134.0,
+        "factor": 0.67
+      },
+      "Stone jamb": {
+        "count": 20,
+        "mm": 80.6,
+        "factor": 0.62
+      },
+      "Window stile": {
+        "count": 20,
+        "mm": 34.1,
+        "factor": 0.62
+      },
+      "Mullion": {
+        "count": 10,
+        "mm": 32.2,
+        "factor": 0.56
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "19-nha-goc-bien": {
+    "art_version": "architectural_realism_v1",
+    "profile": "cottage",
+    "meshes": 144,
+    "faces": 70728,
+    "materials": 47,
+    "collections": 12,
+    "hash": "50d87a0f16b15f9f2f98117caa53fa0b5b2c3f4b934c66ebba7d5360a68966d1",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 33,
+        "mm": 30.875,
+        "factor": 0.65
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 134.0,
+        "factor": 0.67
+      },
+      "Stone jamb": {
+        "count": 34,
+        "mm": 80.6,
+        "factor": 0.62
+      },
+      "Window stile": {
+        "count": 34,
+        "mm": 34.1,
+        "factor": 0.62
+      },
+      "Mullion": {
+        "count": 17,
+        "mm": 32.2,
+        "factor": 0.56
+      },
+      "Timber fascia": {
+        "count": 1,
+        "mm": 118.625,
+        "factor": 0.65
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "20-nha-ho-boi-bien": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 120,
+    "faces": 66477,
+    "materials": 49,
+    "collections": 11,
+    "hash": "eb2946adc9147a9c894c825b8e0a7fee3295d479235c8da7314e8296589cb23b",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 9,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Stone jamb": {
+        "count": 24,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 24,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 12,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 6,
+        "mm": 124.1,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "21-nha-vuon-thong": {
+    "art_version": "architectural_realism_v1",
+    "profile": "cottage",
+    "meshes": 116,
+    "faces": 52195,
+    "materials": 47,
+    "collections": 11,
+    "hash": "4637c695392fa9786ede69ccc0da117b3340c4baa889b5119dd7d196d2f874bc",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 9,
+        "mm": 30.875,
+        "factor": 0.65
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 134.0,
+        "factor": 0.67
+      },
+      "Stone jamb": {
+        "count": 10,
+        "mm": 80.6,
+        "factor": 0.62
+      },
+      "Window stile": {
+        "count": 10,
+        "mm": 34.1,
+        "factor": 0.62
+      },
+      "Mullion": {
+        "count": 5,
+        "mm": 32.2,
+        "factor": 0.56
+      },
+      "Timber fascia": {
+        "count": 3,
+        "mm": 118.625,
+        "factor": 0.65
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "22-nha-pho-thong": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 115,
+    "faces": 73746,
+    "materials": 46,
+    "collections": 10,
+    "hash": "cbac1439d429f38f249765c915ffc7cde15f6e16094539510d0e209397f95d69",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 36,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 60,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 60,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 30,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 8,
+        "mm": 124.1,
+        "factor": 0.68
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "23-nha-gach-thong": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 123,
+    "faces": 75023,
+    "materials": 52,
+    "collections": 11,
+    "hash": "51f3e8eda95779e1b351a7a27892ac3419c6f24ddfe9aabeb27f101e7a24a975",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 18,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 22,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 22,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 11,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 3,
+        "mm": 124.1,
+        "factor": 0.68
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "24-nha-hien-thong": {
+    "art_version": "architectural_realism_v1",
+    "profile": "cottage",
+    "meshes": 113,
+    "faces": 49187,
+    "materials": 47,
+    "collections": 11,
+    "hash": "64263018d09a9d92524ac727a1ec0d411130270b14048f891bdc6c85b2e45930",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 9,
+        "mm": 30.875,
+        "factor": 0.65
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 134.0,
+        "factor": 0.67
+      },
+      "Stone jamb": {
+        "count": 10,
+        "mm": 80.6,
+        "factor": 0.62
+      },
+      "Window stile": {
+        "count": 10,
+        "mm": 34.1,
+        "factor": 0.62
+      },
+      "Mullion": {
+        "count": 5,
+        "mm": 32.2,
+        "factor": 0.56
+      },
+      "Timber fascia": {
+        "count": 3,
+        "mm": 118.625,
+        "factor": 0.65
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "25-nha-lech-tang-thong": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 112,
+    "faces": 50178,
+    "materials": 45,
+    "collections": 12,
+    "hash": "4cb2991b24a566fc09a834a9227048537426f58ed2ce468b4f41721d93019f61",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 9,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 22,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 22,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 11,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 4,
+        "mm": 124.1,
+        "factor": 0.68
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "26-nha-mai-doi-thong": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 137,
+    "faces": 49492,
+    "materials": 45,
+    "collections": 12,
+    "hash": "01849898e75034f6742cddc6b7617cabf346b9392f1929603d04496b57cc5eac",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 12,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 4,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 16,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 16,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 8,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 4,
+        "mm": 124.1,
+        "factor": 0.68
+      },
+      "Abacus": {
+        "count": 2,
+        "mm": 89.7,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "27-nha-san-trong-thong": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 121,
+    "faces": 54074,
+    "materials": 46,
+    "collections": 12,
+    "hash": "50eab818390e2ceb897e3b2f7043eee97aedd7448dc5b4e8feec57894a60190c",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 9,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Stone jamb": {
+        "count": 14,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 14,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 7,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 4,
+        "mm": 124.1,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "28-nha-san-thuong-thong": {
+    "art_version": "architectural_realism_v1",
+    "profile": "cottage",
+    "meshes": 113,
+    "faces": 47457,
+    "materials": 47,
+    "collections": 10,
+    "hash": "aa23fb909e616987c3a6b9a15a3c181059a56b604dce092bde68e2b111777b3f",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 21,
+        "mm": 30.875,
+        "factor": 0.65
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 134.0,
+        "factor": 0.67
+      },
+      "Stone jamb": {
+        "count": 20,
+        "mm": 80.6,
+        "factor": 0.62
+      },
+      "Window stile": {
+        "count": 20,
+        "mm": 34.1,
+        "factor": 0.62
+      },
+      "Mullion": {
+        "count": 10,
+        "mm": 32.2,
+        "factor": 0.56
+      },
+      "Timber fascia": {
+        "count": 2,
+        "mm": 118.625,
+        "factor": 0.65
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "29-nha-goc-thong": {
+    "art_version": "architectural_realism_v1",
+    "profile": "cottage",
+    "meshes": 130,
+    "faces": 52708,
+    "materials": 47,
+    "collections": 13,
+    "hash": "816ccd03a4aee20cbd65c2d77929b278f93d00f66133fc168e83dba59bafbb40",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 9,
+        "mm": 30.875,
+        "factor": 0.65
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 134.0,
+        "factor": 0.67
+      },
+      "Stone jamb": {
+        "count": 22,
+        "mm": 80.6,
+        "factor": 0.62
+      },
+      "Window stile": {
+        "count": 22,
+        "mm": 34.1,
+        "factor": 0.62
+      },
+      "Mullion": {
+        "count": 11,
+        "mm": 32.2,
+        "factor": 0.56
+      },
+      "Timber fascia": {
+        "count": 5,
+        "mm": 118.625,
+        "factor": 0.65
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "30-nha-ho-boi-thong": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 122,
+    "faces": 46882,
+    "materials": 50,
+    "collections": 12,
+    "hash": "07e4f1d111d7ac1366faef79aebf88e428b94b5fbe1224ca27aabed882866d33",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 9,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Stone jamb": {
+        "count": 12,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 12,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 6,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 4,
+        "mm": 124.1,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "31-nha-vuon-dao": {
+    "art_version": "architectural_realism_v1",
+    "profile": "cottage",
+    "meshes": 145,
+    "faces": 96867,
+    "materials": 53,
+    "collections": 11,
+    "hash": "4400a7190192b2c0de61510e11b70f7f482dd7fd35115c701cff4250cdfbff8b",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 27,
+        "mm": 30.875,
+        "factor": 0.65
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 134.0,
+        "factor": 0.67
+      },
+      "Stone jamb": {
+        "count": 26,
+        "mm": 80.6,
+        "factor": 0.62
+      },
+      "Window stile": {
+        "count": 26,
+        "mm": 34.1,
+        "factor": 0.62
+      },
+      "Mullion": {
+        "count": 13,
+        "mm": 32.2,
+        "factor": 0.56
+      },
+      "Timber fascia": {
+        "count": 8,
+        "mm": 118.625,
+        "factor": 0.65
+      },
+      "Abacus": {
+        "count": 3,
+        "mm": 87.1,
+        "factor": 0.67
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "32-nha-pho-dao": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 121,
+    "faces": 101752,
+    "materials": 51,
+    "collections": 10,
+    "hash": "6f625f58d3927ce81dbdfbf68f7ecfb368898741cfcb1499131df483e728ef16",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 27,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 30,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 30,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 15,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 8,
+        "mm": 124.1,
+        "factor": 0.68
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "33-nha-gach-dao": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 146,
+    "faces": 165473,
+    "materials": 58,
+    "collections": 11,
+    "hash": "52aab4d95494bbdf9e9275fd12ca09bc020719290a165e74d9166d270ac31c8e",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 63,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 38,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 38,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 19,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 8,
+        "mm": 124.1,
+        "factor": 0.68
+      },
+      "Abacus": {
+        "count": 3,
+        "mm": 89.7,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "34-nha-hien-dao": {
+    "art_version": "architectural_realism_v1",
+    "profile": "cottage",
+    "meshes": 131,
+    "faces": 84590,
+    "materials": 48,
+    "collections": 11,
+    "hash": "6257781b0944d5d7f041b2df58d241a32e2ab6d4eb43c6bdd52cf464367e7a0b",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 18,
+        "mm": 30.875,
+        "factor": 0.65
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 134.0,
+        "factor": 0.67
+      },
+      "Stone jamb": {
+        "count": 26,
+        "mm": 80.6,
+        "factor": 0.62
+      },
+      "Window stile": {
+        "count": 26,
+        "mm": 34.1,
+        "factor": 0.62
+      },
+      "Mullion": {
+        "count": 13,
+        "mm": 32.2,
+        "factor": 0.56
+      },
+      "Timber fascia": {
+        "count": 9,
+        "mm": 118.625,
+        "factor": 0.65
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "35-nha-lech-tang-dao": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 145,
+    "faces": 102652,
+    "materials": 51,
+    "collections": 12,
+    "hash": "0f5f0a9d1c8707616eda191f113c44af0e6dd94071451a3b1d511afc2ced7672",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 30,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 40,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 40,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 20,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 10,
+        "mm": 124.1,
+        "factor": 0.68
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "36-nha-mai-doi-dao": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 175,
+    "faces": 123787,
+    "materials": 51,
+    "collections": 12,
+    "hash": "44f3d504050d44e886a9d232d74464a1c7f74039e7cb4ffcf08ced5f2e7f4c39",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 45,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 4,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 40,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 40,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 20,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 10,
+        "mm": 124.1,
+        "factor": 0.68
+      },
+      "Abacus": {
+        "count": 2,
+        "mm": 89.7,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "37-nha-san-trong-dao": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 144,
+    "faces": 99028,
+    "materials": 50,
+    "collections": 11,
+    "hash": "725f2a6f119f24271a3cc14508f96027f0a83106c2264b4431bfba8458821d38",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 18,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Stone jamb": {
+        "count": 30,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 30,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 15,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 12,
+        "mm": 124.1,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "38-nha-san-thuong-dao": {
+    "art_version": "architectural_realism_v1",
+    "profile": "cottage",
+    "meshes": 132,
+    "faces": 77005,
+    "materials": 52,
+    "collections": 10,
+    "hash": "ab9af858f45fc36c245a3201b221b46e60fa6adcdd361fd688ccd3f8c3c626f6",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 27,
+        "mm": 30.875,
+        "factor": 0.65
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 134.0,
+        "factor": 0.67
+      },
+      "Stone jamb": {
+        "count": 20,
+        "mm": 80.6,
+        "factor": 0.62
+      },
+      "Window stile": {
+        "count": 20,
+        "mm": 34.1,
+        "factor": 0.62
+      },
+      "Mullion": {
+        "count": 10,
+        "mm": 32.2,
+        "factor": 0.56
+      },
+      "Timber fascia": {
+        "count": 4,
+        "mm": 118.625,
+        "factor": 0.65
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "39-nha-goc-dao": {
+    "art_version": "architectural_realism_v1",
+    "profile": "cottage",
+    "meshes": 165,
+    "faces": 106690,
+    "materials": 50,
+    "collections": 13,
+    "hash": "4bec6598bc1e1ed360001724aa4c15d4876733ddb0beeae3a4bffca83a6fa386",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 27,
+        "mm": 30.875,
+        "factor": 0.65
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 134.0,
+        "factor": 0.67
+      },
+      "Stone jamb": {
+        "count": 42,
+        "mm": 80.6,
+        "factor": 0.62
+      },
+      "Window stile": {
+        "count": 42,
+        "mm": 34.1,
+        "factor": 0.62
+      },
+      "Mullion": {
+        "count": 21,
+        "mm": 32.2,
+        "factor": 0.56
+      },
+      "Timber fascia": {
+        "count": 16,
+        "mm": 118.625,
+        "factor": 0.65
+      },
+      "Abacus": {
+        "count": 2,
+        "mm": 87.1,
+        "factor": 0.67
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "40-nha-ho-boi-dao": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 145,
+    "faces": 92641,
+    "materials": 53,
+    "collections": 11,
+    "hash": "3b0f510c098351757bf02eaa7e740fd74ee3c6e8a1fc84353dfcd166698fbb88",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 18,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Stone jamb": {
+        "count": 28,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 28,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 14,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 12,
+        "mm": 124.1,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "41-nha-vuon-trang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "cottage",
+    "meshes": 119,
+    "faces": 53486,
+    "materials": 41,
+    "collections": 10,
+    "hash": "accf8b6f3f4434dac0509dac95b7545f535927b8605d1e58a35628873cb1940d",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 30,
+        "mm": 30.875,
+        "factor": 0.65
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 134.0,
+        "factor": 0.67
+      },
+      "Stone jamb": {
+        "count": 34,
+        "mm": 80.6,
+        "factor": 0.62
+      },
+      "Window stile": {
+        "count": 34,
+        "mm": 34.1,
+        "factor": 0.62
+      },
+      "Mullion": {
+        "count": 17,
+        "mm": 32.2,
+        "factor": 0.56
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "42-nha-pho-trang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 85,
+    "faces": 52798,
+    "materials": 38,
+    "collections": 9,
+    "hash": "ccad68be5d08678cfb7e7eb034a4a5eeb16d9d154c06d7ec6c9f8592ff0f6020",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 27,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 40,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 40,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 20,
+        "mm": 35.65,
+        "factor": 0.62
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "43-nha-gach-trang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 105,
+    "faces": 102558,
+    "materials": 53,
+    "collections": 10,
+    "hash": "eab115fd30986d6b15b117ff576bc18ee09a3b0d7e7bd28a02cc021a9872f3a0",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 54,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 46,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 46,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 23,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 4,
+        "mm": 124.1,
+        "factor": 0.68
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "44-nha-hien-trang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "cottage",
+    "meshes": 112,
+    "faces": 45488,
+    "materials": 46,
+    "collections": 10,
+    "hash": "0e4aa3e054bcd4764b31ba7bc3394e83e2791c792c8ea7cffaa3a7d1b2803025",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 30,
+        "mm": 30.875,
+        "factor": 0.65
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 134.0,
+        "factor": 0.67
+      },
+      "Stone jamb": {
+        "count": 34,
+        "mm": 80.6,
+        "factor": 0.62
+      },
+      "Window stile": {
+        "count": 34,
+        "mm": 34.1,
+        "factor": 0.62
+      },
+      "Mullion": {
+        "count": 17,
+        "mm": 32.2,
+        "factor": 0.56
+      },
+      "Timber fascia": {
+        "count": 1,
+        "mm": 118.625,
+        "factor": 0.65
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "45-nha-lech-tang-trang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 127,
+    "faces": 54994,
+    "materials": 41,
+    "collections": 11,
+    "hash": "a8c4bb4830485ff41340c7ae4c168600cb25aa8a8f95fe4cacc2c1be141790b7",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 66,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 50,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 50,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 25,
+        "mm": 35.65,
+        "factor": 0.62
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "46-nha-mai-doi-trang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 147,
+    "faces": 57022,
+    "materials": 47,
+    "collections": 11,
+    "hash": "5372dec3d8c2d61333f49bb835b357fe36afc02ce32dbe80ca29cdee9b4fc2f6",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 57,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Portal": {
+        "count": 4,
+        "mm": 138.0,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 56,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 56,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 28,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Timber fascia": {
+        "count": 4,
+        "mm": 124.1,
+        "factor": 0.68
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "47-nha-san-trong-trang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 104,
+    "faces": 44948,
+    "materials": 38,
+    "collections": 11,
+    "hash": "78a892cce6fad8a3d072e926a59bd89fcc7000302a7186678904a039af3a319e",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 21,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Stone jamb": {
+        "count": 38,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 38,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 19,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "48-nha-san-thuong-trang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "cottage",
+    "meshes": 106,
+    "faces": 40468,
+    "materials": 41,
+    "collections": 9,
+    "hash": "9bca95c56b41cae2b3603a1bad579f9a561232c10ba5b780849a603af71bfa32",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 21,
+        "mm": 30.875,
+        "factor": 0.65
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 134.0,
+        "factor": 0.67
+      },
+      "Stone jamb": {
+        "count": 20,
+        "mm": 80.6,
+        "factor": 0.62
+      },
+      "Window stile": {
+        "count": 20,
+        "mm": 34.1,
+        "factor": 0.62
+      },
+      "Mullion": {
+        "count": 10,
+        "mm": 32.2,
+        "factor": 0.56
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "49-nha-goc-trang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "cottage",
+    "meshes": 111,
+    "faces": 41370,
+    "materials": 46,
+    "collections": 12,
+    "hash": "3d7883e74a0334fdc1f2b269176747aeccef9ca7ecba0a304b8739986971d431",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 9,
+        "mm": 30.875,
+        "factor": 0.65
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 134.0,
+        "factor": 0.67
+      },
+      "Stone jamb": {
+        "count": 46,
+        "mm": 80.6,
+        "factor": 0.62
+      },
+      "Window stile": {
+        "count": 46,
+        "mm": 34.1,
+        "factor": 0.62
+      },
+      "Mullion": {
+        "count": 23,
+        "mm": 32.2,
+        "factor": 0.56
+      },
+      "Timber fascia": {
+        "count": 4,
+        "mm": 118.625,
+        "factor": 0.65
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "50-nha-ho-boi-trang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "town",
+    "meshes": 108,
+    "faces": 36496,
+    "materials": 43,
+    "collections": 11,
+    "hash": "c60510cf727624a732352262a7179cdd75630f58034dbd29bac427ab309781fa",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 21,
+        "mm": 32.3,
+        "factor": 0.68
+      },
+      "Stone jamb": {
+        "count": 36,
+        "mm": 85.8,
+        "factor": 0.66
+      },
+      "Window stile": {
+        "count": 36,
+        "mm": 36.3,
+        "factor": 0.66
+      },
+      "Mullion": {
+        "count": 18,
+        "mm": 35.65,
+        "factor": 0.62
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 138.0,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 2.236328124638476e-05
+  },
+  "villa": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 189,
+    "faces": 274323,
+    "materials": 51,
+    "collections": 10,
+    "hash": "a59deaa1a6eb2e5e361f2b3e008ab529478048a42068486c99f2df4cc8a5360a",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 18,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Timber fascia": {
+        "count": 9,
+        "mm": 125.925,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 50,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 50,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 25,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Portal": {
+        "count": 4,
+        "mm": 144.001,
+        "factor": 0.72
+      },
+      "Abacus": {
+        "count": 5,
+        "mm": 93.6,
+        "factor": 0.72
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "02-chung-cu-nang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 189,
+    "faces": 387291,
+    "materials": 50,
+    "collections": 10,
+    "hash": "87e2c7bfc632305ea6775ecea7b5ef60e78dafb0f03aa72f448997aa42aad008",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 75,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Portal": {
+        "count": 4,
+        "mm": 143.999,
+        "factor": 0.72
+      },
+      "Stone jamb": {
+        "count": 104,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 104,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 52,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Timber fascia": {
+        "count": 5,
+        "mm": 125.925,
+        "factor": 0.69
+      },
+      "Abacus": {
+        "count": 5,
+        "mm": 93.6,
+        "factor": 0.72
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "03-nha-doi-nang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 178,
+    "faces": 347738,
+    "materials": 51,
+    "collections": 10,
+    "hash": "414d0413e40fe47e4f6ce038fa665396e9e3baf3399eb33ce5fee1c7e4b0e4b6",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 9,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Portal": {
+        "count": 4,
+        "mm": 144.0,
+        "factor": 0.72
+      },
+      "Stone jamb": {
+        "count": 68,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 68,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 34,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Timber fascia": {
+        "count": 11,
+        "mm": 125.925,
+        "factor": 0.69
+      },
+      "Abacus": {
+        "count": 9,
+        "mm": 93.6,
+        "factor": 0.72
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "mansion": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 172,
+    "faces": 242598,
+    "materials": 49,
+    "collections": 9,
+    "hash": "5e3891f8766996a09ec78d6cca396f850a0c2f973241cb281c965466a042058e",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 18,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Timber fascia": {
+        "count": 30,
+        "mm": 125.925,
+        "factor": 0.69
+      },
+      "Stone jamb": {
+        "count": 72,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 72,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 36,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 144.0,
+        "factor": 0.72
+      },
+      "Abacus": {
+        "count": 24,
+        "mm": 93.6,
+        "factor": 0.72
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "05-khu-nha-vuon-nang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 218,
+    "faces": 298188,
+    "materials": 50,
+    "collections": 12,
+    "hash": "4cabb54fbb56ede4d8c5df2a950a66225c90c519df44a4b19dd68f7cb2372882",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 9,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Portal": {
+        "count": 8,
+        "mm": 144.0,
+        "factor": 0.72
+      },
+      "Stone jamb": {
+        "count": 40,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 40,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 20,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Timber fascia": {
+        "count": 12,
+        "mm": 125.925,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "06-biet-thu-bien": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 200,
+    "faces": 210869,
+    "materials": 53,
+    "collections": 11,
+    "hash": "ece3a643036f0d0329931d195a06e46dec08f0c976e2fa269610e00f8fc794b8",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 75,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Stone jamb": {
+        "count": 80,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 80,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 40,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Portal": {
+        "count": 4,
+        "mm": 143.999,
+        "factor": 0.72
+      },
+      "Timber fascia": {
+        "count": 2,
+        "mm": 125.925,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "07-chung-cu-bien": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 198,
+    "faces": 260168,
+    "materials": 50,
+    "collections": 10,
+    "hash": "f5b2d9bebc1e7ea3776a6d5e4a377540da2f87458fe232ac8eaad01c5157743a",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 114,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Portal": {
+        "count": 4,
+        "mm": 143.999,
+        "factor": 0.72
+      },
+      "Stone jamb": {
+        "count": 130,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 130,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 65,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Timber fascia": {
+        "count": 1,
+        "mm": 125.925,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "08-nha-doi-bien": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 200,
+    "faces": 252339,
+    "materials": 50,
+    "collections": 10,
+    "hash": "93c87a709427d13bb73ba519df051d7278c9b66aea3feb73afa40d6343aaaf60",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 75,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Portal": {
+        "count": 4,
+        "mm": 144.0,
+        "factor": 0.72
+      },
+      "Stone jamb": {
+        "count": 104,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 104,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 52,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Abacus": {
+        "count": 4,
+        "mm": 93.6,
+        "factor": 0.72
+      },
+      "Timber fascia": {
+        "count": 7,
+        "mm": 125.925,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "09-dinh-thu-bien": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 220,
+    "faces": 243561,
+    "materials": 53,
+    "collections": 11,
+    "hash": "b6b954cc4cf4a789e7ad1e5d014bcb6855bfd792b7244c938eb73b0e4200ddb8",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 105,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Stone jamb": {
+        "count": 90,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 90,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 45,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Timber fascia": {
+        "count": 4,
+        "mm": 125.925,
+        "factor": 0.69
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 144.0,
+        "factor": 0.72
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "10-khu-nha-vuon-bien": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 273,
+    "faces": 217378,
+    "materials": 52,
+    "collections": 13,
+    "hash": "680e4405f64a08bb20f0184d7959df9ce01f2049b7688c023b6cdab745de92f4",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 87,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Portal": {
+        "count": 8,
+        "mm": 144.0,
+        "factor": 0.72
+      },
+      "Stone jamb": {
+        "count": 88,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 88,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 44,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Timber fascia": {
+        "count": 4,
+        "mm": 125.925,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "11-biet-thu-thong": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 174,
+    "faces": 155048,
+    "materials": 51,
+    "collections": 10,
+    "hash": "7c440b53c6c738eace3bc9e5ab471e86b7ec191ea3cdc867cf7c78d06df3f80b",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 9,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Stone jamb": {
+        "count": 60,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 60,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 30,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Portal": {
+        "count": 4,
+        "mm": 143.999,
+        "factor": 0.72
+      },
+      "Timber fascia": {
+        "count": 17,
+        "mm": 125.925,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "12-chung-cu-thong": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 164,
+    "faces": 193263,
+    "materials": 50,
+    "collections": 10,
+    "hash": "58875fd0598b9b708cf0800048df811eb1685e217d0941b55a1a5f3ff6c42a08",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 54,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Portal": {
+        "count": 4,
+        "mm": 143.999,
+        "factor": 0.72
+      },
+      "Stone jamb": {
+        "count": 156,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 156,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 78,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Timber fascia": {
+        "count": 7,
+        "mm": 125.925,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "13-nha-doi-thong": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 167,
+    "faces": 176900,
+    "materials": 49,
+    "collections": 11,
+    "hash": "be3c2d859bd3459df672c89041e1d76ff5ec099ec6213d2ae249d02bab3dce28",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 9,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Portal": {
+        "count": 4,
+        "mm": 144.0,
+        "factor": 0.72
+      },
+      "Stone jamb": {
+        "count": 68,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 68,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 34,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Timber fascia": {
+        "count": 6,
+        "mm": 125.925,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "14-dinh-thu-thong": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 170,
+    "faces": 185497,
+    "materials": 53,
+    "collections": 12,
+    "hash": "8fbb9c316c0d63d833beba48acaf024b99f7661ae30369353fe8f7082084589b",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 18,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Stone jamb": {
+        "count": 56,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 56,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 28,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Timber fascia": {
+        "count": 6,
+        "mm": 125.925,
+        "factor": 0.69
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 144.0,
+        "factor": 0.72
+      },
+      "Abacus": {
+        "count": 4,
+        "mm": 93.6,
+        "factor": 0.72
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "15-khu-nha-vuon-thong": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 202,
+    "faces": 162689,
+    "materials": 50,
+    "collections": 13,
+    "hash": "5140ed4f357df15c577a17770d8802594c4f26e58731fd26e4ae68838878494b",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 9,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Portal": {
+        "count": 8,
+        "mm": 144.0,
+        "factor": 0.72
+      },
+      "Stone jamb": {
+        "count": 40,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 40,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 20,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Timber fascia": {
+        "count": 10,
+        "mm": 125.925,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "16-biet-thu-dao": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 210,
+    "faces": 323788,
+    "materials": 58,
+    "collections": 11,
+    "hash": "2bb97310c938d22fb0d16df0f68ba525abe2115020a37f31de67befddc52fb4c",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 84,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Stone jamb": {
+        "count": 88,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 88,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 44,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Portal": {
+        "count": 4,
+        "mm": 143.999,
+        "factor": 0.72
+      },
+      "Timber fascia": {
+        "count": 20,
+        "mm": 125.925,
+        "factor": 0.69
+      },
+      "Abacus": {
+        "count": 4,
+        "mm": 93.6,
+        "factor": 0.72
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "17-chung-cu-dao": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 216,
+    "faces": 411582,
+    "materials": 55,
+    "collections": 11,
+    "hash": "964a90f427f02fdb586ff0c1d4fdbceee0340820b255e03ce8620c066a8294a0",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 120,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Portal": {
+        "count": 4,
+        "mm": 143.999,
+        "factor": 0.72
+      },
+      "Stone jamb": {
+        "count": 112,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 112,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 56,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Timber fascia": {
+        "count": 16,
+        "mm": 125.925,
+        "factor": 0.69
+      },
+      "Abacus": {
+        "count": 4,
+        "mm": 93.6,
+        "factor": 0.72
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "18-nha-doi-dao": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 225,
+    "faces": 387371,
+    "materials": 57,
+    "collections": 11,
+    "hash": "2f7370ec794331b33d906448c06b8d09f60648f4ae68f2b5493eaaacdd99904f",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 81,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Portal": {
+        "count": 4,
+        "mm": 144.0,
+        "factor": 0.72
+      },
+      "Stone jamb": {
+        "count": 112,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 112,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 56,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Timber fascia": {
+        "count": 15,
+        "mm": 125.925,
+        "factor": 0.69
+      },
+      "Abacus": {
+        "count": 8,
+        "mm": 93.6,
+        "factor": 0.72
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "19-dinh-thu-dao": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 242,
+    "faces": 382149,
+    "materials": 56,
+    "collections": 12,
+    "hash": "598aa903f75c70a22ff1d38b50005eccc9d4b115223b50efc3d9a8ad063d07cd",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 105,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Stone jamb": {
+        "count": 102,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 102,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 51,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Timber fascia": {
+        "count": 24,
+        "mm": 125.925,
+        "factor": 0.69
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 144.0,
+        "factor": 0.72
+      },
+      "Abacus": {
+        "count": 4,
+        "mm": 93.599,
+        "factor": 0.72
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "20-khu-nha-vuon-dao": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 300,
+    "faces": 382511,
+    "materials": 53,
+    "collections": 14,
+    "hash": "166b6d52aa49751a6fc2f4c744e597f09363884c5e6502ecde09f27e7a32a819",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 99,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Portal": {
+        "count": 8,
+        "mm": 144.0,
+        "factor": 0.72
+      },
+      "Stone jamb": {
+        "count": 104,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 104,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 52,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Timber fascia": {
+        "count": 30,
+        "mm": 125.926,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "21-biet-thu-trang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 180,
+    "faces": 167446,
+    "materials": 50,
+    "collections": 10,
+    "hash": "38c4b4c313dc198bce7167632306bdd59be04c773f421878117af526efe666d4",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 111,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Stone jamb": {
+        "count": 110,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 110,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 55,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Portal": {
+        "count": 4,
+        "mm": 144.001,
+        "factor": 0.72
+      },
+      "Timber fascia": {
+        "count": 1,
+        "mm": 125.925,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "22-chung-cu-trang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 174,
+    "faces": 178496,
+    "materials": 44,
+    "collections": 10,
+    "hash": "d04c9aa1144a6be95f72a50f4354ce9b1186f6448fa072834fdbb3fbfe5ba9b4",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 102,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Portal": {
+        "count": 4,
+        "mm": 144.001,
+        "factor": 0.72
+      },
+      "Stone jamb": {
+        "count": 130,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 130,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 65,
+        "mm": 34.5,
+        "factor": 0.6
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "23-nha-doi-trang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 173,
+    "faces": 197506,
+    "materials": 48,
+    "collections": 10,
+    "hash": "c92b56b604e3e0f4be02019c5f5ab7c96d643d75b8766a8a6a9ab086811438f0",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 111,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Portal": {
+        "count": 4,
+        "mm": 144.0,
+        "factor": 0.72
+      },
+      "Stone jamb": {
+        "count": 140,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 140,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 70,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Timber fascia": {
+        "count": 1,
+        "mm": 125.925,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "24-dinh-thu-trang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 155,
+    "faces": 185473,
+    "materials": 46,
+    "collections": 11,
+    "hash": "9e05649d34f70823541b95fee0f4525a5c76a9d4fe3fdf274d5bef5fa350f452",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 123,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Stone jamb": {
+        "count": 124,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 124,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 62,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Portal": {
+        "count": 2,
+        "mm": 144.0,
+        "factor": 0.72
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  },
+  "25-khu-nha-vuon-trang": {
+    "art_version": "architectural_realism_v1",
+    "profile": "villa",
+    "meshes": 243,
+    "faces": 184920,
+    "materials": 50,
+    "collections": 13,
+    "hash": "ebf94e79e1fa17759f33124a5ad71dc7eb44811d31a9b708f2fcfb6e293eb9d3",
+    "dimensions": {
+      "Wrought rail": {
+        "count": 141,
+        "mm": 29.925,
+        "factor": 0.63
+      },
+      "Portal": {
+        "count": 8,
+        "mm": 144.0,
+        "factor": 0.72
+      },
+      "Stone jamb": {
+        "count": 136,
+        "mm": 84.5,
+        "factor": 0.65
+      },
+      "Window stile": {
+        "count": 136,
+        "mm": 35.75,
+        "factor": 0.65
+      },
+      "Mullion": {
+        "count": 68,
+        "mm": 34.5,
+        "factor": 0.6
+      },
+      "Timber fascia": {
+        "count": 4,
+        "mm": 125.925,
+        "factor": 0.69
+      }
+    },
+    "maxProjectionError": 1.2826538082322259e-05
+  }
+}

@@ -6,6 +6,7 @@ const terrain = new Image(), bridges = []
 function lookout() {
   if (!visibleAt(1318, 695, 200)) return
   const u = 1317, v = u * .53
+  if(streetsReady()){cast(u,v,116,31);meadow.stamp(c,'beacon',u,v);return}
   for (let [k, r, col] of [[3, 58, '#897451'], [0, 58, '#f4d8a7'], [0, 54, '#ad9069'], [0, 50, '#dfc992'], [0, 45, '#738448'], [0, 37, '#40633f'], [-1, 30, '#f8e9c9']]) disk(u, v + k, r, col)
   for (let i = 0; i < 18; i++) {
     if (i === 11 || i === 12) continue
@@ -110,35 +111,50 @@ function gateView() {
 function entrance() {
   const a = gateX
   if (!visibleAt(a, a * .53, 165)) return
-  for (const v of [-51, 38]) {
-    box(a - 8, v - 1, 16, 16, 5, '#8d8069', 0, '#ded3af')
-    box(a - 6, v + 1, 12, 12, 56, '#d7bb88', 5, '#ffe9ba')
-    for (const z of [7, 12, 53, 59]) box(a - 7, v, 14, 14, 2, '#86795a', z, '#e5d6b7')
-    box(a - 8, v - 1, 16, 16, 4, '#1c4941', 61, '#d4aa60')
-    box(a - 5, v + 2, 10, 10, 3, '#23564e', 65, '#40645b')
-    box(a - 2, v + 5, 4, 4, 6, '#e5a951', 68, '#fff5bf')
-    box(a + 6, v + 4, 1, 6, 10, '#614830', 36)
-    box(a + 7, v + 5, 2, 4, 7, '#ffe6a1', 37, '#88572e')
+  if(streetsReady()){
+    const dx=[.69,1.69,.32,-1.73][phase]*68,dy=[.16,-.24,.05,.14][phase]*68
+    c.save()
+    c.lineWidth=13;c.strokeStyle='#19312f4a'
+    c.beginPath()
+    for(const t of [-44,45]){
+      c.moveTo(a-t,(a+t)*.53);c.lineTo(a-t+dx,(a+t)*.53+dy)
+    }
+    c.moveTo(a+44+dx,(a-44)*.53+dy);c.lineTo(a-45+dx,(a+45)*.53+dy);c.stroke()
+    c.restore()
+    meadow.stamp(c,'gate',a,a*.53)
+  } else {
+    for (const v of [-51, 38]) {
+      box(a - 8, v - 1, 16, 16, 5, '#8d8069', 0, '#ded3af')
+      box(a - 6, v + 1, 12, 12, 56, '#d7bb88', 5, '#ffe9ba')
+      for (const z of [7, 12, 53, 59]) box(a - 7, v, 14, 14, 2, '#86795a', z, '#e5d6b7')
+      box(a - 8, v - 1, 16, 16, 4, '#1c4941', 61, '#d4aa60')
+      box(a - 5, v + 2, 10, 10, 3, '#23564e', 65, '#40645b')
+      box(a - 2, v + 5, 4, 4, 6, '#e5a951', 68, '#fff5bf')
+      box(a + 6, v + 4, 1, 6, 10, '#614830', 36)
+      box(a + 7, v + 5, 2, 4, 7, '#ffe6a1', 37, '#88572e')
+    }
   }
   c.save();
   c.transform(1, -.53, 0, 1, a + 5, a * .53 + 2.65)
-  const band = new Path2D()
-  band.arc(0, -63, 55, Math.PI, 2 * Math.PI)
-  band.arc(0, -63, 34, 0, Math.PI, true);
-  band.closePath()
-  for (let k = 10; k >= 0; k--) {
-    c.save();
-    c.translate(-k, -1.06 * k);
-    c.fillStyle = k === 10 ? '#ffdc87' : k === 9 ? '#c39240' : k ? '#36695c' : '#103f38';
-    c.fill(band);
-    c.restore()
-  }
-  for (const radius of [35, 53.8]) {
-    c.beginPath();
-    c.arc(0, -63, radius, Math.PI, 2 * Math.PI)
-    c.strokeStyle = '#ffdb88';
-    c.lineWidth = 1.7;
-    c.stroke()
+  if(!streetsReady()){
+    const band = new Path2D()
+    band.arc(0, -63, 55, Math.PI, 2 * Math.PI)
+    band.arc(0, -63, 34, 0, Math.PI, true);
+    band.closePath()
+    for (let k = 10; k >= 0; k--) {
+      c.save();
+      c.translate(-k, -1.06 * k);
+      c.fillStyle = k === 10 ? '#ffdc87' : k === 9 ? '#c39240' : k ? '#36695c' : '#103f38';
+      c.fill(band);
+      c.restore()
+    }
+    for (const radius of [35, 53.8]) {
+      c.beginPath();
+      c.arc(0, -63, radius, Math.PI, 2 * Math.PI)
+      c.strokeStyle = '#ffdb88';
+      c.lineWidth = 1.7;
+      c.stroke()
+    }
   }
   c.fillStyle = phase >= 2 ? '#fff8d4' : '#fff3c6';
   c.font = 'bold 15px Georgia, serif';

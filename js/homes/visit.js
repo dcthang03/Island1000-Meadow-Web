@@ -55,6 +55,7 @@ function finishCamera(f) {
   s = f.to.s;
   flight = null
   if (f.exit) {
+    hdLights = null;
     ground.hidden = visit.hidden;
     traffic.style.visibility = ground.hidden ? 'hidden' : 'visible'
     if (mobileApple) {

@@ -2,6 +2,14 @@
 
 Mở [đảo Meadow](index.html) để chơi hoặc [thư viện tài nguyên](catalog.html) để tìm ảnh, nghe thử nhạc và sao chép đường dẫn. Giữ nguyên cấu trúc thư mục sau khi giải nén. Web chạy bằng HTML, CSS và JavaScript thuần, có sẵn PixiJS 8.6.6.
 
+**Architectural Realism C** · [Ảnh nghiệm thu](blender/reports/architectural_realism_v1/index.html) · [Xem 87 tài sản và so sánh với bản trước](blender-preview.html) · [Quy trình sản xuất](blender/README.md) · [Kết quả kiểm thử](blender/reports/architectural_realism_v1/FINAL.md). Đổi `useBlenderHouses` thành `false` trong `data/houses.js` để quay lại bộ ảnh gốc cho nhà dân, công trình công cộng, thương cảng và tàu.
+
+**Cảnh quan và xe buýt** · [Xem 73 mô hình và bốn tuyến](street-preview.html) · [Ảnh, kết quả mô phỏng và hiệu năng](blender/reports/streets/index.html) · [Trạng thái Blender](blender/streets-manifest.json).
+
+Trên đảo, dùng con lăn hoặc chụm hai ngón để quan sát xe và biển trạm. Nút **Xe** tạm dừng hoặc tiếp tục giao thông đường bộ. Trong trang xem mô hình, chọn **Tuyến & trạm → S07 · Trung chuyển** để xem hai xe dùng chung một trạm. Bật **Lớp kiểm tra** để xem tim đường, chiều chạy, vùng quét và tâm cửa xe bên phải.
+
+Trong `data/transit.js`, chỉnh `transitPlan` để thay đổi số xe mỗi tuyến, tốc độ và thời gian chờ. Đặt `useMeadowStreets = false` rồi tải lại nếu muốn dùng lại cảnh quan và ô tô trước Prompt 04. Tùy chọn này độc lập với bộ nhà và cảng phương án C.
+
 ## Chạy thử trên máy
 
 - **Xem nhanh** — Mở `index.html` bằng Chrome hoặc Edge. Khi mở trực tiếp dưới dạng tệp, trang dùng Canvas 2D và ước lượng vùng bấm trên ảnh. Chức năng lưu lớp nền và nhà thành PNG cần địa chỉ web.
@@ -16,7 +24,7 @@ Mở [đảo](http://127.0.0.1:8000/) hoặc [thư viện](http://127.0.0.1:8000
 ## Đưa lên GitHub Pages
 
 1. Sao lưu trang cũ. Giải nén gói web.
-2. Đặt `index.html`, `catalog.html`, `assets/`, `css/`, `data/`, `js/` và `vendor/` cạnh nhau trong thư mục mà GitHub Pages đang phục vụ. Không tải riêng tệp ZIP lên làm trang web.
+2. Đặt `index.html`, `catalog.html`, `blender-preview.html`, `assets/`, `css/`, `data/`, `js/` và `vendor/` cạnh nhau trong thư mục mà GitHub Pages đang phục vụ. Thư mục `blender/` chỉ phục vụ sản xuất ngoại tuyến và không cần đưa lên website.
 3. Có thể chia thành các lần đưa lên theo thư mục. Giữ nguyên tên, chữ hoa và chữ thường. Nếu cần thay bản đang dùng, nên đưa tài nguyên lên trước và cập nhật `index.html` cuối cùng.
 4. Mở trang, vào một căn nhà, thử **Ghé thăm**, chuyển thời điểm trong ngày và đổi nhạc. Nếu thấy ảnh cũ, dùng Ctrl+F5. Sau lần đầu, chỉ cần cập nhật tệp đã sửa.
 
@@ -24,9 +32,9 @@ Mở [đảo](http://127.0.0.1:8000/) hoặc [thư viện](http://127.0.0.1:8000
 
 | Muốn chỉnh | Tệp hoặc thư mục |
 | --- | --- |
-| Nhà nhỏ, nhà lớn, thông số góc nhìn | `assets/models/houses/2x2/`, `assets/models/houses/4x4/`, `data/houses.js` |
-| Quốc hội và 9 công trình | `assets/models/landmarks/day/`, `assets/models/landmarks/lights/`, `data/landmarks.js` |
-| Thương cảng, tàu và chuyển động | `assets/models/harbor/`, `js/world/harbor.js` |
+| Nhà nhỏ, nhà lớn, thông số góc nhìn | `assets/models/architectural_realism_v1/houses-blender/`, `data/houses.js`, `data/architecture.js` |
+| Quốc hội và 9 công trình | `assets/models/landmarks-blender/`, `data/landmarks.js` |
+| Thương cảng, tàu và chuyển động | `assets/models/harbor-blender/`, `js/world/harbor.js` |
 | Địa hình, cảnh vật, ánh sáng | `assets/world/`, `data/world.js`, `js/render/lighting.js` |
 | Tọa độ lô đất và đường | `data/map.js` |
 | Thời gian xây, cấp nhà, bài Wall mẫu | `data/settings.js` |
@@ -43,6 +51,8 @@ Mở [đảo](http://127.0.0.1:8000/) hoặc [thư viện](http://127.0.0.1:8000
 
 ## Thay một mẫu nhà
 
+Dùng [quy trình Blender](blender/README.md) để cập nhật cùng lúc ảnh HD, vùng ảnh, đèn và hai atlas `city.webp`, `city-lights.webp`. Đảo sử dụng atlas trực tiếp. Ảnh HD của từng nhà chỉ được nạp khi Ghé thăm. Các bước dưới dành cho bộ cũ khi đã đặt `useBlenderHouses = false`.
+
 1. Mở `catalog.html`, tìm tên nhà và sao chép đường dẫn. Hai nhóm 2×2 và 4×4 là bộ ảnh gốc dùng chung cho năm cấp nhà.
 2. Thay đúng tệp WebP nền trong suốt. Giữ kích thước **896 × 1024** cho nhóm 2×2 hoặc **1792 × 1568** cho nhóm 4×4, góc nhìn và vị trí chân nhà. Khi giữ nguyên đường dẫn, ảnh mới sẽ hiện trong chế độ Ghé thăm.
 3. Để bản đồ và menu xây nhà cũng hiện ảnh mới, mở `data/houses.js`, tìm đúng dòng và thêm `updateMap: true` như mẫu sau.
@@ -51,7 +61,7 @@ Mở [đảo](http://127.0.0.1:8000/) hoặc [thư viện](http://127.0.0.1:8000
 { name: "Nhà vườn · Nắng", file: "assets/models/houses/2x2/01-nha-vuon-nang.webp", frame: [-18.5, 56.0], updateMap: true },
 ```
 
-Bản đồ mặc định dùng ảnh ghép `atlas.webp` 2240 × 3240. Chỉ mẫu có cờ trên mới tải thêm ảnh HD lúc mở đảo. Web thay đúng ô trong bộ nhớ và bỏ lớp đèn cũ ở mẫu đó để cửa sổ không lệch. Khi đã cập nhật cả `atlas.webp` và `windows.webp`, bỏ cờ để dùng lại bộ ảnh ghép. Nếu thay hình dáng nhà, cần chỉnh thêm mặt bằng và bóng đổ trong `js/homes/exterior.js`, `js/homes/interior.js` và `js/render/lighting.js`. Các mẫu là ảnh dựng sẵn 2.5D. Tệp Blender gốc được lưu riêng nếu có.
+Bản đồ mặc định dùng ảnh ghép `atlas.webp` 2240 × 3240. Chỉ mẫu có cờ trên mới tải thêm ảnh HD lúc mở đảo. Web thay đúng ô trong bộ nhớ và bỏ lớp đèn cũ ở mẫu đó để cửa sổ không lệch. Khi đã cập nhật cả `atlas.webp` và `windows.webp`, bỏ cờ để dùng lại bộ ảnh ghép. Nếu thay hình dáng nhà, cần chỉnh thêm mặt bằng và bóng đổ trong `js/homes/exterior.js`, `js/homes/interior.js` và `js/render/lighting.js`. Các mẫu là ảnh dựng sẵn 2.5D. Mô hình nguồn thuộc thư mục `blender/models/architectural_realism_v1/`.
 
 ## Thêm một bài nhạc
 

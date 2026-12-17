@@ -1,0 +1,530 @@
+{
+  "version": "architectural_realism_v1",
+  "originals": 87,
+  "originalManifest": "52a4dc4c3a79c017acb34031826bf8351ea82fc585f1620bfcbb3bd592413dd6",
+  "models": {
+    "Y": {
+      "meshes": 51,
+      "faces": 3994,
+      "sha256": "d74cdd0e420488927bcf2c5f076283cca26fcc2db71e1b6222d110590a344a02",
+      "wheelbase": 14.199999809265137,
+      "doorDifferences": [
+        [
+          49,
+          39,
+          305,
+          232
+        ],
+        [
+          49,
+          54,
+          304,
+          236
+        ],
+        [
+          51,
+          49,
+          299,
+          239
+        ]
+      ],
+      "maxProjectionError": 2.384185791015625e-06
+    },
+    "E": {
+      "meshes": 43,
+      "faces": 4806,
+      "sha256": "83925feab0b64e0ffb8cfaab26b5ee567ddab508c5b65d6dd6db1a1681e12e6a",
+      "wheelbase": 13.600000381469727,
+      "doorDifferences": [
+        [
+          63,
+          48,
+          288,
+          232
+        ],
+        [
+          64,
+          47,
+          288,
+          233
+        ],
+        [
+          64,
+          46,
+          288,
+          233
+        ]
+      ],
+      "maxProjectionError": 2.384185791015625e-06
+    },
+    "lime": {
+      "meshes": 8,
+      "faces": 17187,
+      "sha256": "30be9e8ce1da0d9d051cb1fe978f46a2158a49475944ef3c19600ffd7d4b9862",
+      "maxProjectionError": 2.8300285339621922e-06
+    },
+    "stop0": {
+      "meshes": 17,
+      "faces": 230,
+      "sha256": "5ee7385b9b315caa4f694bc5a7ac1925002180452c61f9f71eac186a908f0f06",
+      "maxProjectionError": 1.3732910155717093e-06
+    },
+    "street0": {
+      "meshes": 6,
+      "faces": 228,
+      "sha256": "b32c53b9f194af8e1ae68cffc0525c7cceaf555440f14e8cb19998343bc89026",
+      "maxProjectionError": 9.5367431640625e-07
+    },
+    "node15": {
+      "meshes": 7,
+      "faces": 1346,
+      "sha256": "8cdb8dce7ac74062c3c4747a2da97c0141cf4b4d79524a36356237c7d1daab6f",
+      "maxProjectionError": 2.86102294921875e-06
+    },
+    "laurel": {
+      "meshes": 8,
+      "faces": 17187,
+      "sha256": "8c7864575e4e3de3da4a301fcd3914df7a79227f7095a58fd0889c4d86616673",
+      "maxProjectionError": 2.8300285339621922e-06
+    },
+    "flame": {
+      "meshes": 9,
+      "faces": 29697,
+      "sha256": "56993cec3fa0f2d92703e7262ad742145ef7f45207a99bfcf005ba29067b3ab7",
+      "maxProjectionError": 2.8300285339621922e-06
+    },
+    "plumeria": {
+      "meshes": 9,
+      "faces": 30039,
+      "sha256": "c578eb22566042e1e8c166a9dd7b5a4d06b707f364519a0256442a9e61ddf582",
+      "maxProjectionError": 2.8300285339621922e-06
+    },
+    "almond": {
+      "meshes": 8,
+      "faces": 17187,
+      "sha256": "7f8af191cc5ae41d0ae2d03ff6c804f061c874696c1bfc8c23ca11a98770bde3",
+      "maxProjectionError": 2.8300285339621922e-06
+    },
+    "cypress": {
+      "meshes": 8,
+      "faces": 22527,
+      "sha256": "34b27aa0e6e7e075465258747ddaee3743941b12fa45e8dc7ed41dff5d8b6a81",
+      "maxProjectionError": 2.8300285339621922e-06
+    },
+    "juniper": {
+      "meshes": 8,
+      "faces": 22527,
+      "sha256": "79a3984af2486bfe3a85fd39b88386b2c674bfbbccef65a8f15e48b39f3ebcb8",
+      "maxProjectionError": 2.8300285339621922e-06
+    },
+    "coconut": {
+      "meshes": 4,
+      "faces": 2466,
+      "sha256": "ae4b0ed2b6ff0530f6fedc7affbfe14f7f6f7ac4f21b1d6ae67fd8181a90ebb3",
+      "maxProjectionError": 2.8300285339621922e-06
+    },
+    "fan": {
+      "meshes": 4,
+      "faces": 2466,
+      "sha256": "982005834cf83ba8bb02d5d95b6218e08edea7da498dc69b49fced58dae68490",
+      "maxProjectionError": 2.8300285339621922e-06
+    },
+    "jacaranda": {
+      "meshes": 9,
+      "faces": 31119,
+      "sha256": "3748257990eb4fcfec809055135e63e27592cadac6409ee858ed708653c7b164",
+      "maxProjectionError": 2.8300285339621922e-06
+    },
+    "elm": {
+      "meshes": 8,
+      "faces": 17187,
+      "sha256": "1043ac19871c0f7ad98dcf627052336fd020a13884045879e741262148abdac4",
+      "maxProjectionError": 2.8300285339621922e-06
+    },
+    "pine": {
+      "meshes": 8,
+      "faces": 22527,
+      "sha256": "8baec9e7502a0341812096ae6c666754b95ac804030cf7709121f983aaad5f0f",
+      "maxProjectionError": 2.8300285339621922e-06
+    },
+    "palm": {
+      "meshes": 4,
+      "faces": 2466,
+      "sha256": "3955afc8bd6ec34ea1e7701118a4af0addf88d895e3ba8ba0fb9dbafd5d43a87",
+      "maxProjectionError": 2.8300285339621922e-06
+    },
+    "hedge": {
+      "meshes": 3,
+      "faces": 5220,
+      "sha256": "bf74f9b4ea5227f8eaef0e6d0850e59c09ee7a66cbea74c2186b427945008cce",
+      "maxProjectionError": 1.3113021850585938e-06
+    },
+    "bougainvillea": {
+      "meshes": 6,
+      "faces": 9792,
+      "sha256": "824fa103bdf8846abf6a487516b1250d1cf23c0611c49d1bccbbb8dcb6fd999f",
+      "maxProjectionError": 1.3113021850585938e-06
+    },
+    "saltbush": {
+      "meshes": 3,
+      "faces": 5220,
+      "sha256": "7dd0dc2309a2049a01ad054abfe762c651c174ab26a4609290216dea8daffa5e",
+      "maxProjectionError": 1.3113021850585938e-06
+    },
+    "grass": {
+      "meshes": 1,
+      "faces": 166,
+      "sha256": "5bf98be7fcac2b5dcdeb946e8a15a88a2b87730f2420ffda58e774edb2ccb322",
+      "maxProjectionError": 1.3113021850585938e-06
+    },
+    "rock": {
+      "meshes": 1,
+      "faces": 105,
+      "sha256": "2476eb854ed7e86445966f2d3bc7b8b98a85ad065631b5dd4c277ed771098302",
+      "maxProjectionError": 1.3113021850585938e-06
+    },
+    "planter": {
+      "meshes": 6,
+      "faces": 9084,
+      "sha256": "9a50e613a30d0eb908ceb4ae9cc464506d021f856a505a1b545bd56356608e0f",
+      "maxProjectionError": 1.3113021850585938e-06
+    },
+    "bin": {
+      "meshes": 4,
+      "faces": 168,
+      "sha256": "7ca6bf27b76cf7511c9c2812d66691df9cc004198fd00655acce342cf36292cc",
+      "maxProjectionError": 1.3113021850585938e-06
+    },
+    "stop1": {
+      "meshes": 17,
+      "faces": 230,
+      "sha256": "152447bbb128920b69de34c75375362d17a3102db471239711e3ebcaff30e131",
+      "maxProjectionError": 1.3732910155717093e-06
+    },
+    "stop2": {
+      "meshes": 17,
+      "faces": 230,
+      "sha256": "34f680c0edf04d1b2c09be8303578d5fece61bb3392e47e8fc44b604760b01f3",
+      "maxProjectionError": 1.3732910155717093e-06
+    },
+    "stop3": {
+      "meshes": 17,
+      "faces": 230,
+      "sha256": "d2255442347c97676a42e2a8802d159d4c9db20deeffecb7110acfe32d5d8a1e",
+      "maxProjectionError": 1.3732910155717093e-06
+    },
+    "stop4": {
+      "meshes": 17,
+      "faces": 230,
+      "sha256": "7c286836479223b303344b6fff6113abff94cba0b948c1235b52106a69bac0c9",
+      "maxProjectionError": 1.3732910155717093e-06
+    },
+    "stop5": {
+      "meshes": 17,
+      "faces": 230,
+      "sha256": "30f70f63e521a0bf4b50baf6022363888c31ecc88de53d667d672802747da192",
+      "maxProjectionError": 1.3732910155717093e-06
+    },
+    "stop6": {
+      "meshes": 17,
+      "faces": 230,
+      "sha256": "6cdaa16715301a3b2033a98c75962d9bd2145cbf19177c613743157b9f49c53f",
+      "maxProjectionError": 1.3732910155717093e-06
+    },
+    "stop7": {
+      "meshes": 17,
+      "faces": 230,
+      "sha256": "714665d43a91eebc94a59a5960e24e26ea08bb7a8665d51cc71f833804e7f587",
+      "maxProjectionError": 1.3732910155717093e-06
+    },
+    "stop8": {
+      "meshes": 17,
+      "faces": 230,
+      "sha256": "4c49cee315906d238897ae6cdf314d955b89c539e2ca324a970e2df6196a80f1",
+      "maxProjectionError": 1.3732910155717093e-06
+    },
+    "stop9": {
+      "meshes": 17,
+      "faces": 230,
+      "sha256": "2f295f49b1bba331c4e80602c64655de0681cafc7936d1e6cbca477d004795a5",
+      "maxProjectionError": 1.3732910155717093e-06
+    },
+    "stop10": {
+      "meshes": 17,
+      "faces": 230,
+      "sha256": "282d31f433857978f840204888cf3e7ddac1161f775d22cb39066447f8f45bda",
+      "maxProjectionError": 1.3732910155717093e-06
+    },
+    "stop11": {
+      "meshes": 17,
+      "faces": 230,
+      "sha256": "635e051512d687f8a0c456427bf012a0edf2722c5da88cc0c8b02e1bc5f85747",
+      "maxProjectionError": 1.3732910155717093e-06
+    },
+    "lamp": {
+      "meshes": 8,
+      "faces": 300,
+      "sha256": "890894c5328c7777bc9f74bdd3bd354c7df1353e668b7d419a03d1f394822e57",
+      "maxProjectionError": 6.842613220481297e-07
+    },
+    "parkLamp": {
+      "meshes": 8,
+      "faces": 328,
+      "sha256": "59c784eabfbaaf7bc193866e371c2c56be1b3911e60123712e4a6f3cb7a56da1",
+      "maxProjectionError": 6.842613220481297e-07
+    },
+    "bench": {
+      "meshes": 4,
+      "faces": 66,
+      "sha256": "1829d03d085e37becb95a39da45b0be735359257a9e26f02e5fcbe4912d35e1c",
+      "maxProjectionError": 6.842613220481297e-07
+    },
+    "benchY": {
+      "meshes": 4,
+      "faces": 66,
+      "sha256": "b7e015416c8fc705abb6e943b7ee6f655d879516bdf77b943c3ab211af03dcb0",
+      "maxProjectionError": 6.842613220481297e-07
+    },
+    "fountain": {
+      "meshes": 3,
+      "faces": 3656,
+      "sha256": "5576668044a9a15572dd8773b2978c839b4c703a71aeb5c0c216360aafb38557",
+      "maxProjectionError": 2.384185791015625e-06
+    },
+    "gate": {
+      "meshes": 6,
+      "faces": 1796,
+      "sha256": "04cc09044987466a15a56bdc89bee8a444442a78eceec3570a868c6f73957688",
+      "maxProjectionError": 4.887580871582031e-06
+    },
+    "beacon": {
+      "meshes": 12,
+      "faces": 17306,
+      "sha256": "e96024193cc4c53fb2c9d870f9871ada9783e868f650a32048cbcc5f95bfa759",
+      "maxProjectionError": 2.1457672119140625e-06
+    },
+    "street1": {
+      "meshes": 6,
+      "faces": 228,
+      "sha256": "a2c2ba1c76b084ef0db41cad2c32f09a16a09f18dc34d4cbe4b2bbf941b93fa8",
+      "maxProjectionError": 9.5367431640625e-07
+    },
+    "street2": {
+      "meshes": 6,
+      "faces": 228,
+      "sha256": "1594ef8fefa5486834b5aea9b560ea14a6d458835f66f8bee3779c9968ed5d8c",
+      "maxProjectionError": 9.5367431640625e-07
+    },
+    "street3": {
+      "meshes": 6,
+      "faces": 228,
+      "sha256": "9c9d2e357ba87a5fc3391f803e77a620acffedb27e6eddd5bb905876e7540fea",
+      "maxProjectionError": 9.5367431640625e-07
+    },
+    "street4": {
+      "meshes": 6,
+      "faces": 228,
+      "sha256": "36f1c13dc20373aa078b2d5f7a1977a94ae1ef8ec7a8e3a5d0e2d309d4384e22",
+      "maxProjectionError": 9.5367431640625e-07
+    },
+    "street5": {
+      "meshes": 6,
+      "faces": 228,
+      "sha256": "e3ae8e7b648d9d28f2e016d1cc36f02cf93edf77119a6d577ffb41d0e5520482",
+      "maxProjectionError": 9.5367431640625e-07
+    },
+    "node1": {
+      "meshes": 4,
+      "faces": 78,
+      "sha256": "b35d45c0ad71f7dfb451f9fc9f95bff0055ac09ddafcf3b79e33ef9f6616036f",
+      "maxProjectionError": 2.86102294921875e-06
+    },
+    "node2": {
+      "meshes": 4,
+      "faces": 78,
+      "sha256": "15e615fc39312e077d79b9e0c2e9a0f0952a029e4144d8965f6cf75fdf9e022d",
+      "maxProjectionError": 2.86102294921875e-06
+    },
+    "node3": {
+      "meshes": 3,
+      "faces": 468,
+      "sha256": "0779e7a44b0bde266344cbef33f5c3c16f692a944a337ac96868e64e35920f8b",
+      "maxProjectionError": 2.86102294921875e-06
+    },
+    "node4": {
+      "meshes": 4,
+      "faces": 78,
+      "sha256": "2aa17d998f8425368267ba7dbd1aff9188d5729b348a2619c6bb3aa394a968af",
+      "maxProjectionError": 2.86102294921875e-06
+    },
+    "node5": {
+      "meshes": 4,
+      "faces": 126,
+      "sha256": "14ef7f419bf2eabff198d3b64460e29945798ae09c30c9993370c0ce3f85a89e",
+      "maxProjectionError": 2.86102294921875e-06
+    },
+    "node6": {
+      "meshes": 3,
+      "faces": 468,
+      "sha256": "afdb233697c7685980f9d0bd5ea45a57d9efcc54f341795c5a03a371e33afce4",
+      "maxProjectionError": 2.86102294921875e-06
+    },
+    "node7": {
+      "meshes": 8,
+      "faces": 810,
+      "sha256": "28e16503c0b0ef5bd025beba1e621d2d0bed0359cc22b5953349b846e005d520",
+      "maxProjectionError": 2.86102294921875e-06
+    },
+    "node8": {
+      "meshes": 4,
+      "faces": 78,
+      "sha256": "491cacc7266db7385ddbee9dd2909ea7dfdd53d4a7246f1c9bc24ef6cd3372be",
+      "maxProjectionError": 2.86102294921875e-06
+    },
+    "node9": {
+      "meshes": 3,
+      "faces": 468,
+      "sha256": "d0c1b90061135927d4db97aefe7e13d07a7a4d7de2dd88f2ad876a60961c67f5",
+      "maxProjectionError": 2.86102294921875e-06
+    },
+    "node10": {
+      "meshes": 4,
+      "faces": 126,
+      "sha256": "df735afbce594d8525a602cdbc87e643fefed3212e7c6111b0285f1152a722a5",
+      "maxProjectionError": 2.86102294921875e-06
+    },
+    "node11": {
+      "meshes": 8,
+      "faces": 810,
+      "sha256": "858d82d25c58410107a4c38a34a32c67388f2b98e0d27143efdfd1dc6ffb77af",
+      "maxProjectionError": 2.86102294921875e-06
+    },
+    "node12": {
+      "meshes": 3,
+      "faces": 468,
+      "sha256": "0a230eaf1bfed77ad0c7d4f4faff2487e55ed472b9dd9f81740c82d3360f6501",
+      "maxProjectionError": 2.86102294921875e-06
+    },
+    "node13": {
+      "meshes": 8,
+      "faces": 810,
+      "sha256": "8598a3371bc6681b06c255136fa6e265d0abce4ec1e1950684217dbf5918a27c",
+      "maxProjectionError": 2.86102294921875e-06
+    },
+    "node14": {
+      "meshes": 8,
+      "faces": 810,
+      "sha256": "e8ec581bcabb526ed2e4a21b400de73c23063a3675dcdcc24c819829acb6a138",
+      "maxProjectionError": 2.86102294921875e-06
+    },
+    "path0": {
+      "meshes": 1,
+      "faces": 96,
+      "sha256": "2737f4c73cb30a61b73ef5e41b260cff2f4d0a6c2c3154e94048b1e0a71dd50d",
+      "maxProjectionError": 1.0108947754439157e-06
+    },
+    "path1": {
+      "meshes": 1,
+      "faces": 96,
+      "sha256": "df6521f3ae4a48def6a03e586dc899dfa0076d0a5bc2885f71dfaf694ec1e2ac",
+      "maxProjectionError": 1.0108947754439157e-06
+    },
+    "path2": {
+      "meshes": 1,
+      "faces": 96,
+      "sha256": "cd5ed62aa67beae2db41ac404d0b370a6b960389359f78f22e0a3351055a3570",
+      "maxProjectionError": 1.0108947754439157e-06
+    },
+    "bay0": {
+      "meshes": 3,
+      "faces": 108,
+      "sha256": "c05933568832c5a3241c7032021c72d8b49b68587a2895584718eda6ecb10edb",
+      "maxProjectionError": 7.724761963423532e-07
+    },
+    "bay1": {
+      "meshes": 3,
+      "faces": 108,
+      "sha256": "6c1d139fc69077adbe76e6b49c31a8e76f44f602fe2394b268cbd1f69c4aba6a",
+      "maxProjectionError": 7.724761963423532e-07
+    },
+    "bay2": {
+      "meshes": 3,
+      "faces": 108,
+      "sha256": "17e2cd5fcfde34c127946a4ec0f540578e0283aefae4d87b27f59f03a701e2b4",
+      "maxProjectionError": 7.724761963423532e-07
+    },
+    "bay3": {
+      "meshes": 3,
+      "faces": 108,
+      "sha256": "64d8a0b1258a3f3d6b87b642a89077f89327e1d6de28795198d17eaa26a1402c",
+      "maxProjectionError": 7.724761963423532e-07
+    },
+    "short0": {
+      "meshes": 3,
+      "faces": 102,
+      "sha256": "411466d6e8357076e14f4dfe6af4e192161609bb880d81d375bab86187b63b71",
+      "maxProjectionError": 3.564357757834813e-07
+    },
+    "short1": {
+      "meshes": 3,
+      "faces": 102,
+      "sha256": "0e232b089e3f6075e265b399acbfb3055ed5e55c04742713bc50387018662fbc",
+      "maxProjectionError": 3.564357757834813e-07
+    },
+    "approach0": {
+      "meshes": 3,
+      "faces": 174,
+      "sha256": "e6773bad692b6dadb10d6a12e4999a61337237f62b6a631ce0040a3d9cda8f3c",
+      "maxProjectionError": 9.5367431640625e-07
+    },
+    "approach1": {
+      "meshes": 3,
+      "faces": 174,
+      "sha256": "54ac6ad1b1f25be78b2a46b93efdc1c9793d96e0c519dba8d81864215c401a74",
+      "maxProjectionError": 9.5367431640625e-07
+    }
+  },
+  "sheets": {
+    "meadow": {
+      "size": [
+        3072,
+        1155
+      ],
+      "bytes": 626058,
+      "sha256": "ab737ee5bec5262bcc4b739cf11835615354dfa86137563ea5614fb0b7b50991"
+    },
+    "fleet": {
+      "size": [
+        2816,
+        1440
+      ],
+      "bytes": 1001184,
+      "sha256": "d26700860f27ed5351e2748e425020f2ac49ebd7c6c13cf86e9ebaaa2036e84c"
+    },
+    "saloon": {
+      "size": [
+        1408,
+        720
+      ],
+      "bytes": 134084,
+      "sha256": "4303211c90bba52d7efeaa2c68f54caa69cbd4086b6cc3b8305f153f5c861a3e"
+    },
+    "detailY": {
+      "size": [
+        3520,
+        2304
+      ],
+      "bytes": 1047634,
+      "sha256": "9d0f4493286cc2675e8d22133c7af9eaa33505515f5073f81800b0c14dfc5e46"
+    },
+    "detailE": {
+      "size": [
+        3520,
+        2304
+      ],
+      "bytes": 1432076,
+      "sha256": "e34d8e2ca44776c63224859ae9707bab142b1cc7b292b9a2f7273f79df47c183"
+    }
+  },
+  "frames": 375
+}

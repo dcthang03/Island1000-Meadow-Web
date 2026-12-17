@@ -4,11 +4,15 @@ const phases = ['Sáng', 'Chiều', 'Tối', 'Rạng sáng'];
 const categories = {
   'Nhà 2×2': houseModels[2],
   'Nhà 4×4': houseModels[4],
+  'Đèn nhà': [...houseModels[2], ...houseModels[4]].filter(item => item.lights)
+    .map(item => ({ name: item.name + ' · Đèn', file: item.lights, lights: true })),
   'Công trình': landmarks.flatMap(item => [
     { name: item.name, file: item.day },
     { name: item.name + ' · Đèn', file: item.lights, lights: true }
   ]),
-  'Thương cảng': wharfFiles.map((file, i) => ({ name: harborLabels[i], file, lights: i === 1 })),
+  'Thương cảng': [...wharfFiles, ...shipLightFiles].map((file, i) => ({
+    name: i < 5 ? harborLabels[i] : harborLabels[i - 3] + ' · Đèn', file, lights: i === 1 || i >= 5
+  })),
   'Bản đồ': [
     { name: 'Địa hình', file: terrainFile },
     { name: 'Nhà trên bản đồ', file: houseAtlas },
@@ -18,6 +22,7 @@ const categories = {
   'Nhạc': playlist.map(item => ({ ...item, name: item.title, music: true }))
 };
 const grid = document.querySelector('#grid');
+if (!categories['Đèn nhà'].length) delete categories['Đèn nhà'];
 const search = document.querySelector('input');
 const nav = document.querySelector('nav');
 const notice = document.querySelector('#status');

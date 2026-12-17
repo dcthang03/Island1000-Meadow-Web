@@ -49,7 +49,7 @@ const landmarks = [
   {
     name: "Nhà thi đấu Vành Nguyệt",
     field: "Vận động cơ thể",
-    detail: "Năm vòng tròn đan nhau trên lối vào. Mái vòm vượt nhịp lớn che trọn sân thi đấu trong nhà, dành cho bóng rổ, cầu lông và bóng chuyền.",
+    detail: "Vầng trăng và quả bóng đánh dấu lối vào. Mái vòm vượt nhịp lớn che trọn sân thi đấu trong nhà, dành cho bóng rổ, cầu lông và bóng chuyền.",
     day: "assets/models/landmarks/day/05-nha-thi-dau.webp",
     lights: "assets/models/landmarks/lights/05-nha-thi-dau.webp",
     placement: [-126, 378, 1.66, 167, 133, 1],

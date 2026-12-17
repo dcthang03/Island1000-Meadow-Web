@@ -9,6 +9,32 @@ function plan(n, m) {
     c = document.createElement('canvas').getContext('2d')
     collect = {blocks: [], pools: [], trees: [], porches: [], n, m, d: n * 27 - 2}
     fallbackModel(0, 0, n, m)
+    // Giữ nguyên kích thước khối và vách ngăn. Căn cửa mặt tiền theo sân mới.
+    if (useBlenderHouses) {
+      const [main, left, right] = collect.blocks
+      const family = Math.floor(m / designsPerStyle[n]), type = m % designsPerStyle[n]
+      for (const b of collect.blocks) {
+        b.col = ['#f4d5a0', '#fff8e9', '#aaa192', '#eca698', '#fffaf1'][family]
+        b.roof = ['#b75432', '#45708a', '#3f6257', '#923e39', '#374658'][family]
+      }
+      if (n === 2) {
+        if (m < 3) main.col = ['#f4d5a0', '#dc9f76', '#ad523a'][m]
+        if (m === 0) main.front = [5.6, 12.6, 20.6]
+        if ([4, 7, 8].includes(type)) left.doorBay = -1
+        if ([6, 9].includes(type)) main.doorBay = -1
+      } else if (type === 0 || type === 1) {
+        main.doorBay = 6
+        if (m === 0) Object.assign(left, {col: '#f5e3bc', g: true, roof: '#b75432'})
+      } else if (type === 3) {
+        main.front = [27, 37, 47]
+        main.doorBay = 1
+        left.doorBay = right.doorBay = -1
+        if (m === 3) for (const b of collect.blocks) {
+          b.col = '#f5e3bc'
+          b.roof = '#455e70'
+        }
+      }
+    }
     collect.count = Math.max(...collect.blocks.map(b => b.k))
     plans.set(id, collect);
     collect = null;
@@ -30,14 +56,14 @@ function lowerFloors(x, y, b, count) {
     const z = i * storey
     box(x, y, b.w, b.h, storey, col, z, '#e9d7bb')
     for (let side of [0, 1]) {
-      const length = side ? b.h : b.w, positions = facadeBays(length)
+      const length = side ? b.h : b.w, positions = !side && b.front || facadeBays(length)
       function trim(p, width, r, h, color, depth = .45) {
         if (side) box(a, y + p, depth, width, h, color, z + r)
         else box(x + p, v, width, depth, h, color, z + r)
       }
       trim(0, length, 0, .95, '#ad9072')
       for (let k = 0; k < positions.length; k++) {
-        const u = positions[k], door = !i && !side && !k
+        const u = positions[k], door = !i && !side && k === (b.doorBay ?? 0)
         trim(u, 5, door ? 0 : 3, door ? 10 : 7, door ? '#714a34' : side ? '#385366' : '#527482')
         if (!door) {
           trim(u + 2.2, .38, 3, 7, '#decfb1', .6)
@@ -116,12 +142,12 @@ function inside(x, y, n, m, floor) {
             wall(...point(a), len, vertical);
             continue
           }
-          const bays = facadeBays(size)
+          const bays = !vertical && floor === 1 && b.front || facadeBays(size)
           const positions = shared ? [a + (len - width) / 2] : b.loft ? [] : bays
           let pos = a
           for (const q of positions) {
             if (q < a || q + width > a + len) continue
-            const door = shared || (!vertical && floor === 1 && q === bays[0])
+            const door = shared || (!vertical && floor === 1 && q === bays[b.doorBay ?? 0])
             wall(...point(pos), q - pos, vertical)
             frame(...point(q), width, vertical, !door, !shared)
             pos = q + width

@@ -1,0 +1,1071 @@
+00-quoc-hoi Modeling 
+Traceback (most recent call last):
+  File "D:\Island1000-Meadow-Web\blender\scripts\worker.py", line 161, in <module>
+    if rebuild: model(a,path)
+                ~~~~~^^^^^^^^
+  File "D:\Island1000-Meadow-Web\blender\scripts\worker.py", line 45, in model
+    from components.civic import design
+  File "D:\Island1000-Meadow-Web\blender\components\civic\__init__.py", line 3, in <module>
+    from .base import plaza
+  File "D:\Island1000-Meadow-Web\blender\components\civic\base.py", line 2, in <module>
+    from components.architecture.details import (local,group,box,profile,rod,cyl,oval,mesh,chain,angled,
+        column,window,arch,door,stairs,lantern,railing,balcony,balustrade,dome,crest,ring,post,pediment)
+ModuleNotFoundError: No module named 'components.architecture.details'; 'components.architecture' is not a package
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+00-quoc-hoi Failed No module named 'components.architecture.details'; 'components.architecture' is not a package
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
+00-quoc-hoi Modeling 
+Traceback (most recent call last):
+  File "D:\Island1000-Meadow-Web\blender\scripts\worker.py", line 161, in <module>
+    if rebuild: model(a,path)
+                ~~~~~^^^^^^^^
+  File "D:\Island1000-Meadow-Web\blender\scripts\worker.py", line 45, in model
+    from components.civic import design
+  File "D:\Island1000-Meadow-Web\blender\components\civic\__init__.py", line 3, in <module>
+    from .base import plaza
+  File "D:\Island1000-Meadow-Web\blender\components\civic\base.py", line 2, in <module>
+    from components.architecture.details import (local,group,box,profile,rod,cyl,oval,mesh,chain,angled,
+        column,window,arch,door,stairs,lantern,railing,balcony,balustrade,dome,crest,ring,post,pediment)
+ModuleNotFoundError: No module named 'components.architecture.details'; 'components.architecture' is not a package
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+00-quoc-hoi Failed No module named 'components.architecture.details'; 'components.architecture' is not a package
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
+00-quoc-hoi Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "00-quoc-hoi.blend"
+00-quoc-hoi Modeled 
+00-quoc-hoi Rendering 
+00:02.594  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:09.359  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\00-quoc-hoi.png'
+00:10.563  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\00-quoc-hoi.png'
+00-quoc-hoi Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
+01-thu-vien Modeling 
+Traceback (most recent call last):
+  File "D:\Island1000-Meadow-Web\blender\scripts\worker.py", line 161, in <module>
+    if rebuild: model(a,path)
+                ~~~~~^^^^^^^^
+  File "D:\Island1000-Meadow-Web\blender\scripts\worker.py", line 50, in model
+    design(a)
+    ~~~~~~^^^
+  File "D:\Island1000-Meadow-Web\blender\components\civic\__init__.py", line 15, in design
+    entries[a['index']-1]()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Island1000-Meadow-Web\blender\components\civic\landmarks.py", line 29, in library
+    profile('Vellum',[(x*.94,z*.91+.34) for x,z in pts][::s],.75,.47,.06)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Island1000-Meadow-Web\blender\components\meshkit.py", line 95, in profile
+    solid(name, mat, [(x,y+depth/2,z) for x,z in pts],
+                                                 ^^^
+TypeError: 'float' object is not iterable
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+01-thu-vien Failed 'float' object is not iterable
+02-dai-thien-van Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "02-dai-thien-van.blend"
+02-dai-thien-van Modeled 
+02-dai-thien-van Rendering 
+00:02.797  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:05.718  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\02-dai-thien-van.png'
+00:06.437  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\02-dai-thien-van.png'
+02-dai-thien-van Rendered 
+03-bao-tang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "03-bao-tang.blend"
+03-bao-tang Modeled 
+03-bao-tang Rendering 
+Cycles OPTIX
+00:09.609  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\03-bao-tang.png'
+00:10.140  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\03-bao-tang.png'
+03-bao-tang Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+01-thu-vien Modeling 
+Traceback (most recent call last):
+  File "D:\Island1000-Meadow-Web\blender\scripts\worker.py", line 161, in <module>
+    if rebuild: model(a,path)
+                ~~~~~^^^^^^^^
+  File "D:\Island1000-Meadow-Web\blender\scripts\worker.py", line 50, in model
+    design(a)
+    ~~~~~~^^^
+  File "D:\Island1000-Meadow-Web\blender\components\civic\__init__.py", line 15, in design
+    entries[a['index']-1]()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Island1000-Meadow-Web\blender\components\civic\landmarks.py", line 29, in library
+    profile('Vellum',[(x*.94,z*.91+.34) for x,z in pts][::s],.75,.47,.06)
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Island1000-Meadow-Web\blender\components\meshkit.py", line 95, in profile
+    solid(name, mat, [(x,y+depth/2,z) for x,z in pts],
+                                                 ^^^
+TypeError: 'float' object is not iterable
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+01-thu-vien Failed 'float' object is not iterable
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
+04-nhac-vien Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "04-nhac-vien.blend"
+04-nhac-vien Modeled 
+04-nhac-vien Rendering 
+00:02.296  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:05.109  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\04-nhac-vien.png'
+00:05.734  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\04-nhac-vien.png'
+04-nhac-vien Rendered 
+05-nha-thi-dau Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "05-nha-thi-dau.blend"
+05-nha-thi-dau Modeled 
+05-nha-thi-dau Rendering 
+Cycles OPTIX
+00:08.812  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\05-nha-thi-dau.png'
+00:09.312  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\05-nha-thi-dau.png'
+05-nha-thi-dau Rendered 
+06-quang-truong Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "06-quang-truong.blend"
+06-quang-truong Modeled 
+06-quang-truong Rendering 
+Cycles OPTIX
+00:12.468  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\06-quang-truong.png'
+00:12.968  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\06-quang-truong.png'
+06-quang-truong Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
+07-thien-vien Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "07-thien-vien.blend"
+07-thien-vien Modeled 
+07-thien-vien Rendering 
+00:02.234  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:05.015  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\07-thien-vien.png'
+00:05.578  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\07-thien-vien.png'
+07-thien-vien Rendered 
+08-vuon-thuc-vat Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "08-vuon-thuc-vat.blend"
+08-vuon-thuc-vat Modeled 
+08-vuon-thuc-vat Rendering 
+Cycles OPTIX
+00:08.969  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\08-vuon-thuc-vat.png'
+00:09.437  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\08-vuon-thuc-vat.png'
+08-vuon-thuc-vat Rendered 
+09-den-thien-cau Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "09-den-thien-cau.blend"
+09-den-thien-cau Modeled 
+09-den-thien-cau Rendering 
+Cycles OPTIX
+00:12.578  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\09-den-thien-cau.png'
+00:13.047  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\09-den-thien-cau.png'
+09-den-thien-cau Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
+01-thu-vien Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "01-thu-vien.blend"
+01-thu-vien Modeled 
+01-thu-vien Rendering 
+00:02.515  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:05.219  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\01-thu-vien.png'
+00:05.797  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\01-thu-vien.png'
+01-thu-vien Rendered 
+02-dai-thien-van Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "02-dai-thien-van.blend"
+02-dai-thien-van Modeled 
+02-dai-thien-van Rendering 
+Cycles OPTIX
+00:08.875  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\02-dai-thien-van.png'
+00:09.484  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\02-dai-thien-van.png'
+02-dai-thien-van Rendered 
+03-bao-tang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "03-bao-tang.blend"
+03-bao-tang Modeled 
+03-bao-tang Rendering 
+Cycles OPTIX
+00:12.390  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\03-bao-tang.png'
+00:12.828  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\03-bao-tang.png'
+03-bao-tang Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
+04-nhac-vien Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "04-nhac-vien.blend"
+04-nhac-vien Modeled 
+04-nhac-vien Rendering 
+00:02.344  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:05.141  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\04-nhac-vien.png'
+00:05.813  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\04-nhac-vien.png'
+04-nhac-vien Rendered 
+05-nha-thi-dau Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "05-nha-thi-dau.blend"
+05-nha-thi-dau Modeled 
+05-nha-thi-dau Rendering 
+Cycles OPTIX
+00:08.891  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\05-nha-thi-dau.png'
+00:09.344  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\05-nha-thi-dau.png'
+05-nha-thi-dau Rendered 
+06-quang-truong Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "06-quang-truong.blend"
+06-quang-truong Modeled 
+06-quang-truong Rendering 
+Cycles OPTIX
+00:12.500  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\06-quang-truong.png'
+00:13.000  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\06-quang-truong.png'
+06-quang-truong Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+07-thien-vien Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "07-thien-vien.blend"
+07-thien-vien Modeled 
+07-thien-vien Rendering 
+00:02.297  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:04.954  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\07-thien-vien.png'
+00:05.485  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\07-thien-vien.png'
+07-thien-vien Rendered 
+08-vuon-thuc-vat Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "08-vuon-thuc-vat.blend"
+08-vuon-thuc-vat Modeled 
+08-vuon-thuc-vat Rendering 
+Cycles OPTIX
+00:08.922  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\08-vuon-thuc-vat.png'
+00:09.391  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\08-vuon-thuc-vat.png'
+08-vuon-thuc-vat Rendered 
+09-den-thien-cau Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "09-den-thien-cau.blend"
+09-den-thien-cau Modeled 
+09-den-thien-cau Rendering 
+Cycles OPTIX
+00:12.516  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\09-den-thien-cau.png'
+00:12.969  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\09-den-thien-cau.png'
+09-den-thien-cau Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
+quay Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "quay.blend"
+quay Modeled 
+quay Rendering 
+00:02.906  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:11.062  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\quay.png'
+00:12.250  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\quay.png'
+quay Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
+steamship Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "steamship.blend"
+steamship Modeled 
+steamship Rendering 
+00:01.969  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:03.469  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:04.797  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:06.109  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:07.484  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:08.859  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:10.203  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:11.547  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:12.906  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:14.344  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:15.719  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:17.078  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:18.406  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:19.781  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:21.109  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:22.437  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:23.734  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:25.094  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:26.406  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:27.734  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:29.062  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:30.391  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:31.703  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:33.031  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:34.328  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:35.625  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:36.953  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:38.266  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:39.578  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:40.875  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:42.187  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:43.516  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:44.828  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:46.109  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:47.422  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:48.719  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:50.016  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:51.312  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:52.641  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:53.922  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:55.219  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:56.516  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:57.812  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+00:59.141  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:00.484  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:01.797  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:03.109  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:04.453  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:05.781  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:07.109  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:08.469  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:08.812  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:09.141  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:09.469  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:09.797  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:10.125  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:10.469  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:10.797  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:11.125  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:11.453  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:11.781  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:12.125  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:12.469  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:12.797  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:13.125  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:13.453  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:13.797  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:14.125  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:14.453  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:14.781  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:15.109  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:15.453  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:15.797  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:16.125  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:16.500  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:16.828  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:17.141  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:17.484  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:17.812  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:18.141  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:18.484  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:18.812  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:19.141  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:19.469  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:19.812  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:20.125  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:20.469  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:20.797  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:21.125  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:21.453  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:21.797  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:22.125  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:22.453  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:22.781  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:23.109  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:23.453  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:23.797  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:24.125  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+01:24.469  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\steamship.png'
+steamship Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
+04-nha-hien-nang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "04-nha-hien-nang.blend"
+04-nha-hien-nang Modeled 
+04-nha-hien-nang Rendering 
+00:02.156  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:05.984  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\04-nha-hien-nang.png'
+00:06.640  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\04-nha-hien-nang.png'
+04-nha-hien-nang Rendered 
+05-nha-lech-tang-nang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "05-nha-lech-tang-nang.blend"
+05-nha-lech-tang-nang Modeled 
+05-nha-lech-tang-nang Rendering 
+Cycles OPTIX
+00:11.172  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\05-nha-lech-tang-nang.png'
+00:11.812  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\05-nha-lech-tang-nang.png'
+05-nha-lech-tang-nang Rendered 
+06-nha-mai-doi-nang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "06-nha-mai-doi-nang.blend"
+06-nha-mai-doi-nang Modeled 
+06-nha-mai-doi-nang Rendering 
+Cycles OPTIX
+00:16.156  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\06-nha-mai-doi-nang.png'
+00:16.781  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\06-nha-mai-doi-nang.png'
+06-nha-mai-doi-nang Rendered 
+07-nha-san-trong-nang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "07-nha-san-trong-nang.blend"
+07-nha-san-trong-nang Modeled 
+07-nha-san-trong-nang Rendering 
+Cycles OPTIX
+00:21.109  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\07-nha-san-trong-nang.png'
+00:21.719  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\07-nha-san-trong-nang.png'
+07-nha-san-trong-nang Rendered 
+08-nha-san-thuong-nang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "08-nha-san-thuong-nang.blend"
+08-nha-san-thuong-nang Modeled 
+08-nha-san-thuong-nang Rendering 
+Cycles OPTIX
+00:26.015  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\08-nha-san-thuong-nang.png'
+00:26.625  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\08-nha-san-thuong-nang.png'
+08-nha-san-thuong-nang Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
+09-nha-goc-nang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "09-nha-goc-nang.blend"
+09-nha-goc-nang Modeled 
+09-nha-goc-nang Rendering 
+00:02.172  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:06.172  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\09-nha-goc-nang.png'
+00:06.890  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\09-nha-goc-nang.png'
+09-nha-goc-nang Rendered 
+10-nha-ho-boi-nang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "10-nha-ho-boi-nang.blend"
+10-nha-ho-boi-nang Modeled 
+10-nha-ho-boi-nang Rendering 
+Cycles OPTIX
+00:11.250  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\10-nha-ho-boi-nang.png'
+00:11.859  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\10-nha-ho-boi-nang.png'
+10-nha-ho-boi-nang Rendered 
+11-nha-vuon-bien Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "11-nha-vuon-bien.blend"
+11-nha-vuon-bien Modeled 
+11-nha-vuon-bien Rendering 
+Cycles OPTIX
+00:16.281  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\11-nha-vuon-bien.png'
+00:16.875  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\11-nha-vuon-bien.png'
+11-nha-vuon-bien Rendered 
+12-nha-pho-bien Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "12-nha-pho-bien.blend"
+12-nha-pho-bien Modeled 
+12-nha-pho-bien Rendering 
+Cycles OPTIX
+00:21.297  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\12-nha-pho-bien.png'
+00:21.922  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\12-nha-pho-bien.png'
+12-nha-pho-bien Rendered 
+13-nha-gach-bien Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "13-nha-gach-bien.blend"
+13-nha-gach-bien Modeled 
+13-nha-gach-bien Rendering 
+Cycles OPTIX
+00:27.328  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\13-nha-gach-bien.png'
+00:28.375  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\13-nha-gach-bien.png'
+13-nha-gach-bien Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+14-nha-hien-bien Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "14-nha-hien-bien.blend"
+14-nha-hien-bien Modeled 
+14-nha-hien-bien Rendering 
+00:02.110  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:06.016  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\14-nha-hien-bien.png'
+00:06.688  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\14-nha-hien-bien.png'
+14-nha-hien-bien Rendered 
+15-nha-lech-tang-bien Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "15-nha-lech-tang-bien.blend"
+15-nha-lech-tang-bien Modeled 
+15-nha-lech-tang-bien Rendering 
+Cycles OPTIX
+00:11.110  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\15-nha-lech-tang-bien.png'
+00:11.766  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\15-nha-lech-tang-bien.png'
+15-nha-lech-tang-bien Rendered 
+16-nha-mai-doi-bien Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "16-nha-mai-doi-bien.blend"
+16-nha-mai-doi-bien Modeled 
+16-nha-mai-doi-bien Rendering 
+Cycles OPTIX
+00:16.297  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\16-nha-mai-doi-bien.png'
+00:16.907  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\16-nha-mai-doi-bien.png'
+16-nha-mai-doi-bien Rendered 
+17-nha-san-trong-bien Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "17-nha-san-trong-bien.blend"
+17-nha-san-trong-bien Modeled 
+17-nha-san-trong-bien Rendering 
+Cycles OPTIX
+00:21.360  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\17-nha-san-trong-bien.png'
+00:22.063  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\17-nha-san-trong-bien.png'
+17-nha-san-trong-bien Rendered 
+18-nha-san-thuong-bien Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "18-nha-san-thuong-bien.blend"
+18-nha-san-thuong-bien Modeled 
+18-nha-san-thuong-bien Rendering 
+Cycles OPTIX
+00:26.641  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\18-nha-san-thuong-bien.png'
+00:27.282  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\18-nha-san-thuong-bien.png'
+18-nha-san-thuong-bien Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
+19-nha-goc-bien Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "19-nha-goc-bien.blend"
+19-nha-goc-bien Modeled 
+19-nha-goc-bien Rendering 
+00:02.078  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:06.062  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\19-nha-goc-bien.png'
+00:06.765  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\19-nha-goc-bien.png'
+19-nha-goc-bien Rendered 
+20-nha-ho-boi-bien Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "20-nha-ho-boi-bien.blend"
+20-nha-ho-boi-bien Modeled 
+20-nha-ho-boi-bien Rendering 
+Cycles OPTIX
+00:11.172  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\20-nha-ho-boi-bien.png'
+00:11.797  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\20-nha-ho-boi-bien.png'
+20-nha-ho-boi-bien Rendered 
+21-nha-vuon-thong Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "21-nha-vuon-thong.blend"
+21-nha-vuon-thong Modeled 
+21-nha-vuon-thong Rendering 
+Cycles OPTIX
+00:16.015  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\21-nha-vuon-thong.png'
+00:16.594  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\21-nha-vuon-thong.png'
+21-nha-vuon-thong Rendered 
+22-nha-pho-thong Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "22-nha-pho-thong.blend"
+22-nha-pho-thong Modeled 
+22-nha-pho-thong Rendering 
+Cycles OPTIX
+00:21.078  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\22-nha-pho-thong.png'
+00:21.765  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\22-nha-pho-thong.png'
+22-nha-pho-thong Rendered 
+23-nha-gach-thong Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "23-nha-gach-thong.blend"
+23-nha-gach-thong Modeled 
+23-nha-gach-thong Rendering 
+Cycles OPTIX
+00:26.656  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\23-nha-gach-thong.png'
+00:27.547  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\23-nha-gach-thong.png'
+23-nha-gach-thong Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+24-nha-hien-thong Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "24-nha-hien-thong.blend"
+24-nha-hien-thong Modeled 
+24-nha-hien-thong Rendering 
+00:01.953  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:05.781  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\24-nha-hien-thong.png'
+00:06.391  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\24-nha-hien-thong.png'
+24-nha-hien-thong Rendered 
+25-nha-lech-tang-thong Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "25-nha-lech-tang-thong.blend"
+25-nha-lech-tang-thong Modeled 
+25-nha-lech-tang-thong Rendering 
+Cycles OPTIX
+00:10.563  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\25-nha-lech-tang-thong.png'
+00:11.188  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\25-nha-lech-tang-thong.png'
+25-nha-lech-tang-thong Rendered 
+26-nha-mai-doi-thong Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "26-nha-mai-doi-thong.blend"
+26-nha-mai-doi-thong Modeled 
+26-nha-mai-doi-thong Rendering 
+Cycles OPTIX
+00:15.375  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\26-nha-mai-doi-thong.png'
+00:15.953  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\26-nha-mai-doi-thong.png'
+26-nha-mai-doi-thong Rendered 
+27-nha-san-trong-thong Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "27-nha-san-trong-thong.blend"
+27-nha-san-trong-thong Modeled 
+27-nha-san-trong-thong Rendering 
+Cycles OPTIX
+00:20.235  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\27-nha-san-trong-thong.png'
+00:20.828  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\27-nha-san-trong-thong.png'
+27-nha-san-trong-thong Rendered 
+28-nha-san-thuong-thong Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "28-nha-san-thuong-thong.blend"
+28-nha-san-thuong-thong Modeled 
+28-nha-san-thuong-thong Rendering 
+Cycles OPTIX
+00:25.141  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\28-nha-san-thuong-thong.png'
+00:25.735  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\28-nha-san-thuong-thong.png'
+28-nha-san-thuong-thong Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+29-nha-goc-thong Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "29-nha-goc-thong.blend"
+29-nha-goc-thong Modeled 
+29-nha-goc-thong Rendering 
+00:02.031  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:05.969  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\29-nha-goc-thong.png'
+00:06.656  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\29-nha-goc-thong.png'
+29-nha-goc-thong Rendered 
+30-nha-ho-boi-thong Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "30-nha-ho-boi-thong.blend"
+30-nha-ho-boi-thong Modeled 
+30-nha-ho-boi-thong Rendering 
+Cycles OPTIX
+00:10.844  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\30-nha-ho-boi-thong.png'
+00:11.453  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\30-nha-ho-boi-thong.png'
+30-nha-ho-boi-thong Rendered 
+31-nha-vuon-dao Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "31-nha-vuon-dao.blend"
+31-nha-vuon-dao Modeled 
+31-nha-vuon-dao Rendering 
+Cycles OPTIX
+00:15.922  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\31-nha-vuon-dao.png'
+00:16.563  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\31-nha-vuon-dao.png'
+31-nha-vuon-dao Rendered 
+32-nha-pho-dao Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "32-nha-pho-dao.blend"
+32-nha-pho-dao Modeled 
+32-nha-pho-dao Rendering 
+Cycles OPTIX
+00:21.000  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\32-nha-pho-dao.png'
+00:21.625  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\32-nha-pho-dao.png'
+32-nha-pho-dao Rendered 
+33-nha-gach-dao Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "33-nha-gach-dao.blend"
+33-nha-gach-dao Modeled 
+33-nha-gach-dao Rendering 
+Cycles OPTIX
+00:27.188  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\33-nha-gach-dao.png'
+00:28.203  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\33-nha-gach-dao.png'
+33-nha-gach-dao Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+34-nha-hien-dao Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "34-nha-hien-dao.blend"
+34-nha-hien-dao Modeled 
+34-nha-hien-dao Rendering 
+00:02.078  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:05.984  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\34-nha-hien-dao.png'
+00:06.656  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\34-nha-hien-dao.png'
+34-nha-hien-dao Rendered 
+35-nha-lech-tang-dao Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "35-nha-lech-tang-dao.blend"
+35-nha-lech-tang-dao Modeled 
+35-nha-lech-tang-dao Rendering 
+Cycles OPTIX
+00:11.328  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\35-nha-lech-tang-dao.png'
+00:11.984  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\35-nha-lech-tang-dao.png'
+35-nha-lech-tang-dao Rendered 
+36-nha-mai-doi-dao Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "36-nha-mai-doi-dao.blend"
+36-nha-mai-doi-dao Modeled 
+36-nha-mai-doi-dao Rendering 
+Cycles OPTIX
+00:16.563  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\36-nha-mai-doi-dao.png'
+00:17.234  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\36-nha-mai-doi-dao.png'
+36-nha-mai-doi-dao Rendered 
+37-nha-san-trong-dao Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "37-nha-san-trong-dao.blend"
+37-nha-san-trong-dao Modeled 
+37-nha-san-trong-dao Rendering 
+Cycles OPTIX
+00:21.656  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\37-nha-san-trong-dao.png'
+00:22.297  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\37-nha-san-trong-dao.png'
+37-nha-san-trong-dao Rendered 
+38-nha-san-thuong-dao Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "38-nha-san-thuong-dao.blend"
+38-nha-san-thuong-dao Modeled 
+38-nha-san-thuong-dao Rendering 
+Cycles OPTIX
+00:26.578  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\38-nha-san-thuong-dao.png'
+00:27.188  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\38-nha-san-thuong-dao.png'
+38-nha-san-thuong-dao Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
+39-nha-goc-dao Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "39-nha-goc-dao.blend"
+39-nha-goc-dao Modeled 
+39-nha-goc-dao Rendering 
+00:02.172  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:06.437  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\39-nha-goc-dao.png'
+00:07.141  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\39-nha-goc-dao.png'
+39-nha-goc-dao Rendered 
+40-nha-ho-boi-dao Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "40-nha-ho-boi-dao.blend"
+40-nha-ho-boi-dao Modeled 
+40-nha-ho-boi-dao Rendering 
+Cycles OPTIX
+00:11.656  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\40-nha-ho-boi-dao.png'
+00:12.266  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\40-nha-ho-boi-dao.png'
+40-nha-ho-boi-dao Rendered 
+41-nha-vuon-trang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "41-nha-vuon-trang.blend"
+41-nha-vuon-trang Modeled 
+41-nha-vuon-trang Rendering 
+Cycles OPTIX
+00:16.516  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\41-nha-vuon-trang.png'
+00:17.094  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\41-nha-vuon-trang.png'
+41-nha-vuon-trang Rendered 
+42-nha-pho-trang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "42-nha-pho-trang.blend"
+42-nha-pho-trang Modeled 
+42-nha-pho-trang Rendering 
+Cycles OPTIX
+00:22.031  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\42-nha-pho-trang.png'
+00:22.766  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\42-nha-pho-trang.png'
+42-nha-pho-trang Rendered 
+43-nha-gach-trang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "43-nha-gach-trang.blend"
+43-nha-gach-trang Modeled 
+43-nha-gach-trang Rendering 
+Cycles OPTIX
+00:29.203  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\43-nha-gach-trang.png'
+00:30.406  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\43-nha-gach-trang.png'
+43-nha-gach-trang Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+44-nha-hien-trang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "44-nha-hien-trang.blend"
+44-nha-hien-trang Modeled 
+44-nha-hien-trang Rendering 
+00:02.203  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:06.312  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\44-nha-hien-trang.png'
+00:07.000  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\44-nha-hien-trang.png'
+44-nha-hien-trang Rendered 
+45-nha-lech-tang-trang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "45-nha-lech-tang-trang.blend"
+45-nha-lech-tang-trang Modeled 
+45-nha-lech-tang-trang Rendering 
+Cycles OPTIX
+00:12.172  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\45-nha-lech-tang-trang.png'
+00:12.937  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\45-nha-lech-tang-trang.png'
+45-nha-lech-tang-trang Rendered 
+46-nha-mai-doi-trang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "46-nha-mai-doi-trang.blend"
+46-nha-mai-doi-trang Modeled 
+46-nha-mai-doi-trang Rendering 
+Cycles OPTIX
+00:17.406  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\46-nha-mai-doi-trang.png'
+00:18.062  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\46-nha-mai-doi-trang.png'
+46-nha-mai-doi-trang Rendered 
+47-nha-san-trong-trang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "47-nha-san-trong-trang.blend"
+47-nha-san-trong-trang Modeled 
+47-nha-san-trong-trang Rendering 
+Cycles OPTIX
+00:22.359  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\47-nha-san-trong-trang.png'
+00:22.953  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\47-nha-san-trong-trang.png'
+47-nha-san-trong-trang Rendered 
+48-nha-san-thuong-trang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "48-nha-san-thuong-trang.blend"
+48-nha-san-thuong-trang Modeled 
+48-nha-san-thuong-trang Rendering 
+Cycles OPTIX
+00:27.062  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\48-nha-san-thuong-trang.png'
+00:27.641  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\48-nha-san-thuong-trang.png'
+48-nha-san-thuong-trang Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+49-nha-goc-trang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "49-nha-goc-trang.blend"
+49-nha-goc-trang Modeled 
+49-nha-goc-trang Rendering 
+00:01.922  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:05.907  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\49-nha-goc-trang.png'
+00:06.579  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\49-nha-goc-trang.png'
+49-nha-goc-trang Rendered 
+50-nha-ho-boi-trang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "50-nha-ho-boi-trang.blend"
+50-nha-ho-boi-trang Modeled 
+50-nha-ho-boi-trang Rendering 
+Cycles OPTIX
+00:10.766  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\50-nha-ho-boi-trang.png'
+00:11.407  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\50-nha-ho-boi-trang.png'
+50-nha-ho-boi-trang Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
+02-chung-cu-nang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "02-chung-cu-nang.blend"
+02-chung-cu-nang Modeled 
+02-chung-cu-nang Rendering 
+00:03.250  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:15.125  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\02-chung-cu-nang.png'
+00:16.578  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\02-chung-cu-nang.png'
+02-chung-cu-nang Rendered 
+03-nha-doi-nang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "03-nha-doi-nang.blend"
+03-nha-doi-nang Modeled 
+03-nha-doi-nang Rendering 
+Cycles OPTIX
+00:29.453  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\03-nha-doi-nang.png'
+00:30.672  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\03-nha-doi-nang.png'
+03-nha-doi-nang Rendered 
+05-khu-nha-vuon-nang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "05-khu-nha-vuon-nang.blend"
+05-khu-nha-vuon-nang Modeled 
+05-khu-nha-vuon-nang Rendering 
+Cycles OPTIX
+00:43.625  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\05-khu-nha-vuon-nang.png'
+00:44.953  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\05-khu-nha-vuon-nang.png'
+05-khu-nha-vuon-nang Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
+06-biet-thu-bien Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "06-biet-thu-bien.blend"
+06-biet-thu-bien Modeled 
+06-biet-thu-bien Rendering 
+00:02.797  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:14.407  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\06-biet-thu-bien.png'
+00:15.750  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\06-biet-thu-bien.png'
+06-biet-thu-bien Rendered 
+07-chung-cu-bien Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "07-chung-cu-bien.blend"
+07-chung-cu-bien Modeled 
+07-chung-cu-bien Rendering 
+Cycles OPTIX
+00:28.719  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\07-chung-cu-bien.png'
+00:30.000  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\07-chung-cu-bien.png'
+07-chung-cu-bien Rendered 
+08-nha-doi-bien Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "08-nha-doi-bien.blend"
+08-nha-doi-bien Modeled 
+08-nha-doi-bien Rendering 
+Cycles OPTIX
+00:42.500  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\08-nha-doi-bien.png'
+00:43.704  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\08-nha-doi-bien.png'
+08-nha-doi-bien Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+09-dinh-thu-bien Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "09-dinh-thu-bien.blend"
+09-dinh-thu-bien Modeled 
+09-dinh-thu-bien Rendering 
+00:02.844  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:14.250  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\09-dinh-thu-bien.png'
+00:15.625  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\09-dinh-thu-bien.png'
+09-dinh-thu-bien Rendered 
+10-khu-nha-vuon-bien Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "10-khu-nha-vuon-bien.blend"
+10-khu-nha-vuon-bien Modeled 
+10-khu-nha-vuon-bien Rendering 
+Cycles OPTIX
+00:27.922  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\10-khu-nha-vuon-bien.png'
+00:29.141  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\10-khu-nha-vuon-bien.png'
+10-khu-nha-vuon-bien Rendered 
+11-biet-thu-thong Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "11-biet-thu-thong.blend"
+11-biet-thu-thong Modeled 
+11-biet-thu-thong Rendering 
+Cycles OPTIX
+00:41.141  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\11-biet-thu-thong.png'
+00:42.328  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\11-biet-thu-thong.png'
+11-biet-thu-thong Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
+12-chung-cu-thong Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "12-chung-cu-thong.blend"
+12-chung-cu-thong Modeled 
+12-chung-cu-thong Rendering 
+00:02.625  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:14.329  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\12-chung-cu-thong.png'
+00:15.782  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\12-chung-cu-thong.png'
+12-chung-cu-thong Rendered 
+13-nha-doi-thong Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "13-nha-doi-thong.blend"
+13-nha-doi-thong Modeled 
+13-nha-doi-thong Rendering 
+Cycles OPTIX
+00:27.907  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\13-nha-doi-thong.png'
+00:29.063  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\13-nha-doi-thong.png'
+13-nha-doi-thong Rendered 
+14-dinh-thu-thong Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "14-dinh-thu-thong.blend"
+14-dinh-thu-thong Modeled 
+14-dinh-thu-thong Rendering 
+Cycles OPTIX
+00:42.141  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\14-dinh-thu-thong.png'
+00:43.469  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\14-dinh-thu-thong.png'
+14-dinh-thu-thong Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
+15-khu-nha-vuon-thong Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "15-khu-nha-vuon-thong.blend"
+15-khu-nha-vuon-thong Modeled 
+15-khu-nha-vuon-thong Rendering 
+00:02.594  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:13.907  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\15-khu-nha-vuon-thong.png'
+00:15.297  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\15-khu-nha-vuon-thong.png'
+15-khu-nha-vuon-thong Rendered 
+16-biet-thu-dao Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "16-biet-thu-dao.blend"
+16-biet-thu-dao Modeled 
+16-biet-thu-dao Rendering 
+Cycles OPTIX
+00:29.016  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\16-biet-thu-dao.png'
+00:30.438  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\16-biet-thu-dao.png'
+16-biet-thu-dao Rendered 
+17-chung-cu-dao Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "17-chung-cu-dao.blend"
+17-chung-cu-dao Modeled 
+17-chung-cu-dao Rendering 
+Cycles OPTIX
+00:44.954  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\17-chung-cu-dao.png'
+00:46.454  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\17-chung-cu-dao.png'
+17-chung-cu-dao Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+18-nha-doi-dao Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "18-nha-doi-dao.blend"
+18-nha-doi-dao Modeled 
+18-nha-doi-dao Rendering 
+00:03.156  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:14.953  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\18-nha-doi-dao.png'
+00:16.484  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\18-nha-doi-dao.png'
+18-nha-doi-dao Rendered 
+19-dinh-thu-dao Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "19-dinh-thu-dao.blend"
+19-dinh-thu-dao Modeled 
+19-dinh-thu-dao Rendering 
+Cycles OPTIX
+00:30.593  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\19-dinh-thu-dao.png'
+00:32.031  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\19-dinh-thu-dao.png'
+19-dinh-thu-dao Rendered 
+20-khu-nha-vuon-dao Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "20-khu-nha-vuon-dao.blend"
+20-khu-nha-vuon-dao Modeled 
+20-khu-nha-vuon-dao Rendering 
+Cycles OPTIX
+00:45.578  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\20-khu-nha-vuon-dao.png'
+00:47.046  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\20-khu-nha-vuon-dao.png'
+20-khu-nha-vuon-dao Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
+21-biet-thu-trang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "21-biet-thu-trang.blend"
+21-biet-thu-trang Modeled 
+21-biet-thu-trang Rendering 
+00:02.578  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:14.266  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\21-biet-thu-trang.png'
+00:15.656  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\21-biet-thu-trang.png'
+21-biet-thu-trang Rendered 
+22-chung-cu-trang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "22-chung-cu-trang.blend"
+22-chung-cu-trang Modeled 
+22-chung-cu-trang Rendering 
+Cycles OPTIX
+00:28.500  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\22-chung-cu-trang.png'
+00:29.828  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\22-chung-cu-trang.png'
+22-chung-cu-trang Rendered 
+23-nha-doi-trang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "23-nha-doi-trang.blend"
+23-nha-doi-trang Modeled 
+23-nha-doi-trang Rendering 
+Cycles OPTIX
+00:42.875  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\23-nha-doi-trang.png'
+00:44.125  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\23-nha-doi-trang.png'
+23-nha-doi-trang Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)
+
+Blender quit
+24-dinh-thu-trang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "24-dinh-thu-trang.blend"
+24-dinh-thu-trang Modeled 
+24-dinh-thu-trang Rendering 
+00:02.485  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Cycles OPTIX
+00:13.829  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\24-dinh-thu-trang.png'
+00:15.157  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\24-dinh-thu-trang.png'
+24-dinh-thu-trang Rendered 
+25-khu-nha-vuon-trang Modeling 
+Extensions: writing cache failed ([WinError 5] Access is denied: 'C:\\Users\\ADMIN\\AppData\\Roaming\\Blender Foundation\\Blender\\5.3\\extensions').
+Info: Saved as "25-khu-nha-vuon-trang.blend"
+25-khu-nha-vuon-trang Modeled 
+25-khu-nha-vuon-trang Rendering 
+Cycles OPTIX
+00:27.719  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\25-khu-nha-vuon-trang.png'
+00:29.219  render           | Saved: 'D:\Island1000-Meadow-Web\blender\.work\25-khu-nha-vuon-trang.png'
+25-khu-nha-vuon-trang Rendered 
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 02:50:58)

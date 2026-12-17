@@ -8,6 +8,7 @@ function disk(x, y, r, color, h = r * .53) {
 }
 
 function fountain(x, y, r) {
+  if(streetsReady()){meadow.world(c,'fountain',x,y);return}
   const a = x - y, b = (x + y) * .53
 
   for (const [dy, m, col] of [[5, 1, '#867b63'], [1, 1, '#fff0cc'], [0, .88, '#98ada2'], [0, .82, '#469d9b'], [0, .61, '#67c7be'], [0, .31, '#c4e8cf'], [-4, .22, '#fcdfaa'], [-13, .17, '#e3c69c'], [-19, .25, '#f4e3bc']]) disk(a, b + dy, r * m, col)
@@ -24,6 +25,7 @@ function fountain(x, y, r) {
 let gardenLayer = null, gardenSun = -1
 function commons() {
   if (!visibleAt(0, 0, 1030)) return
+  if(meadow && !streetsReady())return
   if (!props[phase].naturalWidth) {
     parterre();
     return
@@ -37,7 +39,10 @@ function commons() {
     c.scale(k, k);
     c.translate(1040, 600)
     try {
+      gardensNearRoad.length=0
+      collectingGarden=true
       parterre()
+      collectingGarden=false
       const tile = document.createElement('canvas');
       tile.width = 344;
       tile.height = 192
@@ -64,6 +69,7 @@ function commons() {
       c.restore()
       gardenSun = phase
     } finally {
+      collectingGarden=false
       c = old
     }
   }
@@ -71,6 +77,7 @@ function commons() {
 }
 
 function parkLamp(x, y) {
+  if(streetsReady()){meadowObject('parkLamp',x,y);return}
   disk(x, y, 4, '#59472d')
   c.fillStyle = '#394131';
   c.fillRect(x - 1.2, y - 19, 2.4, 19)
@@ -121,15 +128,27 @@ function parterre() {
     })
   }
 
+  let district=0
   function canopy(x, y, size = 1, j = -1) {
     const k = size * (.72 + r() * .5), t = j >= 0 ? j : Math.floor(6 * r())
+    const key=['cypress','elm','laurel','plumeria','flame','juniper','lime','jacaranda','fan','cypress','pine'][district]
+    const species=district===0?(j===4?'juniper':'cypress'):t%3?key:['laurel','lime','plumeria'][Math.floor(t/3)%3]
     at(x, y, (u, v) => {
+      if(streetsReady()){
+        if(clearStop(u,v))meadowObject(species,u,v,k*.79,species==='cypress'?41:30,10)
+        return
+      }
       cast(u, v, 42 * k, 12 * k);
       piece(t * 54 + 1, 2, 52, 49, u - 27 * k, v - 46 * k, k)
     })
   }
 
   function shrubs(x, y, w, h, flowers = false) {
+    if(streetsReady()){
+      const n=Math.max(1,Math.round(Math.max(Math.abs(w),Math.abs(h))/12))
+      for(let i=0;i<n;i++)at(x+w*(i+.5)/n,y+h*(i+.5)/n,(u,v)=>meadowObject(flowers?'planter':'hedge',u,v,.82,5,4))
+      return
+    }
     const n = Math.floor(Math.max(w, h) / 4)
     const tone = ['#f1d39d', '#ffebbe', '#c8775b', '#f8ddd1'][Math.floor(r() * 4)]
     for (let i = 0; i <= n; i++) {
@@ -150,12 +169,20 @@ function parterre() {
   function walk(x, y, w, d, col = path, border = .95) {
     rect(x, y, w, d, edge)
     rect(x + border, y + border, w - 2 * border, d - 2 * border, col)
+    if(streetsReady()){
+      meadow.pavementTile(c,x+border,y+border,w-2*border,d-2*border,district===7?2:0)
+      return
+    }
     if (w > 30 && d > 30) {
       for (let j = 0; j < w * d / 135; j++) rect(x + 2 + r() * (w - 9), y + 2 + r() * (d - 7), 4 + r() * 2, 3, r() < .46 ? '#665a3920' : '#fff8dd39')
     }
   }
 
   function bench(x, y, swap) {
+    if(streetsReady()){
+      at(x,y,(u,v)=>meadowObject(swap?'benchY':'bench',u,v,1,6,5))
+      return
+    }
     at(x, y, () => {
       const plank = (p, q, w, h, z, d, col) => swap ? box(x + q, y + p, h, w, d, col, z) : box(x + p, y + q, w, h, d, col, z)
       for (let i of [-6, 6]) plank(i, -1, 1, 4, 0, 4, '#3d4c3c')
@@ -172,6 +199,14 @@ function parterre() {
   }
   for (const l of civic.slice(1)) {
     const {x, y, w, h, flip, id} = l
+    district=id
+    if(streetsReady()){
+      const extra=['','bench','juniper','planter','flame','hedge','bin','rock','saltbush','cypress'][id]
+      for(const side of [-1,1]){
+        at(x+side*75,y+86,(u,v)=>meadowObject(extra,u,v,.73,7,5))
+        at(x+side*72,y+74,(u,v)=>meadowObject(id===8?'plumeria':id===7?'rock':id===1?'planter':'bin',u,v,.79))
+      }
+    }
     const left = x - w / 2, back = y - h / 2
     walk(left - 4, back - 4, w + 8, h + 8, paving, 1.5)
     const apron = id === 5 ? 48 : 31
@@ -198,6 +233,7 @@ function parterre() {
     }
   }
   // Parliament courtyard, limestone paths and a modest central fountain
+  district=0
   const hall = civic[0]
   walk(-hall.w / 2 - 9, -hall.h / 2 + hall.y - 9, hall.w + 18, hall.h + 18, paving)
   walk(-224, -225, 448, 12);
@@ -236,6 +272,7 @@ function parterre() {
   fountain(0, 159, 42)
   // Three small wooded parks, interrupted by footpaths and ponds
   function pocket(x, y, k) {
+    district=[10,7,1][k]
     const P = (a, b) => [a - b, (a + b) * .53]
     const trail = (a, b, i, j) => {
       const p = P(x + a, y + b), q = P(x + i, y + j)
@@ -288,6 +325,7 @@ function parterre() {
 
 function plotGarden(pa, pb, id, span) {
   if (!visibleAt(pa - pb, (pa + pb + 135) * .53, 174)) return
+  if(meadow){if(streetsReady())plotMeadow(pa,pb,id,span);return}
   const on = homes[id] != null
   const open = on ? span : 54
   if (open > 120) return

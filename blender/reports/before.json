@@ -1,0 +1,79 @@
+{
+  "readyMs": 1443,
+  "fps": 44.67942512477964,
+  "medianDraw": 13,
+  "p95Draw": 15.900000000372529,
+  "count": 84,
+  "sprites": 84,
+  "transfer": 5079157,
+  "art": [
+    [
+      "harbor/quay.webp",
+      220974
+    ],
+    [
+      "harbor/quay-lights.webp",
+      87950
+    ],
+    [
+      "harbor/ship-out.webp",
+      39368
+    ],
+    [
+      "harbor/ship-in.webp",
+      29642
+    ],
+    [
+      "harbor/ship-turn.webp",
+      407912
+    ],
+    [
+      "landmarks/day/01-thu-vien.webp",
+      38204
+    ],
+    [
+      "landmarks/day/02-dai-thien-van.webp",
+      41686
+    ],
+    [
+      "landmarks/day/07-thien-vien.webp",
+      40194
+    ],
+    [
+      "landmarks/day/03-bao-tang.webp",
+      40404
+    ],
+    [
+      "landmarks/day/00-quoc-hoi.webp",
+      105206
+    ],
+    [
+      "landmarks/day/04-nhac-vien.webp",
+      40590
+    ],
+    [
+      "landmarks/day/05-nha-thi-dau.webp",
+      53676
+    ],
+    [
+      "landmarks/day/06-quang-truong.webp",
+      43642
+    ],
+    [
+      "landmarks/day/09-den-thien-cau.webp",
+      44880
+    ],
+    [
+      "landmarks/day/08-vuon-thuc-vat.webp",
+      39386
+    ],
+    [
+      "houses-blender/patch.webp",
+      354326
+    ],
+    [
+      "houses/atlas.webp",
+      1555432
+    ]
+  ]
+}

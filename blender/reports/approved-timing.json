@@ -1,0 +1,27 @@
+{
+  "cottage": {
+    "readBlend": 1.563,
+    "wroteLights": 6.594,
+    "seconds": 5.031
+  },
+  "town": {
+    "readBlend": 7.109,
+    "wroteLights": 11.469,
+    "seconds": 4.36
+  },
+  "brick": {
+    "readBlend": 11.969,
+    "wroteLights": 17.297,
+    "seconds": 5.328
+  },
+  "villa": {
+    "readBlend": 17.797,
+    "wroteLights": 29.828,
+    "seconds": 12.031
+  },
+  "mansion": {
+    "readBlend": 31.297,
+    "wroteLights": 43.438,
+    "seconds": 12.141
+  }
+}

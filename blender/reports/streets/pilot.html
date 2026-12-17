@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="vi"><meta charset="utf-8"><link rel="icon" href="data:,"><title>Góc phố thử nghiệm</title><style>*{margin:0}canvas{width:100%;display:block}</style>
+<canvas width="1440" height="940"></canvas>
+<script>
+const ctx=document.querySelector('canvas').getContext('2d'), files={}
+const specs={street0:[60,36,30,18],node15:[112,64,56,32],lime:[76,84,38,69],stop0:[44,40,22,27],Y:[44,36,22,23],E:[44,36,22,23],cottage:[112,128,56,68]}
+const path='../../renders/'
+let ready=false
+Promise.all(Object.keys(specs).map(async k=>{
+  const img=files[k]=new Image()
+  img.src=path+(k==='cottage'?'architectural_realism_v1/hd/cottage.png':'streets/'+k+'/00-0.png')
+  await img.decode()
+})).then(()=>{paint(false);ready=true})
+function paint(grid){
+  ctx.setTransform(6,0,0,6,530,556)
+  ctx.fillStyle='#7b994f';ctx.fillRect(-200,-200,500,500)
+  const xy=(x,y)=>[x-y,(x+y)*.53]
+  function poly(color,...points){ctx.beginPath();for(let p of points)ctx.lineTo(...xy(...p));ctx.closePath();ctx.fillStyle=color;ctx.fill()}
+  function sprite(k,x,y,z=1){
+    const [w,h,a,b]=specs[k], [u,v]=xy(x,y)
+    if(!k.startsWith('street')&&!k.startsWith('node')){
+      ctx.beginPath();ctx.ellipse(u+4*z,v+1*z,k==='lime'?10:11,4,.24,0,7);ctx.fillStyle='#1f3c385e';ctx.fill()
+    }
+    ctx.drawImage(files[k],u-a*z,v-b*z,w*z,h*z)
+    if(grid){
+      ctx.fillStyle='#ff6827';ctx.fillRect(u-.45,v-.45,.9,.9)
+      if(k==='Y'||k==='E')for(let a of [-1,1])for(let b of [-1,1]){
+        const [i,j]=xy(x+a*(k==='Y'?7.1:6.8),y+b*3.25)
+        ctx.fillRect(i-.41,j-.41,.82,.82)
+      }
+    }
+  }
+  poly('#908e88',[-12,-160],[12,-160],[12,160],[-12,160])
+  for(let i=-4;i<=4;i++)if(i)sprite('street0',Math.sign(i)*(12+28*Math.abs(i)),0)
+  sprite('node15',0,0)
+  sprite('lime',-51,-25,.91)
+  sprite('cottage',24,-74)
+  sprite('lime',-28,-24,.77)
+  sprite('E',-36,5.8)
+  sprite('Y',39,5.9)
+  sprite('stop0',43.2,13.26)
+  sprite('lime',-62,27,.59)
+  sprite('lime',94,18,.58)
+  if(grid)for(let i=-140;i<140;i+=4){
+    ctx.beginPath()
+    for(let side of [false,true]){
+      ctx.moveTo(...xy(...(side?[i,-150]:[-150,i])))
+      ctx.lineTo(...xy(...(side?[i,150]:[150,i])))
+    }
+    ctx.lineWidth=.073;ctx.strokeStyle='#0a425b8f';ctx.stroke()
+  }
+}
+</script></html>

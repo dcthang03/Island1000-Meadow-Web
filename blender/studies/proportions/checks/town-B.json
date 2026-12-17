@@ -1,0 +1,2559 @@
+{
+ "id": "town",
+ "variant": "B",
+ "sourceHash": "cbde226c25ff5405652fd958f892e67a9a73c3e2c967a02ce07d4fd32d8d6542",
+ "seconds": 3.731,
+ "settings": {
+  "camera": [
+   170.3375701904297,
+   -170.3375701904297,
+   144.3375701904297,
+   0.9553166031837463,
+   0.0,
+   0.7853981852531433,
+   79.19596099853516,
+   0.0,
+   0.30696049332618713
+  ],
+  "lens": "ORTHO",
+  "resolution": [
+   896,
+   1115,
+   10.0,
+   10.004343032836914
+  ],
+  "sun": [
+   4.400000095367432,
+   0.13962633907794952,
+   1.0,
+   0.8399999737739563,
+   0.6600000262260437,
+   0.5142108798027039,
+   -1.1984226944150578e-08,
+   -1.1975220441818237
+  ],
+  "world": [
+   0.7200000286102295,
+   0.8399999737739563,
+   1.0,
+   1.0,
+   0.8600000143051147
+  ],
+  "cycles": [
+   48,
+   100002,
+   5,
+   3,
+   true,
+   0.02500000037252903
+  ],
+  "color": [
+   "AgX",
+   "AgX - Medium High Contrast",
+   0.11999999731779099
+  ],
+  "materialNodes": {
+   "Apricot": 7,
+   "Ashlar": 7,
+   "Bark": 7,
+   "Boxwood": 7,
+   "Brass": 2,
+   "Brick0": 7,
+   "Bronze": 2,
+   "Chalk": 7,
+   "Cypress": 2,
+   "Earth": 2,
+   "Fruit": 2,
+   "Glazing": 7,
+   "Grass": 7,
+   "Iron": 2,
+   "Ivory": 7,
+   "Jasmine": 2,
+   "Lantern": 2,
+   "Laurel": 2,
+   "Leaf": 2,
+   "Mint": 2,
+   "Oak": 7,
+   "Olive": 2,
+   "Paver0": 7,
+   "Paver1": 7,
+   "Paver2": 7,
+   "Paver3": 7,
+   "Paver4": 7,
+   "Paver5": 7,
+   "Peach": 2,
+   "Quiet glass": 2,
+   "Rose": 2,
+   "Sage": 7,
+   "Sandstone": 7,
+   "Shadow": 2,
+   "Skylight": 7,
+   "Slate0": 7,
+   "Slate1": 7,
+   "Slate2": 7,
+   "Slate3": 7,
+   "Slate4": 7,
+   "Slate5": 7,
+   "Spring": 2,
+   "Teal": 7,
+   "Terracotta": 2,
+   "Tile2": 7,
+   "Travertine": 7,
+   "Walnut": 7,
+   "Zinc": 2
+  },
+  "aoNodes": 0,
+  "aoFastGI": false,
+  "scale": 0.25
+ },
+ "output": [
+  896,
+  1024
+ ],
+ "alpha": [
+  47,
+  308,
+  849,
+  980
+ ],
+ "meanDeltaVsApproved": [
+  2.0356238228934154,
+  2.0513218470982144,
+  2.0381437029157365,
+  0.3229250226702009
+ ],
+ "pngHash": "facf627c0b2e406d64123796c6abc7c208e1c286333ce9826127072c14281add",
+ "meshes": {
+  "Meadow": {
+   "group": "Ground and boundary",
+   "part": "Meadow",
+   "vertices": 8,
+   "sampleSpan": [
+    50.0,
+    50.0,
+    0.37
+   ],
+   "span": [
+    50.0,
+    50.0,
+    0.37
+   ],
+   "bevel": 0.085,
+   "coords": "8d1233ff12e22da6b695a6ee902f4d99819830c1e02b5ed8614a83dbb9443f59"
+  },
+  "Gatepost": {
+   "group": "Ground and boundary",
+   "part": "Gatepost",
+   "vertices": 16,
+   "sampleSpan": [
+    1.62,
+    1.620003,
+    3.42
+   ],
+   "span": [
+    10.52,
+    1.620003,
+    3.42
+   ],
+   "bevel": 0.09,
+   "coords": "84c9b96fadb908551806289cf861b51fbeaaa916a724e778143b69065a179e0f"
+  },
+  "Capstone": {
+   "group": "Ground and boundary",
+   "part": "Capstone",
+   "vertices": 16,
+   "sampleSpan": [
+    1.943001,
+    1.943001,
+    0.4
+   ],
+   "span": [
+    10.843,
+    1.943001,
+    0.4
+   ],
+   "bevel": 0.064,
+   "coords": "774bcd904aa56191c49ef49b9112fc5db3e93293f35e3bc3e8d95bc871215a65"
+  },
+  "Lantern foot": {
+   "group": "Ground and boundary",
+   "part": "Lantern foot",
+   "vertices": 24,
+   "sampleSpan": [
+    0.965925,
+    0.965927,
+    0.2
+   ],
+   "span": [
+    9.865926,
+    0.965927,
+    0.2
+   ],
+   "bevel": 0,
+   "coords": "42573e4fa28e883a274c1090d1c4d11f2ee625da34c6bb9309fe189abe836e43"
+  },
+  "Opaline lamp": {
+   "group": "Ground and boundary",
+   "part": "Opaline lamp",
+   "vertices": 24,
+   "sampleSpan": [
+    1.0432,
+    1.043198,
+    1.0
+   ],
+   "span": [
+    9.9432,
+    1.043198,
+    1.0
+   ],
+   "bevel": 0,
+   "coords": "137389be161f09f9042ca4396d659bfacbdc817144bd3476c8a7bfca012178ff"
+  },
+  "Lamp cage": {
+   "group": "Ground and boundary",
+   "part": "Lamp cage",
+   "vertices": 240,
+   "sampleSpan": [
+    0.228008,
+    0.098701,
+    1.012741
+   ],
+   "span": [
+    10.098007,
+    1.050865,
+    1.012875
+   ],
+   "bevel": 0,
+   "coords": "9c791dc8e614ae09d2e62f30c0da639eafc7418055ff2d7b8d272f4a1ed91c57"
+  },
+  "Lantern cap": {
+   "group": "Ground and boundary",
+   "part": "Lantern cap",
+   "vertices": 24,
+   "sampleSpan": [
+    1.332977,
+    1.332977,
+    0.51
+   ],
+   "span": [
+    10.232977,
+    1.332977,
+    0.51
+   ],
+   "bevel": 0,
+   "coords": "1ff2f6bd1e1e2961559d2194fd44db70bc5c244bc75e54636c7f2ac0899594b2"
+  },
+  "Lantern finial": {
+   "group": "Ground and boundary",
+   "part": "Lantern finial",
+   "vertices": 84,
+   "sampleSpan": [
+    0.127598,
+    0.067081,
+    0.028647
+   ],
+   "span": [
+    9.128253,
+    0.217079,
+    0.3
+   ],
+   "bevel": 0,
+   "coords": "e486a195e8b90f721aa4a22e0e89b660d18c7a4d832d5b8ef3fcb97299de1170"
+  },
+  "Garden wall": {
+   "group": "Ground and boundary",
+   "part": "Garden wall",
+   "vertices": 24,
+   "sampleSpan": [
+    6.3,
+    0.760002,
+    0.68
+   ],
+   "span": [
+    47.509998,
+    47.720001,
+    0.68
+   ],
+   "bevel": 0.09,
+   "coords": "3fa778ee6b3943aa031fdd5878523792f21bc0e3905ec72de9b053f69ca4dc65"
+  },
+  "Coping": {
+   "group": "Ground and boundary",
+   "part": "Coping",
+   "vertices": 24,
+   "sampleSpan": [
+    6.3,
+    0.913895,
+    0.1863
+   ],
+   "span": [
+    47.586948,
+    47.796947,
+    0.1863
+   ],
+   "bevel": 0.032,
+   "coords": "25a4cd6753ee6daecd254ff3f4bc730809f7f0f50047f1a8d4c4662ece5ee7a1"
+  },
+  "Fence pier": {
+   "group": "Ground and boundary",
+   "part": "Fence pier",
+   "vertices": 88,
+   "sampleSpan": [
+    1.16,
+    1.16,
+    2.52
+   ],
+   "span": [
+    48.290001,
+    48.5,
+    2.52
+   ],
+   "bevel": 0.065,
+   "coords": "b5661279973c92048e58dbfc4d89b4c502bef06b05d1f36501c5fca61c94a5c6"
+  },
+  "Capstone.001": {
+   "group": "Ground and boundary",
+   "part": "Capstone",
+   "vertices": 88,
+   "sampleSpan": [
+    1.45725,
+    1.457253,
+    0.35
+   ],
+   "span": [
+    48.58725,
+    48.797253,
+    0.35
+   ],
+   "bevel": 0.052,
+   "coords": "d05190e4ceca61de6de4d06ea3b8d476daa7b3eb9490d0926ab44fd7a7924ffc"
+  },
+  "Wrought rail": {
+   "group": "Ground and boundary",
+   "part": "Wrought rail",
+   "vertices": 72,
+   "sampleSpan": [
+    6.52,
+    0.182602,
+    0.1577
+   ],
+   "span": [
+    47.331299,
+    47.541302,
+    1.1677
+   ],
+   "bevel": 0.028,
+   "coords": "922278ff006ea3e1d68e19c4a379a3e263f7f603ac1b6331fe339315b2b5d5cb"
+  },
+  "Iron baluster": {
+   "group": "Ground and boundary",
+   "part": "Iron baluster",
+   "vertices": 1056,
+   "sampleSpan": [
+    0.15106,
+    0.151062,
+    1.35
+   ],
+   "span": [
+    47.281059,
+    47.491062,
+    1.35
+   ],
+   "bevel": 0,
+   "coords": "807808c4b7e0d9fc96934f36b5514e35978e0a520b621c3bddc914d5b4c3cbd5"
+  },
+  "Gilt finial": {
+   "group": "Ground and boundary",
+   "part": "Gilt finial",
+   "vertices": 924,
+   "sampleSpan": [
+    0.143696,
+    0.075546,
+    0.035599
+   ],
+   "span": [
+    47.38076,
+    44.905045,
+    0.3728
+   ],
+   "bevel": 0,
+   "coords": "28bef19307563c905d03f6fb89888e47130a56f5fa270758171fb82029b4409b"
+  },
+  "Clipped shrub": {
+   "group": "Ground and boundary",
+   "part": "Clipped shrub",
+   "vertices": 1240,
+   "sampleSpan": [
+    1.11375,
+    0.7425,
+    0.208862
+   ],
+   "span": [
+    44.924999,
+    36.924999,
+    3.352712
+   ],
+   "bevel": 0,
+   "coords": "7c6caebc4abf9f4901ce7a8611ba8d149bee9a4938b7a060a2a62409739d18a8"
+  },
+  "Folded foliage": {
+   "group": "Ground and boundary",
+   "part": "Folded foliage",
+   "vertices": 14775,
+   "sampleSpan": [
+    2.073191,
+    0.779209,
+    0.810294
+   ],
+   "span": [
+    49.154907,
+    49.591965,
+    3.617282
+   ],
+   "bevel": 0,
+   "coords": "adc172150e3606fc092e6b786c2131bfd3918485e557b67a22a3bb9c808e507e"
+  },
+  "Footing": {
+   "group": "Masonry and cornices",
+   "part": "Footing",
+   "vertices": 8,
+   "sampleSpan": [
+    40.650002,
+    33.650002,
+    1.65
+   ],
+   "span": [
+    40.650002,
+    33.650002,
+    1.65
+   ],
+   "bevel": 0.1,
+   "coords": "01492a03e9193acca449f37863621ce22ca81d8c58694ebde7d9e7334d856cab"
+  },
+  "Water table": {
+   "group": "Masonry and cornices",
+   "part": "Water table",
+   "vertices": 8,
+   "sampleSpan": [
+    40.827148,
+    33.848148,
+    0.3888
+   ],
+   "span": [
+    40.827148,
+    33.848148,
+    0.3888
+   ],
+   "bevel": 0.056,
+   "coords": "a8606a01f88d5b7fa996bbe794502615968e62425ee80f1607fa39b7f9c061ff"
+  },
+  "Floor slab": {
+   "group": "Masonry and cornices",
+   "part": "Floor slab",
+   "vertices": 16,
+   "sampleSpan": [
+    39.400002,
+    32.400002,
+    0.35
+   ],
+   "span": [
+    39.400002,
+    32.400002,
+    12.650001
+   ],
+   "bevel": 0,
+   "coords": "8982c24236415cae6d0246e61aa1a9820da1935ad6523a5fa9eb381b7a03f202"
+  },
+  "Wall leaf": {
+   "group": "Masonry and cornices",
+   "part": "Wall leaf",
+   "vertices": 32,
+   "sampleSpan": [
+    40.0,
+    1.0,
+    24.6
+   ],
+   "span": [
+    40.0,
+    33.0,
+    24.6
+   ],
+   "bevel": 0.035,
+   "coords": "38ed716a0f3d111f07c8129c5cb01fa74e64a9efb86bb3b587dc25cf0abfdfda"
+  },
+  "Rustication": {
+   "group": "Masonry and cornices",
+   "part": "Rustication",
+   "vertices": 512,
+   "sampleSpan": [
+    40.0,
+    0.095997,
+    0.068
+   ],
+   "span": [
+    40.155998,
+    33.155998,
+    22.268
+   ],
+   "bevel": 0,
+   "coords": "1715092b98ea2e53074e0e94643a62bae28ab00f610e73e2b55d6593a048636d"
+  },
+  "Entablature": {
+   "group": "Masonry and cornices",
+   "part": "Entablature",
+   "vertices": 48,
+   "sampleSpan": [
+    40.453598,
+    33.453598,
+    0.210599
+   ],
+   "span": [
+    41.312202,
+    34.312202,
+    13.2558
+   ],
+   "bevel": 0.04,
+   "coords": "ec24bd10a63fd4b22b9b40a13757de756d4c6a12fbb37cd0add742d577f1d737"
+  },
+  "Corner quoin": {
+   "group": "Masonry and cornices",
+   "part": "Corner quoin",
+   "vertices": 512,
+   "sampleSpan": [
+    1.764,
+    1.764,
+    1.415
+   ],
+   "span": [
+    41.764,
+    34.764,
+    23.915001
+   ],
+   "bevel": 0.044,
+   "coords": "6546ed5c9786c983d0aa2c1fdfa0410273af7bf4242f46915969cc6debc56c08"
+  },
+  "Roof decking": {
+   "group": "Roof and rainwater",
+   "part": "Roof decking",
+   "vertices": 112,
+   "sampleSpan": [
+    43.099998,
+    7.0,
+    9.740002
+   ],
+   "span": [
+    43.099998,
+    36.099998,
+    9.740002
+   ],
+   "bevel": 0,
+   "coords": "e725a2322c448eb8a75921a3eddc0a303b4342ae27b39e4a6159c48004eddb3a"
+  },
+  "Slate courses": {
+   "group": "Roof and rainwater",
+   "part": "Slate courses",
+   "vertices": 9024,
+   "sampleSpan": [
+    1.508,
+    0.738499,
+    1.024818
+   ],
+   "span": [
+    43.099998,
+    36.099998,
+    9.290001
+   ],
+   "bevel": 0,
+   "coords": "bff2235d5bca709d562205a281e19209beeb6842fe128c2b105f3a3fcb3bd664"
+  },
+  "Timber fascia": {
+   "group": "Roof and rainwater",
+   "part": "Timber fascia",
+   "vertices": 112,
+   "sampleSpan": [
+    43.099998,
+    0.4212,
+    0.591299
+   ],
+   "span": [
+    43.521202,
+    36.521202,
+    7.041298
+   ],
+   "bevel": 0.048,
+   "coords": "c605718a8e0d99944fdd7fa5f28c5c7744747da272c6e0f65c1c3cc35479d4a9"
+  },
+  "Half round gutter": {
+   "group": "Roof and rainwater",
+   "part": "Half round gutter",
+   "vertices": 336,
+   "sampleSpan": [
+    43.099998,
+    0.373814,
+    0.373814
+   ],
+   "span": [
+    44.253815,
+    37.253815,
+    6.823812
+   ],
+   "bevel": 0,
+   "coords": "b3c30cb91f03be532dc0b364bf1c5a754291ace0b208905568eee28d4f911d0f"
+  },
+  "Eave corbel": {
+   "group": "Roof and rainwater",
+   "part": "Eave corbel",
+   "vertices": 880,
+   "sampleSpan": [
+    0.296,
+    1.650002,
+    0.352001
+   ],
+   "span": [
+    43.25,
+    36.25,
+    6.802
+   ],
+   "bevel": 0.048,
+   "coords": "d9686d7a4041bd559d8b14213b89ed333993cb5a00dabd8d2cf4c688cd843591"
+  },
+  "Ridge caps": {
+   "group": "Roof and rainwater",
+   "part": "Ridge caps",
+   "vertices": 2688,
+   "sampleSpan": [
+    1.544467,
+    1.544467,
+    1.745497
+   ],
+   "span": [
+    43.799049,
+    36.799049,
+    9.874584
+   ],
+   "bevel": 0,
+   "coords": "1ba3165ec2f3d38b4dcfa41ecf354dacb717c464ae3d9dd99d1ecabf1890ca11"
+  },
+  "Mansard crown": {
+   "group": "Roof and rainwater",
+   "part": "Mansard crown",
+   "vertices": 8,
+   "sampleSpan": [
+    29.099998,
+    22.099998,
+    0.610001
+   ],
+   "span": [
+    29.099998,
+    22.099998,
+    0.610001
+   ],
+   "bevel": 0.05,
+   "coords": "54a05a25cfcc3e43f49671562afbcf5cac2a0242ee9a3a66cb5c6db5e1402199"
+  },
+  "Downpipe": {
+   "group": "Roof and rainwater",
+   "part": "Downpipe",
+   "vertices": 20,
+   "sampleSpan": [
+    0.343716,
+    0.343712,
+    24.349998
+   ],
+   "span": [
+    0.343716,
+    0.343712,
+    24.349998
+   ],
+   "bevel": 0,
+   "coords": "1ef083a1cda71510901d90aaa20d3a5bb2bc93ad64630ada8a8fe77f7d6fd6b9"
+  },
+  "Swan neck": {
+   "group": "Roof and rainwater",
+   "part": "Swan neck",
+   "vertices": 20,
+   "sampleSpan": [
+    1.569176,
+    0.351074,
+    1.364342
+   ],
+   "span": [
+    1.569176,
+    0.351074,
+    1.364342
+   ],
+   "bevel": 0,
+   "coords": "e1faa8d52df089a4dc877482a25f0597c700774c24e75c7fc89b00e832cbfd3e"
+  },
+  "Pipe collar": {
+   "group": "Roof and rainwater",
+   "part": "Pipe collar",
+   "vertices": 80,
+   "sampleSpan": [
+    0.464016,
+    0.46402,
+    0.24
+   ],
+   "span": [
+    0.464016,
+    0.46402,
+    18.24
+   ],
+   "bevel": 0,
+   "coords": "a78aeab24e0a587f467f002cce5fe704dcb8a99ca3c978e6f917421bd83fc87c"
+  },
+  "Gable wall": {
+   "group": "Roof and rainwater",
+   "part": "Gable wall",
+   "vertices": 30,
+   "sampleSpan": [
+    7.040001,
+    5.0,
+    2.240002
+   ],
+   "span": [
+    33.400002,
+    26.459999,
+    2.240002
+   ],
+   "bevel": 0.045,
+   "coords": "ed84dd054e437810a6e513fcd5d7d7f5911b7f3cedceb312a03e9619c19ccda1"
+  },
+  "Verge": {
+   "group": "Roof and rainwater",
+   "part": "Verge",
+   "vertices": 320,
+   "sampleSpan": [
+    3.853726,
+    0.629673,
+    2.733959
+   ],
+   "span": [
+    34.551701,
+    27.611698,
+    2.733959
+   ],
+   "bevel": 0,
+   "coords": "b0c96ca1a245ab22ea510fb013cdeb7d6a5f095411df6b3ab2c82a273c2e241c"
+  },
+  "Stack": {
+   "group": "Roof and rainwater",
+   "part": "Stack",
+   "vertices": 8,
+   "sampleSpan": [
+    3.25,
+    3.0,
+    10.0
+   ],
+   "span": [
+    3.25,
+    3.0,
+    10.0
+   ],
+   "bevel": 0.09,
+   "coords": "d29ef7bd5f5f69c1a4d12c59b1a1f981e77d8bc525be4fa73c54714bd1a46a42"
+  },
+  "Stack cornice": {
+   "group": "Roof and rainwater",
+   "part": "Stack cornice",
+   "vertices": 24,
+   "sampleSpan": [
+    3.51108,
+    3.21849,
+    0.364494
+   ],
+   "span": [
+    3.901199,
+    3.608611,
+    1.944496
+   ],
+   "bevel": 0.056,
+   "coords": "819a184b192d3b869fcd5858ecc05e79211f2b6d167fe1aa1b9543ab17eafe4b"
+  },
+  "Flue pot": {
+   "group": "Roof and rainwater",
+   "part": "Flue pot",
+   "vertices": 96,
+   "sampleSpan": [
+    1.200001,
+    1.200001,
+    1.900002
+   ],
+   "span": [
+    2.84,
+    1.200001,
+    1.900002
+   ],
+   "bevel": 0,
+   "coords": "054692a78ace1c9961d094609006dfbfe3b1cfdc00155d53e657601292dba03f"
+  },
+  "Flue rim": {
+   "group": "Roof and rainwater",
+   "part": "Flue rim",
+   "vertices": 96,
+   "sampleSpan": [
+    1.378,
+    1.378,
+    0.389999
+   ],
+   "span": [
+    3.018,
+    1.378,
+    0.389999
+   ],
+   "bevel": 0,
+   "coords": "e01eaff30b332dcf5e8d93bd081362c7c149387e854ec96f52061c1c144f9c90"
+  },
+  "Flue shadow": {
+   "group": "Roof and rainwater",
+   "part": "Flue shadow",
+   "vertices": 96,
+   "sampleSpan": [
+    0.98,
+    0.98,
+    0.030003
+   ],
+   "span": [
+    2.619999,
+    0.98,
+    0.030003
+   ],
+   "bevel": 0,
+   "coords": "a8969b99102749343735edc6b2096a11767abd6349dda1cf140762eae4c3e058"
+  },
+  "Dormer cheeks": {
+   "group": "Rue du Port | roof",
+   "part": "Dormer cheeks",
+   "vertices": 40,
+   "sampleSpan": [
+    5.200001,
+    4.799999,
+    5.839998
+   ],
+   "span": [
+    32.389999,
+    25.449999,
+    5.839998
+   ],
+   "bevel": 0.08,
+   "coords": "457e138598585cb7da1594c06296a216f6c0999259a785f4d3c877119382e8f6"
+  },
+  "Reveal shadow": {
+   "group": "Rue du Port | roof",
+   "part": "Reveal shadow",
+   "vertices": 40,
+   "sampleSpan": [
+    3.454,
+    0.240002,
+    4.33
+   ],
+   "span": [
+    31.702,
+    24.762001,
+    4.33
+   ],
+   "bevel": 0,
+   "coords": "24daad6442e47be6e52f02b396608155e919e04b4603d0edb329fc6be8acbc3a"
+  },
+  "Lower glazing": {
+   "group": "Rue du Port | roof",
+   "part": "Lower glazing",
+   "vertices": 40,
+   "sampleSpan": [
+    3.23,
+    0.080002,
+    3.074301
+   ],
+   "span": [
+    31.643,
+    24.703001,
+    3.074301
+   ],
+   "bevel": 0,
+   "coords": "dcdbd6e5e14cd5395135ba34516be151059bea75834f9cf03a5fd6d35559a631"
+  },
+  "Clerestory": {
+   "group": "Rue du Port | roof",
+   "part": "Clerestory",
+   "vertices": 40,
+   "sampleSpan": [
+    3.23,
+    0.080002,
+    1.255699
+   ],
+   "span": [
+    31.643,
+    24.703001,
+    1.255699
+   ],
+   "bevel": 0,
+   "coords": "09a857b2ed09948bc855d214d6d65acf7d5f066758ea2d425cbf1c70ae2f40a6"
+  },
+  "Stone jamb": {
+   "group": "Rue du Port | roof",
+   "part": "Stone jamb",
+   "vertices": 80,
+   "sampleSpan": [
+    0.416,
+    0.645,
+    4.530001
+   ],
+   "span": [
+    32.374153,
+    25.434151,
+    4.530001
+   ],
+   "bevel": 0.044,
+   "coords": "5b4d84841368970947c7667c0c23b0f5f20742c38363f38a7e5c9cfe6df7c4cd"
+  },
+  "Window stile": {
+   "group": "Rue du Port | roof",
+   "part": "Window stile",
+   "vertices": 80,
+   "sampleSpan": [
+    0.176,
+    0.261002,
+    4.33
+   ],
+   "span": [
+    31.84087,
+    24.900871,
+    4.33
+   ],
+   "bevel": 0.02,
+   "coords": "5b7163e1d6d57686213df090c75b1aac98f87c001732ae2ae39c88b12d4c632a"
+  },
+  "Sash rail": {
+   "group": "Rue du Port | roof",
+   "part": "Sash rail",
+   "vertices": 160,
+   "sampleSpan": [
+    3.23,
+    0.194397,
+    0.137701
+   ],
+   "span": [
+    31.809401,
+    24.869398,
+    4.467701
+   ],
+   "bevel": 0.0176,
+   "coords": "5871ab0d1afec23aba9249090f73a7912f6b909c71cad03908afc19be00dbfef"
+  },
+  "Mullion": {
+   "group": "Rue du Port | roof",
+   "part": "Mullion",
+   "vertices": 40,
+   "sampleSpan": [
+    0.1863,
+    0.202499,
+    4.33
+   ],
+   "span": [
+    30.33065,
+    23.390652,
+    4.33
+   ],
+   "bevel": 0.016,
+   "coords": "33dfe5f01d8aee66ec1eac5d0f4920fbaf617960752c7d118b97d94ef9ba78c9"
+  },
+  "Drip sill": {
+   "group": "Rue du Port | roof",
+   "part": "Drip sill",
+   "vertices": 40,
+   "sampleSpan": [
+    4.743361,
+    1.2015,
+    0.352001
+   ],
+   "span": [
+    33.108177,
+    26.16818,
+    0.352001
+   ],
+   "bevel": 0.064,
+   "coords": "a6615f81c487d176aa4a0f9733476c9448cc8ba03da9afed3c5eccfc13dfe4dd"
+  },
+  "Lintel": {
+   "group": "Rue du Port | roof",
+   "part": "Lintel",
+   "vertices": 40,
+   "sampleSpan": [
+    4.432899,
+    0.835197,
+    0.400002
+   ],
+   "span": [
+    32.691647,
+    25.751648,
+    0.400002
+   ],
+   "bevel": 0.052,
+   "coords": "c15d2a5384c81b651f90a8ae5058786df82d8362239a6ebfcc830979d96a8e84"
+  },
+  "Standing seam": {
+   "group": "Rue du Port | roof",
+   "part": "Standing seam",
+   "vertices": 72,
+   "sampleSpan": [
+    0.108,
+    21.650002,
+    0.1376
+   ],
+   "span": [
+    24.108002,
+    21.650002,
+    0.1376
+   ],
+   "bevel": 0.0224,
+   "coords": "727d93ff79250d8fda3b791603a3e8b806f86c5f8a892ebcb4ca0ea8b61d3c06"
+  },
+  "Roof lantern curb": {
+   "group": "Rue du Port | roof",
+   "part": "Roof lantern curb",
+   "vertices": 8,
+   "sampleSpan": [
+    8.0,
+    5.799999,
+    0.490002
+   ],
+   "span": [
+    8.0,
+    5.799999,
+    0.490002
+   ],
+   "bevel": 0.07,
+   "coords": "764b602ec95a158c0d984828a83b920601288393522e5950fe9e64db2e7dc361"
+  },
+  "Roof lantern panes": {
+   "group": "Rue du Port | roof",
+   "part": "Roof lantern panes",
+   "vertices": 8,
+   "sampleSpan": [
+    7.619999,
+    5.439999,
+    0.130001
+   ],
+   "span": [
+    7.619999,
+    5.439999,
+    0.130001
+   ],
+   "bevel": 0,
+   "coords": "26d8c08f98584d43f47b040d2e88158afef2131ef27c68a411ba510b4c84d685"
+  },
+  "Glazing bars": {
+   "group": "Rue du Port | roof",
+   "part": "Glazing bars",
+   "vertices": 40,
+   "sampleSpan": [
+    0.137701,
+    5.5,
+    0.121502
+   ],
+   "span": [
+    7.577702,
+    5.5,
+    0.121502
+   ],
+   "bevel": 0,
+   "coords": "e6b7ada992f1342bb04b520a7919533a3621cad3c0b83084e196fd3fa6ca34a8"
+  },
+  "Stair riser": {
+   "group": "Rue du Port | french doors",
+   "part": "Stair riser",
+   "vertices": 24,
+   "sampleSpan": [
+    7.78,
+    2.650002,
+    1.61
+   ],
+   "span": [
+    8.940001,
+    5.150002,
+    1.61
+   ],
+   "bevel": 0.055,
+   "coords": "c48e3410e58e1012f1077930b95d721c6a9dbf86086e840a59a39ea560429c80"
+  },
+  "Stair nosing": {
+   "group": "Rue du Port | french doors",
+   "part": "Stair nosing",
+   "vertices": 24,
+   "sampleSpan": [
+    8.0,
+    2.869999,
+    0.1701
+   ],
+   "span": [
+    9.16,
+    5.369999,
+    1.2701
+   ],
+   "bevel": 0.04,
+   "coords": "f1602c95cf9330c95aa5be31a591f1b0bfc68dfaa258cf81a1f03ad72baa6c15"
+  },
+  "Oak entrance": {
+   "group": "Rue du Port | french doors",
+   "part": "Oak entrance",
+   "vertices": 8,
+   "sampleSpan": [
+    5.4,
+    0.390003,
+    7.46
+   ],
+   "span": [
+    5.4,
+    0.390003,
+    7.46
+   ],
+   "bevel": 0.06,
+   "coords": "6628887e226e2ff9ac720227cb5d693eb5577681167e44c232228263bc683734"
+  },
+  "Portal": {
+   "group": "Rue du Port | french doors",
+   "part": "Portal",
+   "vertices": 16,
+   "sampleSpan": [
+    0.648,
+    0.953697,
+    7.46
+   ],
+   "span": [
+    6.696,
+    0.953697,
+    7.46
+   ],
+   "bevel": 0.04,
+   "coords": "ca2129d37c3c5ce824cad448d910a241f8365bc98203b8d52c38794e555e15f0"
+  },
+  "Raised panel": {
+   "group": "Rue du Port | french doors",
+   "part": "Raised panel",
+   "vertices": 48,
+   "sampleSpan": [
+    2.16,
+    0.16,
+    2.003334
+   ],
+   "span": [
+    4.698,
+    0.16,
+    6.376667
+   ],
+   "bevel": 0.07,
+   "coords": "17f7e742eb2fcf8aa9d535749f700adcda9ed4c23414d7e9531750c662e94d3f"
+  },
+  "Recessed panel": {
+   "group": "Rue du Port | french doors",
+   "part": "Recessed panel",
+   "vertices": 48,
+   "sampleSpan": [
+    1.620001,
+    0.07,
+    1.486667
+   ],
+   "span": [
+    4.158001,
+    0.07,
+    5.86
+   ],
+   "bevel": 0.04,
+   "coords": "683022d1ed4fed4cf89669187115a35c1ad1488e7d8da51720d453a5caab5a65"
+  },
+  "Door knob": {
+   "group": "Rue du Port | french doors",
+   "part": "Door knob",
+   "vertices": 84,
+   "sampleSpan": [
+    0.20203,
+    0.145344,
+    0.036287
+   ],
+   "span": [
+    1.241402,
+    0.470345,
+    0.38
+   ],
+   "bevel": 0,
+   "coords": "8c93e7c9045073601e3546873b363e0b87e5960c8b2fc22a354168ab10d564f2"
+  },
+  "Escutcheon": {
+   "group": "Rue du Port | french doors",
+   "part": "Escutcheon",
+   "vertices": 16,
+   "sampleSpan": [
+    0.36,
+    0.120003,
+    0.86
+   ],
+   "span": [
+    1.24,
+    0.120003,
+    0.86
+   ],
+   "bevel": 0.06,
+   "coords": "d0883662f27374fad7f0a2f6aeaca46982756799961ad8dce07f6487ca3ff727"
+  },
+  "Fanlight": {
+   "group": "Rue du Port | french doors",
+   "part": "Fanlight",
+   "vertices": 200,
+   "sampleSpan": [
+    5.4,
+    0.299999,
+    2.700001
+   ],
+   "span": [
+    33.325001,
+    0.299999,
+    2.780001
+   ],
+   "bevel": 0,
+   "coords": "7095fe1c8da05fd3dca6a9eb72ddee4cb01f2ee6e5cd9e94a047f33416564a13"
+  },
+  "Arch voussoirs": {
+   "group": "Rue du Port | french doors",
+   "part": "Arch voussoirs",
+   "vertices": 640,
+   "sampleSpan": [
+    0.665241,
+    0.849998,
+    0.52124
+   ],
+   "span": [
+    34.396999,
+    0.849998,
+    3.332001
+   ],
+   "bevel": 0.02,
+   "coords": "2677ec37db791b4b5994fcb00c375670623decaf753220d5dd4f4fdaf8f52257"
+  },
+  "Keystone": {
+   "group": "Rue du Port | french doors",
+   "part": "Keystone",
+   "vertices": 32,
+   "sampleSpan": [
+    0.809999,
+    0.939602,
+    0.988199
+   ],
+   "span": [
+    28.809998,
+    0.939602,
+    0.988199
+   ],
+   "bevel": 0.032,
+   "coords": "6cfbad82392bcd2282bec64aa152029b5ca38105e99f37bff2a5ff22a5e61db8"
+  },
+  "Fanlight bars": {
+   "group": "Rue du Port | french doors",
+   "part": "Fanlight bars",
+   "vertices": 100,
+   "sampleSpan": [
+    2.418974,
+    0.15778,
+    1.489784
+   ],
+   "span": [
+    4.757242,
+    0.160007,
+    2.769893
+   ],
+   "bevel": 0,
+   "coords": "5bbcd53b6281230cb27a7c898b7bdf40d0f07948579491b8f534922146a66462"
+  },
+  "Sconce arm": {
+   "group": "Rue du Port | french doors",
+   "part": "Sconce arm",
+   "vertices": 40,
+   "sampleSpan": [
+    0.237045,
+    1.450001,
+    0.237045
+   ],
+   "span": [
+    8.497045,
+    1.450001,
+    0.237045
+   ],
+   "bevel": 0,
+   "coords": "29975b7a6a450d23db009f8322675059d4a853b2729d6c4e5ff7ce11a762a260"
+  },
+  "Lantern foot.001": {
+   "group": "Rue du Port | french doors",
+   "part": "Lantern foot",
+   "vertices": 24,
+   "sampleSpan": [
+    0.965927,
+    0.965927,
+    0.2
+   ],
+   "span": [
+    9.225925,
+    0.965927,
+    0.2
+   ],
+   "bevel": 0,
+   "coords": "a78430c6fc4d3b02d50f5883b9f06ae347dadba55ca45da9d5e57e3cf744044a"
+  },
+  "Opaline lamp.001": {
+   "group": "Rue du Port | french doors",
+   "part": "Opaline lamp",
+   "vertices": 24,
+   "sampleSpan": [
+    1.043201,
+    1.043198,
+    1.0
+   ],
+   "span": [
+    9.3032,
+    1.043198,
+    1.0
+   ],
+   "bevel": 0,
+   "coords": "ed15ada6399a79b4bc092a0c2b9326c4779e2e1c40f2a9a2a19458e89a275075"
+  },
+  "Lamp cage.001": {
+   "group": "Rue du Port | french doors",
+   "part": "Lamp cage",
+   "vertices": 240,
+   "sampleSpan": [
+    0.228006,
+    0.098701,
+    1.012741
+   ],
+   "span": [
+    9.458009,
+    1.050865,
+    1.012876
+   ],
+   "bevel": 0,
+   "coords": "ccae37775626a2d6fc5d23d096bbba129cb95f3cf77dd2572c3ac44cfd5bc875"
+  },
+  "Lantern cap.001": {
+   "group": "Rue du Port | french doors",
+   "part": "Lantern cap",
+   "vertices": 24,
+   "sampleSpan": [
+    1.332977,
+    1.332977,
+    0.51
+   ],
+   "span": [
+    9.592977,
+    1.332977,
+    0.51
+   ],
+   "bevel": 0,
+   "coords": "4ad470ccd41b702cf32a0e271bb30f065b79589306e03c0dbcb6fa33d2e8784c"
+  },
+  "Lantern finial.001": {
+   "group": "Rue du Port | french doors",
+   "part": "Lantern finial",
+   "vertices": 84,
+   "sampleSpan": [
+    0.127597,
+    0.067081,
+    0.028647
+   ],
+   "span": [
+    8.488253,
+    0.217079,
+    0.3
+   ],
+   "bevel": 0,
+   "coords": "35f3f285e8b8d9df872bb521eaeab6fafaae9a1656dd981f5782492d5f1079a8"
+  },
+  "Reveal shadow.001": {
+   "group": "Rue du Port | french doors",
+   "part": "Reveal shadow",
+   "vertices": 56,
+   "sampleSpan": [
+    5.374001,
+    0.240002,
+    9.48
+   ],
+   "span": [
+    33.424,
+    0.240002,
+    20.459999
+   ],
+   "bevel": 0,
+   "coords": "be9211fef239e2a2d1548dc4b6c7338e4d720319d1887ff59ffffe2e2950e2d2"
+  },
+  "Lower glazing.001": {
+   "group": "Rue du Port | french doors",
+   "part": "Lower glazing",
+   "vertices": 56,
+   "sampleSpan": [
+    5.15,
+    0.079998,
+    6.730799
+   ],
+   "span": [
+    33.200001,
+    0.079998,
+    17.7108
+   ],
+   "bevel": 0,
+   "coords": "6f5b2955c046ce1a4cedee0846168d92403e53d2ccf5b4f3887cabf9ac324f9b"
+  },
+  "Clerestory.001": {
+   "group": "Rue du Port | french doors",
+   "part": "Clerestory",
+   "vertices": 56,
+   "sampleSpan": [
+    5.15,
+    0.079998,
+    2.749201
+   ],
+   "span": [
+    33.200001,
+    0.079998,
+    16.39525
+   ],
+   "bevel": 0,
+   "coords": "f5eff0e17abb507627b47ed4f71984c51d08dabcdd6d1af8ee052a8f1ed3cc49"
+  },
+  "Stone jamb.001": {
+   "group": "Rue du Port | french doors",
+   "part": "Stone jamb",
+   "vertices": 112,
+   "sampleSpan": [
+    0.416,
+    0.645,
+    9.68
+   ],
+   "span": [
+    34.051998,
+    0.645,
+    20.66
+   ],
+   "bevel": 0.044,
+   "coords": "d868af85b93d30373ea75ee6a9b61457b8e2053abc6caae093cfaabd2bd688a8"
+  },
+  "Window stile.001": {
+   "group": "Rue du Port | french doors",
+   "part": "Window stile",
+   "vertices": 112,
+   "sampleSpan": [
+    0.176,
+    0.261002,
+    9.48
+   ],
+   "span": [
+    33.247997,
+    0.261002,
+    20.459999
+   ],
+   "bevel": 0.02,
+   "coords": "2ffe3445c9b6ee72b761cc8a42effd9c35ef548ea6b3a059b7ed47937d6ffc69"
+  },
+  "Sash rail.001": {
+   "group": "Rue du Port | french doors",
+   "part": "Sash rail",
+   "vertices": 224,
+   "sampleSpan": [
+    5.15,
+    0.194401,
+    0.1377
+   ],
+   "span": [
+    33.200001,
+    0.194401,
+    20.5977
+   ],
+   "bevel": 0.0176,
+   "coords": "934c6ad5fbfc1f1b50067dc2839bd266a2597c4947468c97efb6369e578b692a"
+  },
+  "Mullion.001": {
+   "group": "Rue du Port | french doors",
+   "part": "Mullion",
+   "vertices": 56,
+   "sampleSpan": [
+    0.1863,
+    0.202499,
+    9.48
+   ],
+   "span": [
+    28.186302,
+    0.202499,
+    20.459999
+   ],
+   "bevel": 0.016,
+   "coords": "85b1eae0f9bf196cbcebf2fe7491fc9bfa457c44f76a42293607f591d84171f0"
+  },
+  "Drip sill.001": {
+   "group": "Rue du Port | french doors",
+   "part": "Drip sill",
+   "vertices": 56,
+   "sampleSpan": [
+    6.6096,
+    1.201504,
+    0.351999
+   ],
+   "span": [
+    34.658203,
+    1.201504,
+    11.332
+   ],
+   "bevel": 0.064,
+   "coords": "cc4288d8b46e3dc3d9fd325b9a3d6c49ef9082ba166ad62edcf0155e7328f41b"
+  },
+  "Lintel.001": {
+   "group": "Rue du Port | french doors",
+   "part": "Lintel",
+   "vertices": 32,
+   "sampleSpan": [
+    6.2953,
+    0.835197,
+    0.4
+   ],
+   "span": [
+    34.295296,
+    0.835197,
+    0.4
+   ],
+   "bevel": 0.052,
+   "coords": "80e3e470b9b4540862f6fdebe6e5df5ca80f35e10f304add974e6e207b3de3fc"
+  },
+  "Window hood": {
+   "group": "Rue du Port | french doors",
+   "part": "Window hood",
+   "vertices": 32,
+   "sampleSpan": [
+    7.081,
+    1.158398,
+    0.267302
+   ],
+   "span": [
+    35.081001,
+    1.158398,
+    0.267302
+   ],
+   "bevel": 0.056,
+   "coords": "1afc63f46a5d893e6d20ae81ded122a88d916997a78240bfeab1e7a014e34b97"
+  },
+  "Console": {
+   "group": "Rue du Port | french doors",
+   "part": "Console",
+   "vertices": 64,
+   "sampleSpan": [
+    0.464001,
+    0.648003,
+    0.680401
+   ],
+   "span": [
+    33.614002,
+    0.648003,
+    0.680401
+   ],
+   "bevel": 0.056,
+   "coords": "d1ae0b81fc4f68f225a246dcb6656ff736c8df21feb3fc787e65be7b09af4b04"
+  },
+  "Radial muntin": {
+   "group": "Rue du Port | french doors",
+   "part": "Radial muntin",
+   "vertices": 300,
+   "sampleSpan": [
+    2.346758,
+    0.143581,
+    1.439703
+   ],
+   "span": [
+    23.300074,
+    0.145603,
+    2.688601
+   ],
+   "bevel": 0,
+   "coords": "5f822313fa6554e1cabc26660e31be0278a9caa467d87e4030917c7c949802cd"
+  },
+  "Flower box": {
+   "group": "Rue du Port | french doors",
+   "part": "Flower box",
+   "vertices": 32,
+   "sampleSpan": [
+    6.07,
+    1.309998,
+    1.0
+   ],
+   "span": [
+    33.934998,
+    4.309998,
+    13.49
+   ],
+   "bevel": 0.08,
+   "coords": "1a8d75eb9c3c9b5d6b083f7a69a310dd01058df628c1b2f50f915d6642514983"
+  },
+  "Rim": {
+   "group": "Rue du Port | french doors",
+   "part": "Rim",
+   "vertices": 32,
+   "sampleSpan": [
+    6.32,
+    1.525253,
+    0.2916
+   ],
+   "span": [
+    34.185001,
+    4.525253,
+    12.781599
+   ],
+   "bevel": 0.04,
+   "coords": "bcfaa1dcffd41b1738dde6f9a1054091ad70bc3e0e1be481b49157d556b17899"
+  },
+  "Box strap": {
+   "group": "Rue du Port | french doors",
+   "part": "Box strap",
+   "vertices": 64,
+   "sampleSpan": [
+    0.151997,
+    1.75,
+    1.2
+   ],
+   "span": [
+    31.950397,
+    4.75,
+    13.690001
+   ],
+   "bevel": 0.016,
+   "coords": "31801a9ca34ef318e8332d797323dbcfefff3ec1c9fb824d505dabaa13979927"
+  },
+  "Clipped shrub.001": {
+   "group": "Rue du Port | french doors",
+   "part": "Clipped shrub",
+   "vertices": 1364,
+   "sampleSpan": [
+    0.438747,
+    0.2925,
+    0.058117
+   ],
+   "span": [
+    36.013901,
+    4.169998,
+    14.911884
+   ],
+   "bevel": 0,
+   "coords": "e002c3c77876b45f27296117c07205b90a870422a0341cbef6c1d2224152dfd8"
+  },
+  "Folded foliage.001": {
+   "group": "Rue du Port | french doors",
+   "part": "Folded foliage",
+   "vertices": 5615,
+   "sampleSpan": [
+    0.585041,
+    0.514069,
+    0.392412
+   ],
+   "span": [
+    36.820858,
+    5.356625,
+    15.132637
+   ],
+   "bevel": 0,
+   "coords": "7871be40a44ae3cc59e8050026b8c8a4418ddfab51d973ef4d640335e58f2fff"
+  },
+  "Petals": {
+   "group": "Rue du Port | french doors",
+   "part": "Petals",
+   "vertices": 5460,
+   "sampleSpan": [
+    0.277126,
+    0.240002,
+    0.0675
+   ],
+   "span": [
+    36.254471,
+    4.659264,
+    14.200513
+   ],
+   "bevel": 0,
+   "coords": "1fad8104840b04ac191f9ec5b6d88528cccaa2f26c8f8db3a595066dd43f20d0"
+  },
+  "Pollen": {
+   "group": "Rue du Port | french doors",
+   "part": "Pollen",
+   "vertices": 1092,
+   "sampleSpan": [
+    0.181862,
+    0.157497,
+    0.0425
+   ],
+   "span": [
+    35.914993,
+    4.319977,
+    14.013129
+   ],
+   "bevel": 0,
+   "coords": "8807f5e22f91fe96bf176ed18400f7268520b187e9369378792291bb2dfb5db3"
+  },
+  "Balcony slab": {
+   "group": "Rue du Port | french doors",
+   "part": "Balcony slab",
+   "vertices": 8,
+   "sampleSpan": [
+    37.0,
+    3.91,
+    0.531
+   ],
+   "span": [
+    37.0,
+    3.91,
+    0.531
+   ],
+   "bevel": 0.06,
+   "coords": "3445254ec124971d70044e8bdfec1c6d20754dccc84554ef27fec42e3c825812"
+  },
+  "Balcony coping": {
+   "group": "Rue du Port | french doors",
+   "part": "Balcony coping",
+   "vertices": 8,
+   "sampleSpan": [
+    36.5,
+    3.68,
+    0.1701
+   ],
+   "span": [
+    36.5,
+    3.68,
+    0.1701
+   ],
+   "bevel": 0.04,
+   "coords": "cebe89a4f9ea2a5871df53c96d0004d818f7ea41e694674771810f8687c3d439"
+  },
+  "Wrought rail.001": {
+   "group": "Rue du Port | french doors",
+   "part": "Wrought rail",
+   "vertices": 72,
+   "sampleSpan": [
+    36.220001,
+    0.182602,
+    0.1577
+   ],
+   "span": [
+    36.220001,
+    3.650002,
+    3.367701
+   ],
+   "bevel": 0.028,
+   "coords": "eda96c44a891622aaa1a11a40de23051939fbc9bb342470b316e3a09e7f2c88e"
+  },
+  "Iron baluster.001": {
+   "group": "Rue du Port | french doors",
+   "part": "Iron baluster",
+   "vertices": 576,
+   "sampleSpan": [
+    0.151059,
+    0.151062,
+    3.549999
+   ],
+   "span": [
+    36.151062,
+    3.581062,
+    3.549999
+   ],
+   "bevel": 0,
+   "coords": "e752f010cdf51f9e6876ee138dcbdf1611862977e7e6ad49d0286ff8aea4d90e"
+  },
+  "Gilt finial.001": {
+   "group": "Rue du Port | french doors",
+   "part": "Gilt finial",
+   "vertices": 588,
+   "sampleSpan": [
+    0.143696,
+    0.075546,
+    0.035601
+   ],
+   "span": [
+    36.25705,
+    3.68705,
+    0.372801
+   ],
+   "bevel": 0,
+   "coords": "6bc21de863c9cc3fc940c395738348cfdd054a96a9f2f33ad9968f3d95f98ff2"
+  },
+  "Iron scroll": {
+   "group": "Rue du Port | french doors",
+   "part": "Iron scroll",
+   "vertices": 7776,
+   "sampleSpan": [
+    0.173281,
+    0.107872,
+    0.347065
+   ],
+   "span": [
+    35.791618,
+    0.110222,
+    2.681005
+   ],
+   "bevel": 0,
+   "coords": "78031d3fcbd543c85a2617e11588f6a502c033acdc7f8d2a066e1b1983b4e90b"
+  },
+  "Balcony bracket": {
+   "group": "Rue du Port | french doors",
+   "part": "Balcony bracket",
+   "vertices": 12,
+   "sampleSpan": [
+    0.6384,
+    3.43,
+    2.3389
+   ],
+   "span": [
+    34.4384,
+    3.43,
+    2.3389
+   ],
+   "bevel": 0.036,
+   "coords": "aef7de37733d146e40b60fc737b8b60383784808e496df7d43d3965ca298a449"
+  },
+  "Pilaster": {
+   "group": "Rue du Port | french doors",
+   "part": "Pilaster",
+   "vertices": 40,
+   "sampleSpan": [
+    0.8316,
+    0.7812,
+    11.0
+   ],
+   "span": [
+    37.831596,
+    0.7812,
+    11.0
+   ],
+   "bevel": 0.024,
+   "coords": "d35385aaf555a10ef51a29595e503033c39492573cbb328c65bb6d99a3862c13"
+  },
+  "Capital": {
+   "group": "Rue du Port | french doors",
+   "part": "Capital",
+   "vertices": 40,
+   "sampleSpan": [
+    1.344,
+    1.117199,
+    0.6561
+   ],
+   "span": [
+    38.344002,
+    1.117199,
+    0.6561
+   ],
+   "bevel": 0.056,
+   "coords": "a5a8eddb068fa28980408627a9b351e2aee8b9c7dd68af24d6c120ddc8dae1d6"
+  },
+  "Planter": {
+   "group": "Rue du Port | french doors",
+   "part": "Planter",
+   "vertices": 96,
+   "sampleSpan": [
+    1.82,
+    1.82,
+    1.3104
+   ],
+   "span": [
+    10.02,
+    1.82,
+    1.3104
+   ],
+   "bevel": 0,
+   "coords": "2e25960e9ca5338e8a3ea3b8be9900ebba8f3b2afb0733191b3a93455958a711"
+  },
+  "Planter rim": {
+   "group": "Rue du Port | french doors",
+   "part": "Planter rim",
+   "vertices": 96,
+   "sampleSpan": [
+    1.983799,
+    1.983803,
+    0.33
+   ],
+   "span": [
+    10.1838,
+    1.983803,
+    0.33
+   ],
+   "bevel": 0,
+   "coords": "f2cb829b36918447fd6d83d7796dc889731f042600e98a75d6737a1834bf790a"
+  },
+  "Peat": {
+   "group": "Rue du Port | french doors",
+   "part": "Peat",
+   "vertices": 96,
+   "sampleSpan": [
+    1.7472,
+    1.7472,
+    0.06
+   ],
+   "span": [
+    9.947201,
+    1.7472,
+    0.06
+   ],
+   "bevel": 0,
+   "coords": "97c0b0c2dc62160dc8965748cb0268f8e6cb45b591a9d671f18d2ce4b6e51230"
+  },
+  "Reveal shadow.002": {
+   "group": "Rue du Port | oriels",
+   "part": "Reveal shadow",
+   "vertices": 48,
+   "sampleSpan": [
+    0.240002,
+    5.344,
+    5.6
+   ],
+   "span": [
+    0.240002,
+    26.944,
+    20.459999
+   ],
+   "bevel": 0,
+   "coords": "f87628424b421fcfb0662374d6468f137f6b170a17dc8321e7056e00eda84290"
+  },
+  "Lower glazing.002": {
+   "group": "Rue du Port | oriels",
+   "part": "Lower glazing",
+   "vertices": 48,
+   "sampleSpan": [
+    0.079998,
+    5.120001,
+    3.976
+   ],
+   "span": [
+    0.079998,
+    26.720001,
+    18.093599
+   ],
+   "bevel": 0,
+   "coords": "2d061a4813e80dca8cd1a8f71056989fd390f061482373709dd3ef9c1837ec87"
+  },
+  "Clerestory.002": {
+   "group": "Rue du Port | oriels",
+   "part": "Clerestory",
+   "vertices": 48,
+   "sampleSpan": [
+    0.079998,
+    5.120001,
+    1.624
+   ],
+   "span": [
+    0.079998,
+    26.720001,
+    16.483999
+   ],
+   "bevel": 0,
+   "coords": "5e971887684e0e952d1e7bb9490482a886ee0138e7cd8a3f4f61ba50f95bc418"
+  },
+  "Stone jamb.002": {
+   "group": "Rue du Port | oriels",
+   "part": "Stone jamb",
+   "vertices": 96,
+   "sampleSpan": [
+    0.645,
+    0.416,
+    5.8
+   ],
+   "span": [
+    0.645,
+    27.571999,
+    20.66
+   ],
+   "bevel": 0.044,
+   "coords": "37ab5c6e7e47f5aa4c413080a44bd4b505c4df681639721b9bdce6772194b600"
+  },
+  "Window stile.002": {
+   "group": "Rue du Port | oriels",
+   "part": "Window stile",
+   "vertices": 96,
+   "sampleSpan": [
+    0.261002,
+    0.176003,
+    5.6
+   ],
+   "span": [
+    0.261002,
+    26.767998,
+    20.459999
+   ],
+   "bevel": 0.02,
+   "coords": "a46d2123e32a5d4a315c67b2d1daec308c113c9fffc501a216b83de04a24658d"
+  },
+  "Sash rail.002": {
+   "group": "Rue du Port | oriels",
+   "part": "Sash rail",
+   "vertices": 192,
+   "sampleSpan": [
+    0.194401,
+    5.120001,
+    0.1377
+   ],
+   "span": [
+    0.194401,
+    26.720001,
+    20.597702
+   ],
+   "bevel": 0.0176,
+   "coords": "60a3777925bfce460da163c402f50ef800bfe53aa90238d03f0c32393847998d"
+  },
+  "Mullion.002": {
+   "group": "Rue du Port | oriels",
+   "part": "Mullion",
+   "vertices": 48,
+   "sampleSpan": [
+    0.202499,
+    0.186298,
+    5.6
+   ],
+   "span": [
+    0.202499,
+    21.786301,
+    20.459999
+   ],
+   "bevel": 0.016,
+   "coords": "bcb7119e4e9c806f6268297ccf41eb892a24397001db71b78aff98e31ae8ff6b"
+  },
+  "Drip sill.002": {
+   "group": "Rue du Port | oriels",
+   "part": "Drip sill",
+   "vertices": 48,
+   "sampleSpan": [
+    1.201504,
+    6.580441,
+    0.352
+   ],
+   "span": [
+    1.201504,
+    28.180443,
+    12.652
+   ],
+   "bevel": 0.064,
+   "coords": "43fc47eb83d5bb970b5083548324515614f633f07b077ea4699fb55f96369d71"
+  },
+  "Fanlight.001": {
+   "group": "Rue du Port | oriels",
+   "part": "Fanlight",
+   "vertices": 150,
+   "sampleSpan": [
+    0.130001,
+    5.120001,
+    2.56
+   ],
+   "span": [
+    0.130001,
+    26.720001,
+    2.56
+   ],
+   "bevel": 0,
+   "coords": "116b5c5644e66b0eca7173688d87976ae90db541b238d598a2e482bf31c60903"
+  },
+  "Arch voussoirs.001": {
+   "group": "Rue du Port | oriels",
+   "part": "Arch voussoirs",
+   "vertices": 480,
+   "sampleSpan": [
+    0.671501,
+    0.471518,
+    0.469303
+   ],
+   "span": [
+    0.671501,
+    27.599998,
+    3.0
+   ],
+   "bevel": 0.02,
+   "coords": "474c3f0566a90957344dd8770de23822b4fe5cf706a71a1a14b2ebee476fe2e3"
+  },
+  "Keystone.001": {
+   "group": "Rue du Port | oriels",
+   "part": "Keystone",
+   "vertices": 24,
+   "sampleSpan": [
+    0.769497,
+    0.809998,
+    0.793799
+   ],
+   "span": [
+    0.769497,
+    22.409998,
+    0.793799
+   ],
+   "bevel": 0.032,
+   "coords": "3f766b27a500274bd28260350bba8c74047b1f2b37ecc93d8c3bcdb55bcddff7"
+  },
+  "Radial muntin.001": {
+   "group": "Rue du Port | oriels",
+   "part": "Radial muntin",
+   "vertices": 300,
+   "sampleSpan": [
+    0.143581,
+    2.290464,
+    1.407203
+   ],
+   "span": [
+    0.145603,
+    26.107491,
+    2.623602
+   ],
+   "bevel": 0,
+   "coords": "e4e08277cacc8fc9abf32aca857aa2cf0751cf4421a80d6d105d9b4a3e9ecf8c"
+  },
+  "Hinged shutter": {
+   "group": "Rue du Port | oriels",
+   "part": "Hinged shutter",
+   "vertices": 48,
+   "sampleSpan": [
+    0.34,
+    1.82,
+    8.16
+   ],
+   "span": [
+    0.34,
+    31.620001,
+    8.16
+   ],
+   "bevel": 0.05,
+   "coords": "36d36a742c07796b3f5b8cde87de6756a53a9f60d999f275d86971405a143c39"
+  },
+  "Louvre": {
+   "group": "Rue du Port | oriels",
+   "part": "Louvre",
+   "vertices": 960,
+   "sampleSpan": [
+    0.170998,
+    1.399998,
+    0.208
+   ],
+   "span": [
+    0.170998,
+    31.199999,
+    7.237999
+   ],
+   "bevel": 0.028,
+   "coords": "e2fa63a091ff3b0a63a44ea168c5e8b5d778c1a55681deffcf0093684f7dd9c0"
+  },
+  "Shutter pintle": {
+   "group": "Rue du Port | oriels",
+   "part": "Shutter pintle",
+   "vertices": 96,
+   "sampleSpan": [
+    0.120003,
+    0.559998,
+    0.130001
+   ],
+   "span": [
+    0.120003,
+    29.059999,
+    7.23
+   ],
+   "bevel": 0,
+   "coords": "0a5049fb020ae8ebf23632c66d5bc672dd6aed6d28fe9e046a82965bb7b34cbc"
+  },
+  "Lintel.002": {
+   "group": "Rue du Port | oriels",
+   "part": "Lintel",
+   "vertices": 24,
+   "sampleSpan": [
+    0.835197,
+    6.266197,
+    0.4
+   ],
+   "span": [
+    0.835197,
+    27.866198,
+    0.4
+   ],
+   "bevel": 0.052,
+   "coords": "226b154fb8fd58922541e4e93432604451e393dc31a8a69db4540d6e4d5a540e"
+  },
+  "Window hood.001": {
+   "group": "Rue du Port | oriels",
+   "part": "Window hood",
+   "vertices": 24,
+   "sampleSpan": [
+    1.158398,
+    7.051899,
+    0.2673
+   ],
+   "span": [
+    1.158398,
+    28.651901,
+    0.2673
+   ],
+   "bevel": 0.056,
+   "coords": "fc1002d746b795af7d514cfff27d95f8167184e3b3a7079bcb9cdbefc1a20600"
+  },
+  "Console.001": {
+   "group": "Rue du Port | oriels",
+   "part": "Console",
+   "vertices": 48,
+   "sampleSpan": [
+    0.648003,
+    0.464005,
+    0.680401
+   ],
+   "span": [
+    0.648003,
+    27.184002,
+    0.680401
+   ],
+   "bevel": 0.056,
+   "coords": "f6848016487f5fcbe06518620907bc790672daa4a731e1cd5549fab568c51be3"
+  },
+  "Flower box.001": {
+   "group": "Rue du Port | oriels",
+   "part": "Flower box",
+   "vertices": 24,
+   "sampleSpan": [
+    1.309998,
+    5.940001,
+    0.999999
+   ],
+   "span": [
+    1.309998,
+    27.540001,
+    0.999999
+   ],
+   "bevel": 0.08,
+   "coords": "5fe97e40b6f332a135c8954ce8e6884c9642a2f69e7e108c9882e67e8e42e1e3"
+  },
+  "Rim.001": {
+   "group": "Rue du Port | oriels",
+   "part": "Rim",
+   "vertices": 24,
+   "sampleSpan": [
+    1.525253,
+    6.190001,
+    0.2916
+   ],
+   "span": [
+    1.525253,
+    27.790001,
+    0.2916
+   ],
+   "bevel": 0.04,
+   "coords": "d90cecf2373ca37eb24657ac6dc7e7a7194939b6f656a5fbaf511bf6d285f793"
+  },
+  "Box strap.001": {
+   "group": "Rue du Port | oriels",
+   "part": "Box strap",
+   "vertices": 48,
+   "sampleSpan": [
+    1.75,
+    0.151997,
+    1.199999
+   ],
+   "span": [
+    1.75,
+    25.553598,
+    1.199999
+   ],
+   "bevel": 0.016,
+   "coords": "6564cbaef23284419377436fde1c08d410ba39f9cc615f8241c61e5607b23cce"
+  },
+  "Clipped shrub.002": {
+   "group": "Rue du Port | oriels",
+   "part": "Clipped shrub",
+   "vertices": 930,
+   "sampleSpan": [
+    0.2925,
+    0.438751,
+    0.058216
+   ],
+   "span": [
+    1.169998,
+    27.522001,
+    0.89679
+   ],
+   "bevel": 0,
+   "coords": "222e7f49fceb2dc3ccfef9c0bb10d556c048cbc1dc9f2264e362736332068a3f"
+  },
+  "Folded foliage.002": {
+   "group": "Rue du Port | oriels",
+   "part": "Folded foliage",
+   "vertices": 3750,
+   "sampleSpan": [
+    0.54681,
+    1.126328,
+    0.234459
+   ],
+   "span": [
+    2.433144,
+    28.451843,
+    2.644478
+   ],
+   "bevel": 0,
+   "coords": "5dfcc18d36a794a428cafba3a01e49caf9f050ec67f4e20011fc68cf40c7ea32"
+  },
+  "Petals.001": {
+   "group": "Rue du Port | oriels",
+   "part": "Petals",
+   "vertices": 3850,
+   "sampleSpan": [
+    0.239998,
+    0.27713,
+    0.067499
+   ],
+   "span": [
+    1.577507,
+    27.866592,
+    0.837866
+   ],
+   "bevel": 0,
+   "coords": "26293161b220a07d03ad97adc3fbcbcfb0e98e2d94476ffaa27509092bc813c3"
+  },
+  "Pollen.001": {
+   "group": "Rue du Port | oriels",
+   "part": "Pollen",
+   "vertices": 770,
+   "sampleSpan": [
+    0.157501,
+    0.181866,
+    0.0425
+   ],
+   "span": [
+    1.23822,
+    27.527111,
+    0.679411
+   ],
+   "bevel": 0,
+   "coords": "64c8b5be8c2bb7f36d60685059b655ae15584cff01b9e7deb0d17f9790a2505e"
+  },
+  "Wrought rail.002": {
+   "group": "Rue du Port | oriels",
+   "part": "Wrought rail",
+   "vertices": 48,
+   "sampleSpan": [
+    0.182602,
+    6.370001,
+    0.1577
+   ],
+   "span": [
+    0.182602,
+    27.970001,
+    2.4777
+   ],
+   "bevel": 0.028,
+   "coords": "251ba207591e6c96098faafad0e565928fa1d9924464fe6eda724b3d48914363"
+  },
+  "Iron baluster.002": {
+   "group": "Rue du Port | oriels",
+   "part": "Iron baluster",
+   "vertices": 192,
+   "sampleSpan": [
+    0.151062,
+    0.151062,
+    2.66
+   ],
+   "span": [
+    0.151062,
+    27.901062,
+    2.66
+   ],
+   "bevel": 0,
+   "coords": "e378cc9d50a1dc8ea85e84e8d4f108a82b22edc5de41c2fe8d128be3c98c253a"
+  },
+  "Gilt finial.002": {
+   "group": "Rue du Port | oriels",
+   "part": "Gilt finial",
+   "vertices": 168,
+   "sampleSpan": [
+    0.075546,
+    0.143696,
+    0.035599
+   ],
+   "span": [
+    0.244469,
+    25.54705,
+    0.3728
+   ],
+   "bevel": 0,
+   "coords": "b8a08c3e02a5bb76940c4c659e365760b6ece4148bb36a72b2129f23d97a6109"
+  },
+  "Iron scroll.001": {
+   "group": "Rue du Port | oriels",
+   "part": "Iron scroll",
+   "vertices": 2880,
+   "sampleSpan": [
+    0.107868,
+    0.173279,
+    0.347065
+   ],
+   "span": [
+    0.110222,
+    27.644953,
+    2.681003
+   ],
+   "bevel": 0,
+   "coords": "8d0e0f3e39505fe7529fb4205e1ffb672ac570e5bd47fe720e142e8098c279bb"
+  },
+  "Honed flagstones": {
+   "group": "Town garden",
+   "part": "Honed flagstones",
+   "vertices": 176,
+   "sampleSpan": [
+    3.705,
+    2.621666,
+    0.204864
+   ],
+   "span": [
+    32.955002,
+    11.255001,
+    0.219874
+   ],
+   "bevel": 0.063,
+   "coords": "ce4dc0a532a10e54c1169c7d0f1a84347f561de8d4a7ba09a2f756f60542bc26"
+  },
+  "Hedge": {
+   "group": "Town garden",
+   "part": "Hedge",
+   "vertices": 8,
+   "sampleSpan": [
+    22.999998,
+    1.68,
+    2.0
+   ],
+   "span": [
+    22.999998,
+    1.68,
+    2.0
+   ],
+   "bevel": 0.32,
+   "coords": "990deab3989619ba8eaf79063da847139498957a0ec35b700fd6d70cff9ddb4d"
+  },
+  "Clipped shrub.003": {
+   "group": "Town garden",
+   "part": "Clipped shrub",
+   "vertices": 1550,
+   "sampleSpan": [
+    0.70875,
+    0.4725,
+    0.077595
+   ],
+   "span": [
+    44.672501,
+    37.442497,
+    16.8291
+   ],
+   "bevel": 0,
+   "coords": "f8facfa174776f809a0773ce43eed5d616588a0fdeac79b6d78e2be2d26d841d"
+  },
+  "Folded foliage.003": {
+   "group": "Town garden",
+   "part": "Folded foliage",
+   "vertices": 9640,
+   "sampleSpan": [
+    1.50382,
+    1.382359,
+    0.421868
+   ],
+   "span": [
+    45.887337,
+    38.380699,
+    16.431339
+   ],
+   "bevel": 0,
+   "coords": "49e7820884a33ffad6aee13290a1cc77848927ec64a7fc60e2583b265c851bef"
+  },
+  "Petals.002": {
+   "group": "Town garden",
+   "part": "Petals",
+   "vertices": 6230,
+   "sampleSpan": [
+    0.277128,
+    0.239998,
+    0.0675
+   ],
+   "span": [
+    44.845371,
+    37.331814,
+    3.02374
+   ],
+   "bevel": 0,
+   "coords": "eb2f60a22e4031c2c72bc8cbba200323bb77043301e6b7416967881dfa566f2f"
+  },
+  "Pollen.002": {
+   "group": "Town garden",
+   "part": "Pollen",
+   "vertices": 1246,
+   "sampleSpan": [
+    0.181866,
+    0.157501,
+    0.0425
+   ],
+   "span": [
+    44.50589,
+    36.992527,
+    2.846157
+   ],
+   "bevel": 0,
+   "coords": "ec01a68b411e8050469e57423a6c287eca6b523ec1ff4a6ca671da6f94e57eeb"
+  },
+  "Planter.001": {
+   "group": "Town garden",
+   "part": "Planter",
+   "vertices": 144,
+   "sampleSpan": [
+    2.699997,
+    2.700001,
+    1.944
+   ],
+   "span": [
+    2.699997,
+    24.699999,
+    1.944
+   ],
+   "bevel": 0,
+   "coords": "7a63c14543beb1bd4720d62a1c6ffab4db4f5185c4c07ee1cc109869065b0339"
+  },
+  "Planter rim.001": {
+   "group": "Town garden",
+   "part": "Planter rim",
+   "vertices": 144,
+   "sampleSpan": [
+    2.943001,
+    2.943001,
+    0.33
+   ],
+   "span": [
+    2.943001,
+    24.943001,
+    0.33
+   ],
+   "bevel": 0,
+   "coords": "f805bae0a5687ee54c971da8fef7e152831f96ee5706b8b43e96a8f7a5a240b6"
+  },
+  "Peat.001": {
+   "group": "Town garden",
+   "part": "Peat",
+   "vertices": 144,
+   "sampleSpan": [
+    2.592003,
+    2.591999,
+    0.06
+   ],
+   "span": [
+    2.592003,
+    24.592001,
+    0.06
+   ],
+   "bevel": 0,
+   "coords": "8946a780ec3b30b61a9b4e8dd2b5ab2ef4cc6b3a765112de447a1a91881485a8"
+  },
+  "Cypress trunk": {
+   "group": "Town garden",
+   "part": "Cypress trunk",
+   "vertices": 48,
+   "sampleSpan": [
+    0.88,
+    0.879997,
+    7.65
+   ],
+   "span": [
+    0.88,
+    0.879997,
+    7.65
+   ],
+   "bevel": 0,
+   "coords": "65e1c35689161f32d92e96a4edf0b181ccac349656bdee155674fe86d83f98d5"
+  }
+ }
+}

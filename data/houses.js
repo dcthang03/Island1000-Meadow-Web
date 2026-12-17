@@ -2,8 +2,11 @@
 // Giữ thứ tự để những nhà đã xây vẫn trỏ tới mẫu cũ.
 // frame = [mép trên, mép dưới] của nhà, dùng để đặt camera.
 // Khi thay ảnh HD, thêm thuộc tính updateMap: true vào dòng đó để cập nhật cả bản đồ.
-const houseAtlas = "assets/models/houses/atlas.webp";
-const glassFile = "assets/models/houses/windows.webp";
+// Đổi thành false để dùng lại ảnh gốc trên đảo.
+const useBlenderHouses = true;
+const artRoot = "assets/models/" + artVersion + "/";
+const houseAtlas = useBlenderHouses ? artRoot + "houses-blender/city.webp" : "assets/models/houses/atlas.webp";
+const glassFile = useBlenderHouses ? artRoot + "houses-blender/city-lights.webp" : "assets/models/houses/windows.webp";
 const houseModels = {
   2: [
     { name: "Nhà vườn · Nắng", file: "assets/models/houses/2x2/01-nha-vuon-nang.webp", frame: [-18.5, 56.0] },
@@ -85,3 +88,22 @@ const houseModels = {
     { name: "Khu nhà vườn · Trăng", file: "assets/models/houses/4x4/25-khu-nha-vuon-trang.webp", frame: [-42.5, 113.5] }
   ]
 };
+
+if (useBlenderHouses) {
+  for (const n of [2, 4]) houseModels[n].forEach((item, m) => {
+    item.file = item.file.replace("assets/models/houses/", artRoot + "houses-blender/");
+    item.lights = item.file.replace(n + "x" + n + "/", "lights/");
+    item.frame = houseFrames[n][m];
+  });
+  landmarks.forEach((place, id) => {
+    place.day = place.day.replace("assets/models/landmarks/", artRoot + "landmarks-blender/");
+    place.lights = place.lights.replace("assets/models/landmarks/", artRoot + "landmarks-blender/");
+    place.bounds = civicBounds[id];
+  });
+  wharfFiles.forEach((file, i) => {
+    wharfFiles[i] = file.replace("assets/models/harbor/", artRoot + "harbor-blender/");
+  });
+}
+const shipLightFiles = useBlenderHouses
+  ? wharfFiles.slice(2).map(file => file.replace(".webp", "-lights.webp"))
+  : [];

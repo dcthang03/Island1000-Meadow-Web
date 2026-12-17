@@ -1,0 +1,7 @@
+[
+  {"id":"cottage", "name":"01-nha-vuon-nang", "size":2, "seed":100001, "blocks":[[5,6,28,28,1]]},
+  {"id":"town", "name":"02-nha-pho-nang", "size":2, "seed":100002, "blocks":[[5,6,40,33,2]]},
+  {"id":"brick", "name":"03-nha-gach-nang", "size":2, "seed":100003, "blocks":[[6,5,34,31,2]]},
+  {"id":"villa", "name":"01-biet-thu-nang", "size":4, "seed":100004, "blocks":[[9,9,73,37,2],[9,46,32,36,1]], "pool":[47,56,41,30]},
+  {"id":"mansion", "name":"04-dinh-thu-nang", "size":4, "seed":100005, "blocks":[[10,10,79,32,2],[10,42,24,39,1],[65,42,24,39,1]], "pool":[40,52,19,22]}
+]

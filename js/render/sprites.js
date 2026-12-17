@@ -20,6 +20,10 @@ async function initRenderer() {
     const app = new PIXI.Application()
     await app.init({canvas: gpuCanvas, preference: 'webgl', autoStart: false, backgroundAlpha: 0, width: innerWidth, height: innerHeight, resolution: ratio, autoDensity: true, antialias: false, sharedTicker: false})
     const base = PIXI.Texture.from(sheet)
+    // Use the same source for every atlas frame. Trilinear filtering reduces
+    // subpixel shimmer on railings, glazing and roof tiles in the island view.
+    base.source.autoGenerateMipmaps = true
+    base.source.style.mipmapFilter = 'linear'
     const frames = new Map()
     for (let n of [2, 4]) {
       for (let i = 0; i < houseModels[n].length; i++) {
@@ -41,6 +45,7 @@ async function initRenderer() {
 function startSprites(W, H) {
   usedSprites = 0
   if (!gpu) return
+  gpu.showHD = false
   const {app} = gpu
   if (app.screen.width !== W || app.screen.height !== H || app.renderer.resolution !== ratio) app.renderer.resize(W, H, ratio)
   app.stage.position.set(W / 2 + X, H / 2 + Y)
@@ -49,22 +54,35 @@ function startSprites(W, H) {
 
 function drawSprite(n, m, x, y, alpha, hd, k = 1) {
   const tex = hd ? (hdTex ??= PIXI.Texture.from(hdImage)) : gpu.frames.get(n + ':' + m)
-  let item = gpu.pool[usedSprites]
-  if (!item) {
-    item = new PIXI.Sprite(tex)
-    gpu.pool.push(item)
-    gpu.app.stage.addChild(item)
+  const stage = gpu.app.stage
+  let item
+  if (hd) {
+    // Nhà đang ghé thăm luôn vẽ cuối. Tách nó khỏi các sprite dùng chung atlas
+    // để Pixi bỏ lệnh vẽ cũ trước khi giải phóng texture HD ở lần thăm tiếp.
+    item = gpu.hdSprite ??= new PIXI.Sprite(tex)
+    gpu.showHD = true
+    if (stage.children.at(-1) !== item) stage.addChild(item)
+  } else {
+    item = gpu.pool[usedSprites++]
+    if (!item) {
+      item = new PIXI.Sprite(tex)
+      gpu.pool.push(item)
+      stage.addChild(item)
+    }
   }
   item.texture = tex;
   item.alpha = alpha;
   item.visible = true
   item.position.set(x, y);
   item.scale.set(k * (hd ? .125 : .5))
-  usedSprites++
 }
 
 function finishSprites() {
   if (!gpu) return
+  if (gpu.hdSprite && !gpu.showHD) {
+    gpu.hdSprite.destroy()
+    gpu.hdSprite = null
+  }
   for (let i = usedSprites; i < gpu.pool.length; i++) gpu.pool[i].visible = false
   gpuCanvas.hidden = houses.hidden
   try {

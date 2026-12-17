@@ -1,0 +1,39 @@
+{
+  "lock": {
+    "blender/models/2x2/01-nha-vuon-nang.blend": "5c63dd4158bfd625642120806d4ac61e10809797415c4b3acc47424e4e5f78d4",
+    "blender/renders/hd/cottage.png": "2910c49c5be50e8328ab181e2228c95dfc446b156500a30211cf7f22fe9b7698",
+    "blender/renders/lights/cottage.png": "42e41f486ca91b29f1c2ab896115aea07639df9cf472dadc3ac78fb260a11dd2",
+    "assets/models/houses-blender/2x2/01-nha-vuon-nang.webp": "37ea6653b57865415ec9f5f50e354908a67b72648d9d05e6f026a20fcf1f36a7",
+    "assets/models/houses-blender/lights/01-nha-vuon-nang.webp": "b1bb65533520116dca5d866316348f47f2737cf4e37c9eb95b42f05cb1c201ba",
+    "blender/models/2x2/02-nha-pho-nang.blend": "cbde226c25ff5405652fd958f892e67a9a73c3e2c967a02ce07d4fd32d8d6542",
+    "blender/renders/hd/town.png": "e9eccd93b588fbac63d967442c824bd127568608c0370300898c24fdd7f35564",
+    "blender/renders/lights/town.png": "ad4dffc9c2760f43ad27d3c3e3a8cc025b6639904e6580df8d0b377e82edf5f3",
+    "assets/models/houses-blender/2x2/02-nha-pho-nang.webp": "732ad69b65c8af9f0cb258c395fc57d9e6c35627b35b362b2572e98e3e4df048",
+    "assets/models/houses-blender/lights/02-nha-pho-nang.webp": "06fd4349b3c319682d38d693f8f1687074a5090f2198715352f60e19714ea35a",
+    "blender/models/2x2/03-nha-gach-nang.blend": "ff0d1b05ee4e7aebb585c1f7dfab81d18503d24e5c0eca106e26a796a7cbabb7",
+    "blender/renders/hd/brick.png": "5a15533dde255fcee8bb8c9b4a8c49d33607e2e1bb74109fa06e45ba089df0c9",
+    "blender/renders/lights/brick.png": "fab9a0199200e04303279ca98cfb00beb3a7b5f22eff6e3b46e66096c4e1d523",
+    "assets/models/houses-blender/2x2/03-nha-gach-nang.webp": "3a8789a58cdbb90848cc788778e32407febd4331a429d9c817752f37676912d5",
+    "assets/models/houses-blender/lights/03-nha-gach-nang.webp": "a8384e4372779399bdddea41b8dc3045df234a086b112c5ba041c108edde6fd6",
+    "blender/models/4x4/01-biet-thu-nang.blend": "5644306a28e10540636cb6f052af5d5bacb75d87a2b217176463a4b15c88bde9",
+    "blender/renders/hd/villa.png": "9424fe993a449d53e46ebdffab1c0a270b3515b74ef5134a424744bdcdc847f0",
+    "blender/renders/lights/villa.png": "fcbd0f46b99932ea075eaea63e65eed40e64270ebb1880d99976b9f6577b55d5",
+    "assets/models/houses-blender/4x4/01-biet-thu-nang.webp": "5bdcc6bee569eb0aa1c1f6b12c6099199332ef8b00e1f6dc7b7adea171478f4d",
+    "assets/models/houses-blender/lights/01-biet-thu-nang.webp": "fa79dc73790a190c356fcbfd962c3371164b7cc41bb8b869fe89c9be296cb2a9",
+    "blender/models/4x4/04-dinh-thu-nang.blend": "555941645bb87824cd391b12faa041997f865fb2002105b009f78d6221d0ad8d",
+    "blender/renders/hd/mansion.png": "0102c0ad7d1eb06fa7b71c36db67a2d962aa467ef31a4edaf0a928237e7df4cc",
+    "blender/renders/lights/mansion.png": "163c3b22cacec6a973c52db3e11b2f04920ea94a8e70c86c34afc6f6712f6a5b",
+    "assets/models/houses-blender/4x4/04-dinh-thu-nang.webp": "8e0aa5e8516f72e0b361f1d5a58d4ee6a9fe859a05e6753395b816f5fcbb7791",
+    "assets/models/houses-blender/lights/04-dinh-thu-nang.webp": "86a1076b89bb24797ce0abbb70ba0845f39ef0d21fb6fa36e5c5ed9673e768de"
+  },
+  "size": {
+    "assets": 26580169,
+    "js": 146597,
+    "css": 36761,
+    "data": 83840,
+    "vendor": 666835,
+    "index.html": 10086,
+    "catalog.html": 2377,
+    "blender-preview.html": 2206
+  }
+}

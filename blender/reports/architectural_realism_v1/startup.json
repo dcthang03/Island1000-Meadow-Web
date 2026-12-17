@@ -1,0 +1,34 @@
+[
+  {
+    "overlay": "dust",
+    "atlas": "http://127.0.0.1:8000/assets/models/architectural_realism_v1/houses-blender/city.webp",
+    "ready": 1586,
+    "webgl": "PixiJS WebGL",
+    "individual": 0,
+    "cold": true
+  },
+  {
+    "overlay": "dust",
+    "atlas": "http://127.0.0.1:8000/assets/models/architectural_realism_v1/houses-blender/city.webp",
+    "ready": 781,
+    "webgl": "PixiJS WebGL",
+    "individual": 0,
+    "cold": true
+  },
+  {
+    "overlay": "dust",
+    "atlas": "http://127.0.0.1:8000/assets/models/architectural_realism_v1/houses-blender/city.webp",
+    "ready": 300,
+    "webgl": "PixiJS WebGL",
+    "individual": 0,
+    "cold": false
+  },
+  {
+    "overlay": "dust",
+    "atlas": "http://127.0.0.1:8000/assets/models/architectural_realism_v1/houses-blender/city.webp",
+    "ready": 308,
+    "webgl": "PixiJS WebGL",
+    "individual": 0,
+    "cold": false
+  }
+]

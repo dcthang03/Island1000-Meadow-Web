@@ -1,0 +1,180 @@
+{
+  "art_version": "architectural_realism_v1",
+  "approved": {
+    "cottage": {
+      "blend": "6c06657c9765a4fef2514c17aa3620a8e054310d6f0d7c354165f166b8c0d48f",
+      "png": "d383848777ac0b3f3be763a23de11c5ac5ef15f9b7395eb1022bd4500e022570"
+    },
+    "town": {
+      "blend": "b60a4c2c81cf9e0b0443f58762d0b498f11fb0768d37e76201011b660c64832d",
+      "png": "e958ade9325f67cfa70f386dc08a8a2b50aab164d3c1191085d7f7b0840b13dd"
+    },
+    "villa": {
+      "blend": "a59deaa1a6eb2e5e361f2b3e008ab529478048a42068486c99f2df4cc8a5360a",
+      "png": "6c31a44324d413ab89bcdc41e2a7979597ba9faf1ec74a027d75bc33f2e91683"
+    }
+  },
+  "profiles": {
+    "cottage": {
+      "fascia": 0.65,
+      "jamb": 0.62,
+      "bar": 0.56,
+      "column": 0.7,
+      "mould": 0.67,
+      "iron": 0.65,
+      "bevel": 0.55
+    },
+    "town": {
+      "fascia": 0.68,
+      "jamb": 0.66,
+      "bar": 0.62,
+      "column": 0.76,
+      "mould": 0.69,
+      "iron": 0.68,
+      "bevel": 0.61
+    },
+    "villa": {
+      "fascia": 0.69,
+      "jamb": 0.65,
+      "bar": 0.6,
+      "column": 0.77,
+      "mould": 0.72,
+      "iron": 0.63,
+      "bevel": 0.6
+    },
+    "civic": {
+      "fascia": 0.69,
+      "jamb": 0.65,
+      "bar": 0.6,
+      "column": 0.88,
+      "mould": 0.72,
+      "iron": 0.63,
+      "bevel": 0.6
+    },
+    "parliament": {
+      "fascia": 0.69,
+      "jamb": 0.65,
+      "bar": 0.6,
+      "column": 0.92,
+      "mould": 0.72,
+      "iron": 0.63,
+      "bevel": 0.6
+    },
+    "harbor": {
+      "fascia": 0.68,
+      "jamb": 0.66,
+      "bar": 0.62,
+      "column": 0.81,
+      "mould": 0.69,
+      "iron": 0.68,
+      "bevel": 0.61
+    },
+    "ships": {
+      "fascia": 0.68,
+      "jamb": 0.66,
+      "bar": 0.62,
+      "column": 0.84,
+      "mould": 0.69,
+      "iron": 0.68,
+      "bevel": 0.61
+    }
+  },
+  "details": {
+    "doorFrame": "mould",
+    "base": {
+      "jamb": 0.52, "stile": 0.22, "mullion": 0.23, "portal": 0.8,
+      "railing": 0.19, "fasciaWidth": 0.52, "fasciaHeight": 0.73,
+      "roofDeck": 0.5, "shingle": 0.18, "courseOverlap": 0.055,
+      "terraCourse": 1.46, "slateCourse": 1.12, "terraPitch": 1.07, "slatePitch": 1.54
+    },
+    "trim": 0.64,
+    "ridge": 0.78,
+    "gutter": 0.76,
+    "pipe": 0.77,
+    "scroll": 0.7,
+    "tileRoll": 0.83,
+    "beam": 0.84,
+    "balcony": 0.82
+  },
+  "surface": {
+    "roughness": {
+      "stone": 0.76,
+      "shingle": 0.59,
+      "Oak": 0.48,
+      "Walnut": 0.46,
+      "Brass": 0.31,
+      "Bronze": 0.4,
+      "Glazing": 0.21
+    },
+    "noiseRange": [
+      0.74,
+      1.24
+    ],
+    "bumpStrength": 0.46,
+    "aoNodes": 0,
+    "fastGI": false,
+    "contactShadows": "Cycles path tracing"
+  },
+  "lighting": {
+    "sky": [
+      0.72,
+      0.84,
+      1,
+      1
+    ],
+    "strength": 0.86,
+    "sun": [
+      1,
+      0.84,
+      0.66
+    ],
+    "energy": 4.4,
+    "angle": 8,
+    "direction": [
+      0.526,
+      0.206,
+      -1
+    ]
+  },
+  "color": {
+    "transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": 0.12
+  },
+  "camera": {
+    "type": "ORTHO",
+    "azimuth": 45,
+    "elevation": 35.2643897,
+    "ground": 0.53,
+    "mPerUnit": 0.25,
+    "housePixels": 8,
+    "houseFrames": {
+      "2": [
+        896,
+        1024,
+        68
+      ],
+      "4": [
+        1792,
+        1568,
+        80
+      ]
+    }
+  },
+  "render": {
+    "engine": "CYCLES",
+    "samples": 48,
+    "seed": "asset",
+    "denoise": true,
+    "adaptive": 0.025,
+    "bounces": 5,
+    "diffuse": 3,
+    "glossy": 2,
+    "clampIndirect": 4,
+    "transparent": true,
+    "lampSamples": 8,
+    "resize": "LANCZOS",
+    "quality": 94,
+    "method": 5
+  }
+}

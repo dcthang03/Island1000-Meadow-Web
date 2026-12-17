@@ -1,0 +1,3561 @@
+[
+  {
+    "id": "00-quoc-hoi",
+    "index": 0,
+    "kind": "parliament",
+    "phase": "B",
+    "seed": 150000,
+    "label": "Quốc hội Hải Đăng",
+    "placement": [
+      0,
+      -18,
+      1.69,
+      212,
+      121,
+      0
+    ],
+    "bounds": [
+      -118.8,
+      -126.8,
+      118.8,
+      63.6
+    ]
+  },
+  {
+    "id": "01-thu-vien",
+    "index": 1,
+    "kind": "landmarks",
+    "phase": "C",
+    "seed": 150001,
+    "label": "Thư viện Hải Âu",
+    "placement": [
+      -378,
+      -126,
+      1.47,
+      152,
+      105,
+      0
+    ],
+    "bounds": [
+      -92,
+      -86.4,
+      92,
+      49.2
+    ]
+  },
+  {
+    "id": "02-dai-thien-van",
+    "index": 2,
+    "kind": "landmarks",
+    "phase": "C",
+    "seed": 150002,
+    "label": "Đài thiên văn Kinh Tuyến",
+    "placement": [
+      -126,
+      -378,
+      1.51,
+      147,
+      105,
+      1
+    ],
+    "bounds": [
+      -90.4,
+      -98.4,
+      90.4,
+      48.4
+    ]
+  },
+  {
+    "id": "03-bao-tang",
+    "index": 3,
+    "kind": "landmarks",
+    "phase": "C",
+    "seed": 150003,
+    "label": "Bảo tàng Hình Khối",
+    "placement": [
+      126,
+      -378,
+      1.49,
+      156,
+      113,
+      0
+    ],
+    "bounds": [
+      -96.4,
+      -73.6,
+      96.4,
+      51.2
+    ]
+  },
+  {
+    "id": "04-nhac-vien",
+    "index": 4,
+    "kind": "landmarks",
+    "phase": "C",
+    "seed": 150004,
+    "label": "Nhạc viện Sóng Vàng",
+    "placement": [
+      378,
+      -126,
+      1.47,
+      153,
+      112,
+      1
+    ],
+    "bounds": [
+      -94.8,
+      -84.4,
+      94.8,
+      50.8
+    ]
+  },
+  {
+    "id": "05-nha-thi-dau",
+    "index": 5,
+    "kind": "landmarks",
+    "phase": "C",
+    "seed": 150005,
+    "label": "Nhà thi đấu Vành Nguyệt",
+    "placement": [
+      -126,
+      378,
+      1.66,
+      167,
+      133,
+      1
+    ],
+    "bounds": [
+      -107.2,
+      -93.2,
+      107.2,
+      57.2
+    ]
+  },
+  {
+    "id": "06-quang-truong",
+    "index": 6,
+    "kind": "landmarks",
+    "phase": "C",
+    "seed": 150006,
+    "label": "Quảng trường Chuông Đồng",
+    "placement": [
+      126,
+      378,
+      1.46,
+      160,
+      113,
+      0
+    ],
+    "bounds": [
+      -98,
+      -122.4,
+      98,
+      52.4
+    ]
+  },
+  {
+    "id": "07-thien-vien",
+    "index": 7,
+    "kind": "landmarks",
+    "phase": "C",
+    "seed": 150007,
+    "label": "Thiền viện Tĩnh Liên",
+    "placement": [
+      -378,
+      126,
+      1.42,
+      143,
+      120,
+      1
+    ],
+    "bounds": [
+      -94.4,
+      -96,
+      94.4,
+      50.4
+    ]
+  },
+  {
+    "id": "08-vuon-thuc-vat",
+    "index": 8,
+    "kind": "landmarks",
+    "phase": "C",
+    "seed": 150008,
+    "label": "Vườn thực vật Lục Bảo",
+    "placement": [
+      378,
+      378,
+      1.49,
+      166,
+      113,
+      0
+    ],
+    "bounds": [
+      -100,
+      -72.4,
+      100,
+      53.2
+    ]
+  },
+  {
+    "id": "09-den-thien-cau",
+    "index": 9,
+    "kind": "landmarks",
+    "phase": "C",
+    "seed": 150009,
+    "label": "Đền Thiên Cầu",
+    "placement": [
+      378,
+      126,
+      1.38,
+      143,
+      124,
+      1
+    ],
+    "bounds": [
+      -95.6,
+      -77.6,
+      95.6,
+      50.8
+    ]
+  },
+  {
+    "id": "quay",
+    "label": "Thương cảng Meadow",
+    "kind": "harbor",
+    "phase": "D",
+    "seed": 160000
+  },
+  {
+    "id": "steamship",
+    "label": "Tàu hơi nước Meadow",
+    "kind": "ships",
+    "phase": "E",
+    "seed": 170000
+  },
+  {
+    "size": 2,
+    "index": 0,
+    "label": "Nhà vườn · Nắng",
+    "name": "01-nha-vuon-nang",
+    "frame": [
+      -18.5,
+      56
+    ],
+    "blocks": [
+      [
+        5,
+        6,
+        28,
+        28,
+        1
+      ]
+    ],
+    "porches": [
+      [
+        5,
+        34,
+        17
+      ]
+    ],
+    "trees": [
+      [
+        42,
+        35,
+        23
+      ]
+    ],
+    "pools": [],
+    "id": "cottage",
+    "seed": 100001,
+    "kind": "2x2",
+    "phase": "A"
+  },
+  {
+    "size": 2,
+    "index": 1,
+    "label": "Nhà phố · Nắng",
+    "name": "02-nha-pho-nang",
+    "frame": [
+      -26,
+      56
+    ],
+    "blocks": [
+      [
+        5,
+        6,
+        40,
+        33,
+        2
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [],
+    "id": "town",
+    "seed": 100002,
+    "kind": "2x2",
+    "phase": "A"
+  },
+  {
+    "size": 2,
+    "index": 2,
+    "label": "Nhà gạch · Nắng",
+    "name": "03-nha-gach-nang",
+    "frame": [
+      -31.5,
+      56
+    ],
+    "blocks": [
+      [
+        6,
+        5,
+        34,
+        31,
+        2
+      ]
+    ],
+    "porches": [
+      [
+        6,
+        36,
+        26
+      ]
+    ],
+    "trees": [],
+    "pools": [],
+    "id": "brick",
+    "seed": 100003,
+    "kind": "2x2",
+    "phase": "A"
+  },
+  {
+    "size": 2,
+    "index": 3,
+    "label": "Nhà hiên · Nắng",
+    "name": "04-nha-hien-nang",
+    "frame": [
+      -17,
+      56
+    ],
+    "blocks": [
+      [
+        5,
+        9,
+        40,
+        22,
+        1
+      ]
+    ],
+    "porches": [
+      [
+        5,
+        31,
+        40
+      ]
+    ],
+    "trees": [
+      [
+        39,
+        44,
+        14
+      ]
+    ],
+    "pools": [],
+    "id": "04-nha-hien-nang",
+    "seed": 102003,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 4,
+    "label": "Nhà lệch tầng · Nắng",
+    "name": "05-nha-lech-tang-nang",
+    "frame": [
+      -26,
+      56
+    ],
+    "blocks": [
+      [
+        4,
+        6,
+        23,
+        32,
+        2
+      ],
+      [
+        27,
+        10,
+        19,
+        28,
+        1
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [],
+    "id": "05-nha-lech-tang-nang",
+    "seed": 102004,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 5,
+    "label": "Nhà mái đôi · Nắng",
+    "name": "06-nha-mai-doi-nang",
+    "frame": [
+      -18,
+      56
+    ],
+    "blocks": [
+      [
+        4,
+        8,
+        20,
+        31,
+        1
+      ],
+      [
+        26,
+        8,
+        20,
+        31,
+        1
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [],
+    "id": "06-nha-mai-doi-nang",
+    "seed": 102005,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 6,
+    "label": "Nhà sân trong · Nắng",
+    "name": "07-nha-san-trong-nang",
+    "frame": [
+      -14.5,
+      56
+    ],
+    "blocks": [
+      [
+        4,
+        4,
+        40,
+        19,
+        1
+      ],
+      [
+        4,
+        23,
+        18,
+        18,
+        1
+      ]
+    ],
+    "porches": [],
+    "trees": [
+      [
+        35,
+        34,
+        20
+      ]
+    ],
+    "pools": [],
+    "id": "07-nha-san-trong-nang",
+    "seed": 102006,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 7,
+    "label": "Nhà sân thượng · Nắng",
+    "name": "08-nha-san-thuong-nang",
+    "frame": [
+      -18,
+      56
+    ],
+    "blocks": [
+      [
+        5,
+        6,
+        39,
+        32,
+        1
+      ],
+      [
+        9,
+        8,
+        24,
+        19,
+        2
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [],
+    "id": "08-nha-san-thuong-nang",
+    "seed": 102007,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 8,
+    "label": "Nhà góc · Nắng",
+    "name": "09-nha-goc-nang",
+    "frame": [
+      -26,
+      56
+    ],
+    "blocks": [
+      [
+        6,
+        5,
+        36,
+        22,
+        2
+      ],
+      [
+        20,
+        27,
+        22,
+        15,
+        1
+      ]
+    ],
+    "porches": [
+      [
+        6,
+        27,
+        13
+      ]
+    ],
+    "trees": [],
+    "pools": [],
+    "id": "09-nha-goc-nang",
+    "seed": 102008,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 9,
+    "label": "Nhà hồ bơi · Nắng",
+    "name": "10-nha-ho-boi-nang",
+    "frame": [
+      -20,
+      56
+    ],
+    "blocks": [
+      [
+        4,
+        4,
+        40,
+        20,
+        1
+      ],
+      [
+        4,
+        24,
+        19,
+        16,
+        1
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [
+      [
+        28,
+        25,
+        19,
+        21
+      ]
+    ],
+    "id": "10-nha-ho-boi-nang",
+    "seed": 102009,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 10,
+    "label": "Nhà vườn · Biển",
+    "name": "11-nha-vuon-bien",
+    "frame": [
+      -26,
+      56
+    ],
+    "blocks": [
+      [
+        5,
+        6,
+        29,
+        28,
+        2
+      ]
+    ],
+    "porches": [
+      [
+        5,
+        34,
+        17
+      ]
+    ],
+    "trees": [
+      [
+        42,
+        35,
+        23
+      ]
+    ],
+    "pools": [],
+    "id": "11-nha-vuon-bien",
+    "seed": 102010,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 11,
+    "label": "Nhà phố · Biển",
+    "name": "12-nha-pho-bien",
+    "frame": [
+      -39,
+      56
+    ],
+    "blocks": [
+      [
+        5,
+        6,
+        40,
+        33,
+        3
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [],
+    "id": "12-nha-pho-bien",
+    "seed": 102011,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 12,
+    "label": "Nhà gạch · Biển",
+    "name": "13-nha-gach-bien",
+    "frame": [
+      -44.5,
+      56
+    ],
+    "blocks": [
+      [
+        6,
+        5,
+        34,
+        31,
+        3
+      ]
+    ],
+    "porches": [
+      [
+        6,
+        36,
+        26
+      ]
+    ],
+    "trees": [],
+    "pools": [],
+    "id": "13-nha-gach-bien",
+    "seed": 102012,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 13,
+    "label": "Nhà hiên · Biển",
+    "name": "14-nha-hien-bien",
+    "frame": [
+      -30,
+      56
+    ],
+    "blocks": [
+      [
+        5,
+        9,
+        40,
+        22,
+        2
+      ]
+    ],
+    "porches": [
+      [
+        5,
+        31,
+        40
+      ]
+    ],
+    "trees": [
+      [
+        39,
+        44,
+        14
+      ]
+    ],
+    "pools": [],
+    "id": "14-nha-hien-bien",
+    "seed": 102013,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 14,
+    "label": "Nhà lệch tầng · Biển",
+    "name": "15-nha-lech-tang-bien",
+    "frame": [
+      -39,
+      56
+    ],
+    "blocks": [
+      [
+        4,
+        6,
+        23,
+        32,
+        3
+      ],
+      [
+        27,
+        10,
+        19,
+        28,
+        2
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [],
+    "id": "15-nha-lech-tang-bien",
+    "seed": 102014,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 15,
+    "label": "Nhà mái đôi · Biển",
+    "name": "16-nha-mai-doi-bien",
+    "frame": [
+      -31,
+      56
+    ],
+    "blocks": [
+      [
+        4,
+        8,
+        20,
+        31,
+        2
+      ],
+      [
+        26,
+        8,
+        20,
+        31,
+        2
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [],
+    "id": "16-nha-mai-doi-bien",
+    "seed": 102015,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 16,
+    "label": "Nhà sân trong · Biển",
+    "name": "17-nha-san-trong-bien",
+    "frame": [
+      -27.5,
+      56
+    ],
+    "blocks": [
+      [
+        4,
+        4,
+        40,
+        19,
+        2
+      ],
+      [
+        4,
+        23,
+        18,
+        18,
+        1
+      ]
+    ],
+    "porches": [],
+    "trees": [
+      [
+        35,
+        34,
+        20
+      ]
+    ],
+    "pools": [],
+    "id": "17-nha-san-trong-bien",
+    "seed": 102016,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 17,
+    "label": "Nhà sân thượng · Biển",
+    "name": "18-nha-san-thuong-bien",
+    "frame": [
+      -18,
+      56
+    ],
+    "blocks": [
+      [
+        5,
+        6,
+        39,
+        32,
+        1
+      ],
+      [
+        9,
+        8,
+        24,
+        19,
+        2
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [],
+    "id": "18-nha-san-thuong-bien",
+    "seed": 102017,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 18,
+    "label": "Nhà góc · Biển",
+    "name": "19-nha-goc-bien",
+    "frame": [
+      -39,
+      56
+    ],
+    "blocks": [
+      [
+        6,
+        5,
+        36,
+        22,
+        3
+      ],
+      [
+        20,
+        27,
+        22,
+        15,
+        1
+      ]
+    ],
+    "porches": [
+      [
+        6,
+        27,
+        13
+      ]
+    ],
+    "trees": [],
+    "pools": [],
+    "id": "19-nha-goc-bien",
+    "seed": 102018,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 19,
+    "label": "Nhà hồ bơi · Biển",
+    "name": "20-nha-ho-boi-bien",
+    "frame": [
+      -27.5,
+      56
+    ],
+    "blocks": [
+      [
+        4,
+        4,
+        40,
+        20,
+        2
+      ],
+      [
+        4,
+        24,
+        19,
+        16,
+        1
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [
+      [
+        28,
+        25,
+        19,
+        21
+      ]
+    ],
+    "id": "20-nha-ho-boi-bien",
+    "seed": 102019,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 20,
+    "label": "Nhà vườn · Thông",
+    "name": "21-nha-vuon-thong",
+    "frame": [
+      -18.5,
+      56
+    ],
+    "blocks": [
+      [
+        5,
+        6,
+        30,
+        28,
+        1
+      ]
+    ],
+    "porches": [
+      [
+        5,
+        34,
+        17
+      ]
+    ],
+    "trees": [
+      [
+        42,
+        35,
+        23
+      ]
+    ],
+    "pools": [],
+    "id": "21-nha-vuon-thong",
+    "seed": 102020,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 21,
+    "label": "Nhà phố · Thông",
+    "name": "22-nha-pho-thong",
+    "frame": [
+      -57.5,
+      56
+    ],
+    "blocks": [
+      [
+        5,
+        6,
+        40,
+        33,
+        4
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [],
+    "id": "22-nha-pho-thong",
+    "seed": 102021,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 22,
+    "label": "Nhà gạch · Thông",
+    "name": "23-nha-gach-thong",
+    "frame": [
+      -31.5,
+      56
+    ],
+    "blocks": [
+      [
+        6,
+        5,
+        34,
+        31,
+        2
+      ]
+    ],
+    "porches": [
+      [
+        6,
+        36,
+        26
+      ]
+    ],
+    "trees": [],
+    "pools": [],
+    "id": "23-nha-gach-thong",
+    "seed": 102022,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 23,
+    "label": "Nhà hiên · Thông",
+    "name": "24-nha-hien-thong",
+    "frame": [
+      -17,
+      56
+    ],
+    "blocks": [
+      [
+        5,
+        9,
+        40,
+        22,
+        1
+      ]
+    ],
+    "porches": [
+      [
+        5,
+        31,
+        40
+      ]
+    ],
+    "trees": [
+      [
+        39,
+        44,
+        14
+      ]
+    ],
+    "pools": [],
+    "id": "24-nha-hien-thong",
+    "seed": 102023,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 24,
+    "label": "Nhà lệch tầng · Thông",
+    "name": "25-nha-lech-tang-thong",
+    "frame": [
+      -26.5,
+      56
+    ],
+    "blocks": [
+      [
+        4,
+        6,
+        23,
+        32,
+        2
+      ],
+      [
+        27,
+        10,
+        19,
+        28,
+        1
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [],
+    "id": "25-nha-lech-tang-thong",
+    "seed": 102024,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 25,
+    "label": "Nhà mái đôi · Thông",
+    "name": "26-nha-mai-doi-thong",
+    "frame": [
+      -18,
+      56
+    ],
+    "blocks": [
+      [
+        4,
+        8,
+        20,
+        31,
+        1
+      ],
+      [
+        26,
+        8,
+        20,
+        31,
+        1
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [],
+    "id": "26-nha-mai-doi-thong",
+    "seed": 102025,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 26,
+    "label": "Nhà sân trong · Thông",
+    "name": "27-nha-san-trong-thong",
+    "frame": [
+      -14.5,
+      56
+    ],
+    "blocks": [
+      [
+        4,
+        4,
+        40,
+        19,
+        1
+      ],
+      [
+        4,
+        23,
+        18,
+        18,
+        1
+      ]
+    ],
+    "porches": [],
+    "trees": [
+      [
+        35,
+        34,
+        20
+      ]
+    ],
+    "pools": [],
+    "id": "27-nha-san-trong-thong",
+    "seed": 102026,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 27,
+    "label": "Nhà sân thượng · Thông",
+    "name": "28-nha-san-thuong-thong",
+    "frame": [
+      -18,
+      56
+    ],
+    "blocks": [
+      [
+        5,
+        6,
+        39,
+        32,
+        1
+      ],
+      [
+        9,
+        8,
+        24,
+        19,
+        2
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [],
+    "id": "28-nha-san-thuong-thong",
+    "seed": 102027,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 28,
+    "label": "Nhà góc · Thông",
+    "name": "29-nha-goc-thong",
+    "frame": [
+      -26,
+      56
+    ],
+    "blocks": [
+      [
+        6,
+        5,
+        36,
+        22,
+        2
+      ],
+      [
+        20,
+        27,
+        22,
+        15,
+        1
+      ]
+    ],
+    "porches": [
+      [
+        6,
+        27,
+        13
+      ]
+    ],
+    "trees": [],
+    "pools": [],
+    "id": "29-nha-goc-thong",
+    "seed": 102028,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 29,
+    "label": "Nhà hồ bơi · Thông",
+    "name": "30-nha-ho-boi-thong",
+    "frame": [
+      -20,
+      56
+    ],
+    "blocks": [
+      [
+        4,
+        4,
+        40,
+        20,
+        1
+      ],
+      [
+        4,
+        24,
+        19,
+        16,
+        1
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [
+      [
+        28,
+        25,
+        19,
+        21
+      ]
+    ],
+    "id": "30-nha-ho-boi-thong",
+    "seed": 102029,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 30,
+    "label": "Nhà vườn · Đào",
+    "name": "31-nha-vuon-dao",
+    "frame": [
+      -31.5,
+      56
+    ],
+    "blocks": [
+      [
+        5,
+        6,
+        31,
+        28,
+        2
+      ]
+    ],
+    "porches": [
+      [
+        5,
+        34,
+        17
+      ]
+    ],
+    "trees": [
+      [
+        42,
+        35,
+        23
+      ]
+    ],
+    "pools": [],
+    "id": "31-nha-vuon-dao",
+    "seed": 102030,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 31,
+    "label": "Nhà phố · Đào",
+    "name": "32-nha-pho-dao",
+    "frame": [
+      -26,
+      56
+    ],
+    "blocks": [
+      [
+        5,
+        6,
+        40,
+        33,
+        2
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [],
+    "id": "32-nha-pho-dao",
+    "seed": 102031,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 32,
+    "label": "Nhà gạch · Đào",
+    "name": "33-nha-gach-dao",
+    "frame": [
+      -44.5,
+      56
+    ],
+    "blocks": [
+      [
+        6,
+        5,
+        34,
+        31,
+        3
+      ]
+    ],
+    "porches": [
+      [
+        6,
+        36,
+        26
+      ]
+    ],
+    "trees": [],
+    "pools": [],
+    "id": "33-nha-gach-dao",
+    "seed": 102032,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 33,
+    "label": "Nhà hiên · Đào",
+    "name": "34-nha-hien-dao",
+    "frame": [
+      -30,
+      56
+    ],
+    "blocks": [
+      [
+        5,
+        9,
+        40,
+        22,
+        2
+      ]
+    ],
+    "porches": [
+      [
+        5,
+        31,
+        40
+      ]
+    ],
+    "trees": [
+      [
+        39,
+        44,
+        14
+      ]
+    ],
+    "pools": [],
+    "id": "34-nha-hien-dao",
+    "seed": 102033,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 34,
+    "label": "Nhà lệch tầng · Đào",
+    "name": "35-nha-lech-tang-dao",
+    "frame": [
+      -39,
+      56
+    ],
+    "blocks": [
+      [
+        4,
+        6,
+        23,
+        32,
+        3
+      ],
+      [
+        27,
+        10,
+        19,
+        28,
+        2
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [],
+    "id": "35-nha-lech-tang-dao",
+    "seed": 102034,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 35,
+    "label": "Nhà mái đôi · Đào",
+    "name": "36-nha-mai-doi-dao",
+    "frame": [
+      -31,
+      56
+    ],
+    "blocks": [
+      [
+        4,
+        8,
+        20,
+        31,
+        2
+      ],
+      [
+        26,
+        8,
+        20,
+        31,
+        2
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [],
+    "id": "36-nha-mai-doi-dao",
+    "seed": 102035,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 36,
+    "label": "Nhà sân trong · Đào",
+    "name": "37-nha-san-trong-dao",
+    "frame": [
+      -27.5,
+      56
+    ],
+    "blocks": [
+      [
+        4,
+        4,
+        40,
+        19,
+        2
+      ],
+      [
+        4,
+        23,
+        18,
+        18,
+        1
+      ]
+    ],
+    "porches": [],
+    "trees": [
+      [
+        35,
+        34,
+        20
+      ]
+    ],
+    "pools": [],
+    "id": "37-nha-san-trong-dao",
+    "seed": 102036,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 37,
+    "label": "Nhà sân thượng · Đào",
+    "name": "38-nha-san-thuong-dao",
+    "frame": [
+      -18,
+      56
+    ],
+    "blocks": [
+      [
+        5,
+        6,
+        39,
+        32,
+        1
+      ],
+      [
+        9,
+        8,
+        24,
+        19,
+        2
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [],
+    "id": "38-nha-san-thuong-dao",
+    "seed": 102037,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 38,
+    "label": "Nhà góc · Đào",
+    "name": "39-nha-goc-dao",
+    "frame": [
+      -39,
+      56
+    ],
+    "blocks": [
+      [
+        6,
+        5,
+        36,
+        22,
+        3
+      ],
+      [
+        20,
+        27,
+        22,
+        15,
+        1
+      ]
+    ],
+    "porches": [
+      [
+        6,
+        27,
+        13
+      ]
+    ],
+    "trees": [],
+    "pools": [],
+    "id": "39-nha-goc-dao",
+    "seed": 102038,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 39,
+    "label": "Nhà hồ bơi · Đào",
+    "name": "40-nha-ho-boi-dao",
+    "frame": [
+      -27.5,
+      56
+    ],
+    "blocks": [
+      [
+        4,
+        4,
+        40,
+        20,
+        2
+      ],
+      [
+        4,
+        24,
+        19,
+        16,
+        1
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [
+      [
+        28,
+        25,
+        19,
+        21
+      ]
+    ],
+    "id": "40-nha-ho-boi-dao",
+    "seed": 102039,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 40,
+    "label": "Nhà vườn · Trăng",
+    "name": "41-nha-vuon-trang",
+    "frame": [
+      -44.5,
+      56
+    ],
+    "blocks": [
+      [
+        5,
+        6,
+        32,
+        28,
+        3
+      ]
+    ],
+    "porches": [
+      [
+        5,
+        34,
+        17
+      ]
+    ],
+    "trees": [
+      [
+        42,
+        35,
+        23
+      ]
+    ],
+    "pools": [],
+    "id": "41-nha-vuon-trang",
+    "seed": 102040,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 41,
+    "label": "Nhà phố · Trăng",
+    "name": "42-nha-pho-trang",
+    "frame": [
+      -39,
+      56
+    ],
+    "blocks": [
+      [
+        5,
+        6,
+        40,
+        33,
+        3
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [],
+    "id": "42-nha-pho-trang",
+    "seed": 102041,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 42,
+    "label": "Nhà gạch · Trăng",
+    "name": "43-nha-gach-trang",
+    "frame": [
+      -57.5,
+      56
+    ],
+    "blocks": [
+      [
+        6,
+        5,
+        34,
+        31,
+        4
+      ]
+    ],
+    "porches": [
+      [
+        6,
+        36,
+        26
+      ]
+    ],
+    "trees": [],
+    "pools": [],
+    "id": "43-nha-gach-trang",
+    "seed": 102042,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 43,
+    "label": "Nhà hiên · Trăng",
+    "name": "44-nha-hien-trang",
+    "frame": [
+      -43,
+      56
+    ],
+    "blocks": [
+      [
+        5,
+        9,
+        40,
+        22,
+        3
+      ]
+    ],
+    "porches": [
+      [
+        5,
+        31,
+        40
+      ]
+    ],
+    "trees": [
+      [
+        39,
+        44,
+        14
+      ]
+    ],
+    "pools": [],
+    "id": "44-nha-hien-trang",
+    "seed": 102043,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 44,
+    "label": "Nhà lệch tầng · Trăng",
+    "name": "45-nha-lech-tang-trang",
+    "frame": [
+      -52.5,
+      56
+    ],
+    "blocks": [
+      [
+        4,
+        6,
+        23,
+        32,
+        4
+      ],
+      [
+        27,
+        10,
+        19,
+        28,
+        3
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [],
+    "id": "45-nha-lech-tang-trang",
+    "seed": 102044,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 45,
+    "label": "Nhà mái đôi · Trăng",
+    "name": "46-nha-mai-doi-trang",
+    "frame": [
+      -44,
+      56
+    ],
+    "blocks": [
+      [
+        4,
+        8,
+        20,
+        31,
+        3
+      ],
+      [
+        26,
+        8,
+        20,
+        31,
+        3
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [],
+    "id": "46-nha-mai-doi-trang",
+    "seed": 102045,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 46,
+    "label": "Nhà sân trong · Trăng",
+    "name": "47-nha-san-trong-trang",
+    "frame": [
+      -40.5,
+      56
+    ],
+    "blocks": [
+      [
+        4,
+        4,
+        40,
+        19,
+        3
+      ],
+      [
+        4,
+        23,
+        18,
+        18,
+        1
+      ]
+    ],
+    "porches": [],
+    "trees": [
+      [
+        35,
+        34,
+        20
+      ]
+    ],
+    "pools": [],
+    "id": "47-nha-san-trong-trang",
+    "seed": 102046,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 47,
+    "label": "Nhà sân thượng · Trăng",
+    "name": "48-nha-san-thuong-trang",
+    "frame": [
+      -18.5,
+      56
+    ],
+    "blocks": [
+      [
+        5,
+        6,
+        39,
+        32,
+        1
+      ],
+      [
+        9,
+        8,
+        24,
+        19,
+        2
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [],
+    "id": "48-nha-san-thuong-trang",
+    "seed": 102047,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 48,
+    "label": "Nhà góc · Trăng",
+    "name": "49-nha-goc-trang",
+    "frame": [
+      -52,
+      56
+    ],
+    "blocks": [
+      [
+        6,
+        5,
+        36,
+        22,
+        4
+      ],
+      [
+        20,
+        27,
+        22,
+        15,
+        1
+      ]
+    ],
+    "porches": [
+      [
+        6,
+        27,
+        13
+      ]
+    ],
+    "trees": [],
+    "pools": [],
+    "id": "49-nha-goc-trang",
+    "seed": 102048,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 2,
+    "index": 49,
+    "label": "Nhà hồ bơi · Trăng",
+    "name": "50-nha-ho-boi-trang",
+    "frame": [
+      -46,
+      56
+    ],
+    "blocks": [
+      [
+        4,
+        4,
+        40,
+        20,
+        3
+      ],
+      [
+        4,
+        24,
+        19,
+        16,
+        1
+      ]
+    ],
+    "porches": [],
+    "trees": [],
+    "pools": [
+      [
+        28,
+        25,
+        19,
+        21
+      ]
+    ],
+    "id": "50-nha-ho-boi-trang",
+    "seed": 102049,
+    "kind": "2x2",
+    "phase": "F"
+  },
+  {
+    "size": 4,
+    "index": 0,
+    "label": "Biệt thự · Nắng",
+    "name": "01-biet-thu-nang",
+    "frame": [
+      -28,
+      113
+    ],
+    "blocks": [
+      [
+        9,
+        9,
+        73,
+        37,
+        2
+      ],
+      [
+        9,
+        46,
+        32,
+        36,
+        1
+      ]
+    ],
+    "porches": [
+      [
+        43,
+        46,
+        35
+      ]
+    ],
+    "trees": [
+      [
+        96,
+        17,
+        22
+      ],
+      [
+        96,
+        49,
+        22
+      ],
+      [
+        96,
+        83,
+        22
+      ]
+    ],
+    "pools": [
+      [
+        47,
+        56,
+        41,
+        30
+      ]
+    ],
+    "id": "villa",
+    "seed": 100004,
+    "kind": "4x4",
+    "phase": "A"
+  },
+  {
+    "size": 4,
+    "index": 1,
+    "label": "Chung cư · Nắng",
+    "name": "02-chung-cu-nang",
+    "frame": [
+      -48.5,
+      113.5
+    ],
+    "blocks": [
+      [
+        9,
+        8,
+        77,
+        45,
+        4
+      ],
+      [
+        12,
+        53,
+        48,
+        23,
+        2
+      ]
+    ],
+    "porches": [
+      [
+        12,
+        76,
+        32
+      ]
+    ],
+    "trees": [
+      [
+        96,
+        17,
+        22
+      ],
+      [
+        96,
+        49,
+        22
+      ],
+      [
+        96,
+        83,
+        22
+      ]
+    ],
+    "pools": [],
+    "id": "02-chung-cu-nang",
+    "seed": 104001,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 2,
+    "label": "Nhà đôi · Nắng",
+    "name": "03-nha-doi-nang",
+    "frame": [
+      -25,
+      113
+    ],
+    "blocks": [
+      [
+        7,
+        16,
+        38,
+        49,
+        2
+      ],
+      [
+        52,
+        16,
+        38,
+        49,
+        2
+      ]
+    ],
+    "porches": [
+      [
+        7,
+        65,
+        31
+      ],
+      [
+        52,
+        65,
+        31
+      ]
+    ],
+    "trees": [
+      [
+        96,
+        17,
+        22
+      ],
+      [
+        96,
+        49,
+        22
+      ],
+      [
+        96,
+        83,
+        22
+      ]
+    ],
+    "pools": [],
+    "id": "03-nha-doi-nang",
+    "seed": 104002,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 3,
+    "label": "Dinh thự · Nắng",
+    "name": "04-dinh-thu-nang",
+    "frame": [
+      -27,
+      113.5
+    ],
+    "blocks": [
+      [
+        10,
+        10,
+        79,
+        32,
+        2
+      ],
+      [
+        10,
+        42,
+        24,
+        39,
+        1
+      ],
+      [
+        65,
+        42,
+        24,
+        39,
+        1
+      ]
+    ],
+    "porches": [
+      [
+        35,
+        42,
+        28
+      ]
+    ],
+    "trees": [
+      [
+        96,
+        17,
+        22
+      ],
+      [
+        96,
+        49,
+        22
+      ],
+      [
+        96,
+        83,
+        22
+      ]
+    ],
+    "pools": [
+      [
+        40,
+        52,
+        19,
+        22
+      ]
+    ],
+    "id": "mansion",
+    "seed": 100005,
+    "kind": "4x4",
+    "phase": "A"
+  },
+  {
+    "size": 4,
+    "index": 4,
+    "label": "Khu nhà vườn · Nắng",
+    "name": "05-khu-nha-vuon-nang",
+    "frame": [
+      -16.5,
+      113
+    ],
+    "blocks": [
+      [
+        7,
+        8,
+        34,
+        30,
+        1
+      ],
+      [
+        53,
+        8,
+        35,
+        30,
+        1
+      ],
+      [
+        7,
+        54,
+        34,
+        28,
+        1
+      ],
+      [
+        53,
+        54,
+        35,
+        28,
+        1
+      ]
+    ],
+    "porches": [],
+    "trees": [
+      [
+        46,
+        45,
+        22
+      ],
+      [
+        96,
+        17,
+        22
+      ],
+      [
+        96,
+        49,
+        22
+      ],
+      [
+        96,
+        83,
+        22
+      ]
+    ],
+    "pools": [],
+    "id": "05-khu-nha-vuon-nang",
+    "seed": 104004,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 5,
+    "label": "Biệt thự · Biển",
+    "name": "06-biet-thu-bien",
+    "frame": [
+      -41,
+      113.5
+    ],
+    "blocks": [
+      [
+        9,
+        9,
+        73,
+        37,
+        3
+      ],
+      [
+        9,
+        46,
+        32,
+        36,
+        2
+      ]
+    ],
+    "porches": [
+      [
+        43,
+        46,
+        35
+      ]
+    ],
+    "trees": [
+      [
+        96,
+        17,
+        23
+      ],
+      [
+        96,
+        49,
+        23
+      ],
+      [
+        96,
+        83,
+        23
+      ]
+    ],
+    "pools": [
+      [
+        47,
+        56,
+        41,
+        30
+      ]
+    ],
+    "id": "06-biet-thu-bien",
+    "seed": 104005,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 6,
+    "label": "Chung cư · Biển",
+    "name": "07-chung-cu-bien",
+    "frame": [
+      -61.5,
+      113
+    ],
+    "blocks": [
+      [
+        9,
+        8,
+        77,
+        45,
+        5
+      ],
+      [
+        12,
+        53,
+        48,
+        23,
+        2
+      ]
+    ],
+    "porches": [
+      [
+        12,
+        76,
+        32
+      ]
+    ],
+    "trees": [
+      [
+        96,
+        17,
+        23
+      ],
+      [
+        96,
+        49,
+        23
+      ],
+      [
+        96,
+        83,
+        23
+      ]
+    ],
+    "pools": [],
+    "id": "07-chung-cu-bien",
+    "seed": 104006,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 7,
+    "label": "Nhà đôi · Biển",
+    "name": "08-nha-doi-bien",
+    "frame": [
+      -38,
+      113
+    ],
+    "blocks": [
+      [
+        7,
+        16,
+        38,
+        49,
+        3
+      ],
+      [
+        52,
+        16,
+        38,
+        49,
+        3
+      ]
+    ],
+    "porches": [
+      [
+        7,
+        65,
+        31
+      ],
+      [
+        52,
+        65,
+        31
+      ]
+    ],
+    "trees": [
+      [
+        96,
+        17,
+        23
+      ],
+      [
+        96,
+        49,
+        23
+      ],
+      [
+        96,
+        83,
+        23
+      ]
+    ],
+    "pools": [],
+    "id": "08-nha-doi-bien",
+    "seed": 104007,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 8,
+    "label": "Dinh thự · Biển",
+    "name": "09-dinh-thu-bien",
+    "frame": [
+      -40,
+      113.5
+    ],
+    "blocks": [
+      [
+        10,
+        10,
+        79,
+        32,
+        3
+      ],
+      [
+        10,
+        42,
+        24,
+        39,
+        2
+      ],
+      [
+        65,
+        42,
+        24,
+        39,
+        2
+      ]
+    ],
+    "porches": [
+      [
+        35,
+        42,
+        28
+      ]
+    ],
+    "trees": [
+      [
+        96,
+        17,
+        23
+      ],
+      [
+        96,
+        49,
+        23
+      ],
+      [
+        96,
+        83,
+        23
+      ]
+    ],
+    "pools": [
+      [
+        40,
+        52,
+        19,
+        22
+      ]
+    ],
+    "id": "09-dinh-thu-bien",
+    "seed": 104008,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 9,
+    "label": "Khu nhà vườn · Biển",
+    "name": "10-khu-nha-vuon-bien",
+    "frame": [
+      -29.5,
+      113
+    ],
+    "blocks": [
+      [
+        7,
+        8,
+        34,
+        30,
+        2
+      ],
+      [
+        53,
+        8,
+        35,
+        30,
+        2
+      ],
+      [
+        7,
+        54,
+        34,
+        28,
+        2
+      ],
+      [
+        53,
+        54,
+        35,
+        28,
+        2
+      ]
+    ],
+    "porches": [],
+    "trees": [
+      [
+        46,
+        45,
+        22
+      ],
+      [
+        96,
+        17,
+        23
+      ],
+      [
+        96,
+        49,
+        23
+      ],
+      [
+        96,
+        83,
+        23
+      ]
+    ],
+    "pools": [],
+    "id": "10-khu-nha-vuon-bien",
+    "seed": 104009,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 10,
+    "label": "Biệt thự · Thông",
+    "name": "11-biet-thu-thong",
+    "frame": [
+      -28,
+      113
+    ],
+    "blocks": [
+      [
+        9,
+        9,
+        73,
+        37,
+        2
+      ],
+      [
+        9,
+        46,
+        32,
+        36,
+        1
+      ]
+    ],
+    "porches": [
+      [
+        43,
+        46,
+        35
+      ]
+    ],
+    "trees": [
+      [
+        96,
+        17,
+        24
+      ],
+      [
+        96,
+        49,
+        24
+      ],
+      [
+        96,
+        83,
+        24
+      ]
+    ],
+    "pools": [
+      [
+        47,
+        56,
+        41,
+        30
+      ]
+    ],
+    "id": "11-biet-thu-thong",
+    "seed": 104010,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 11,
+    "label": "Chung cư · Thông",
+    "name": "12-chung-cu-thong",
+    "frame": [
+      -74.5,
+      113
+    ],
+    "blocks": [
+      [
+        9,
+        8,
+        77,
+        45,
+        6
+      ],
+      [
+        12,
+        53,
+        48,
+        23,
+        2
+      ]
+    ],
+    "porches": [
+      [
+        12,
+        76,
+        32
+      ]
+    ],
+    "trees": [
+      [
+        96,
+        17,
+        24
+      ],
+      [
+        96,
+        49,
+        24
+      ],
+      [
+        96,
+        83,
+        24
+      ]
+    ],
+    "pools": [],
+    "id": "12-chung-cu-thong",
+    "seed": 104011,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 12,
+    "label": "Nhà đôi · Thông",
+    "name": "13-nha-doi-thong",
+    "frame": [
+      -25,
+      113
+    ],
+    "blocks": [
+      [
+        7,
+        16,
+        38,
+        49,
+        2
+      ],
+      [
+        52,
+        16,
+        38,
+        49,
+        2
+      ]
+    ],
+    "porches": [
+      [
+        7,
+        65,
+        31
+      ],
+      [
+        52,
+        65,
+        31
+      ]
+    ],
+    "trees": [
+      [
+        96,
+        17,
+        24
+      ],
+      [
+        96,
+        49,
+        24
+      ],
+      [
+        96,
+        83,
+        24
+      ]
+    ],
+    "pools": [],
+    "id": "13-nha-doi-thong",
+    "seed": 104012,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 13,
+    "label": "Dinh thự · Thông",
+    "name": "14-dinh-thu-thong",
+    "frame": [
+      -27,
+      113
+    ],
+    "blocks": [
+      [
+        10,
+        10,
+        79,
+        32,
+        2
+      ],
+      [
+        10,
+        42,
+        24,
+        39,
+        1
+      ],
+      [
+        65,
+        42,
+        24,
+        39,
+        1
+      ]
+    ],
+    "porches": [
+      [
+        35,
+        42,
+        28
+      ]
+    ],
+    "trees": [
+      [
+        96,
+        17,
+        24
+      ],
+      [
+        96,
+        49,
+        24
+      ],
+      [
+        96,
+        83,
+        24
+      ]
+    ],
+    "pools": [
+      [
+        40,
+        52,
+        19,
+        22
+      ]
+    ],
+    "id": "14-dinh-thu-thong",
+    "seed": 104013,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 14,
+    "label": "Khu nhà vườn · Thông",
+    "name": "15-khu-nha-vuon-thong",
+    "frame": [
+      -16.5,
+      113
+    ],
+    "blocks": [
+      [
+        7,
+        8,
+        34,
+        30,
+        1
+      ],
+      [
+        53,
+        8,
+        35,
+        30,
+        1
+      ],
+      [
+        7,
+        54,
+        34,
+        28,
+        1
+      ],
+      [
+        53,
+        54,
+        35,
+        28,
+        1
+      ]
+    ],
+    "porches": [],
+    "trees": [
+      [
+        46,
+        45,
+        22
+      ],
+      [
+        96,
+        17,
+        24
+      ],
+      [
+        96,
+        49,
+        24
+      ],
+      [
+        96,
+        83,
+        24
+      ]
+    ],
+    "pools": [],
+    "id": "15-khu-nha-vuon-thong",
+    "seed": 104014,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 15,
+    "label": "Biệt thự · Đào",
+    "name": "16-biet-thu-dao",
+    "frame": [
+      -41,
+      113
+    ],
+    "blocks": [
+      [
+        9,
+        9,
+        73,
+        37,
+        3
+      ],
+      [
+        9,
+        46,
+        32,
+        36,
+        2
+      ]
+    ],
+    "porches": [
+      [
+        43,
+        46,
+        35
+      ]
+    ],
+    "trees": [
+      [
+        96,
+        17,
+        25
+      ],
+      [
+        96,
+        49,
+        25
+      ],
+      [
+        96,
+        83,
+        25
+      ]
+    ],
+    "pools": [
+      [
+        47,
+        56,
+        41,
+        30
+      ]
+    ],
+    "id": "16-biet-thu-dao",
+    "seed": 104015,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 16,
+    "label": "Chung cư · Đào",
+    "name": "17-chung-cu-dao",
+    "frame": [
+      -48.5,
+      113.5
+    ],
+    "blocks": [
+      [
+        9,
+        8,
+        77,
+        45,
+        4
+      ],
+      [
+        12,
+        53,
+        48,
+        23,
+        2
+      ]
+    ],
+    "porches": [
+      [
+        12,
+        76,
+        32
+      ]
+    ],
+    "trees": [
+      [
+        96,
+        17,
+        25
+      ],
+      [
+        96,
+        49,
+        25
+      ],
+      [
+        96,
+        83,
+        25
+      ]
+    ],
+    "pools": [],
+    "id": "17-chung-cu-dao",
+    "seed": 104016,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 17,
+    "label": "Nhà đôi · Đào",
+    "name": "18-nha-doi-dao",
+    "frame": [
+      -38,
+      113
+    ],
+    "blocks": [
+      [
+        7,
+        16,
+        38,
+        49,
+        3
+      ],
+      [
+        52,
+        16,
+        38,
+        49,
+        3
+      ]
+    ],
+    "porches": [
+      [
+        7,
+        65,
+        31
+      ],
+      [
+        52,
+        65,
+        31
+      ]
+    ],
+    "trees": [
+      [
+        96,
+        17,
+        25
+      ],
+      [
+        96,
+        49,
+        25
+      ],
+      [
+        96,
+        83,
+        25
+      ]
+    ],
+    "pools": [],
+    "id": "18-nha-doi-dao",
+    "seed": 104017,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 18,
+    "label": "Dinh thự · Đào",
+    "name": "19-dinh-thu-dao",
+    "frame": [
+      -40,
+      113.5
+    ],
+    "blocks": [
+      [
+        10,
+        10,
+        79,
+        32,
+        3
+      ],
+      [
+        10,
+        42,
+        24,
+        39,
+        2
+      ],
+      [
+        65,
+        42,
+        24,
+        39,
+        2
+      ]
+    ],
+    "porches": [
+      [
+        35,
+        42,
+        28
+      ]
+    ],
+    "trees": [
+      [
+        96,
+        17,
+        25
+      ],
+      [
+        96,
+        49,
+        25
+      ],
+      [
+        96,
+        83,
+        25
+      ]
+    ],
+    "pools": [
+      [
+        40,
+        52,
+        19,
+        22
+      ]
+    ],
+    "id": "19-dinh-thu-dao",
+    "seed": 104018,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 19,
+    "label": "Khu nhà vườn · Đào",
+    "name": "20-khu-nha-vuon-dao",
+    "frame": [
+      -29.5,
+      113
+    ],
+    "blocks": [
+      [
+        7,
+        8,
+        34,
+        30,
+        2
+      ],
+      [
+        53,
+        8,
+        35,
+        30,
+        2
+      ],
+      [
+        7,
+        54,
+        34,
+        28,
+        2
+      ],
+      [
+        53,
+        54,
+        35,
+        28,
+        2
+      ]
+    ],
+    "porches": [],
+    "trees": [
+      [
+        46,
+        45,
+        22
+      ],
+      [
+        96,
+        17,
+        25
+      ],
+      [
+        96,
+        49,
+        25
+      ],
+      [
+        96,
+        83,
+        25
+      ]
+    ],
+    "pools": [],
+    "id": "20-khu-nha-vuon-dao",
+    "seed": 104019,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 20,
+    "label": "Biệt thự · Trăng",
+    "name": "21-biet-thu-trang",
+    "frame": [
+      -54,
+      113
+    ],
+    "blocks": [
+      [
+        9,
+        9,
+        73,
+        37,
+        4
+      ],
+      [
+        9,
+        46,
+        32,
+        36,
+        3
+      ]
+    ],
+    "porches": [
+      [
+        43,
+        46,
+        35
+      ]
+    ],
+    "trees": [
+      [
+        96,
+        17,
+        26
+      ],
+      [
+        96,
+        49,
+        26
+      ],
+      [
+        96,
+        83,
+        26
+      ]
+    ],
+    "pools": [
+      [
+        47,
+        56,
+        41,
+        30
+      ]
+    ],
+    "id": "21-biet-thu-trang",
+    "seed": 104020,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 21,
+    "label": "Chung cư · Trăng",
+    "name": "22-chung-cu-trang",
+    "frame": [
+      -61.5,
+      113
+    ],
+    "blocks": [
+      [
+        9,
+        8,
+        77,
+        45,
+        5
+      ],
+      [
+        12,
+        53,
+        48,
+        23,
+        2
+      ]
+    ],
+    "porches": [
+      [
+        12,
+        76,
+        32
+      ]
+    ],
+    "trees": [
+      [
+        96,
+        17,
+        26
+      ],
+      [
+        96,
+        49,
+        26
+      ],
+      [
+        96,
+        83,
+        26
+      ]
+    ],
+    "pools": [],
+    "id": "22-chung-cu-trang",
+    "seed": 104021,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 22,
+    "label": "Nhà đôi · Trăng",
+    "name": "23-nha-doi-trang",
+    "frame": [
+      -51,
+      113
+    ],
+    "blocks": [
+      [
+        7,
+        16,
+        38,
+        49,
+        4
+      ],
+      [
+        52,
+        16,
+        38,
+        49,
+        4
+      ]
+    ],
+    "porches": [
+      [
+        7,
+        65,
+        31
+      ],
+      [
+        52,
+        65,
+        31
+      ]
+    ],
+    "trees": [
+      [
+        96,
+        17,
+        26
+      ],
+      [
+        96,
+        49,
+        26
+      ],
+      [
+        96,
+        83,
+        26
+      ]
+    ],
+    "pools": [],
+    "id": "23-nha-doi-trang",
+    "seed": 104022,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 23,
+    "label": "Dinh thự · Trăng",
+    "name": "24-dinh-thu-trang",
+    "frame": [
+      -53,
+      113.5
+    ],
+    "blocks": [
+      [
+        10,
+        10,
+        79,
+        32,
+        4
+      ],
+      [
+        10,
+        42,
+        24,
+        39,
+        3
+      ],
+      [
+        65,
+        42,
+        24,
+        39,
+        3
+      ]
+    ],
+    "porches": [
+      [
+        35,
+        42,
+        28
+      ]
+    ],
+    "trees": [
+      [
+        96,
+        17,
+        26
+      ],
+      [
+        96,
+        49,
+        26
+      ],
+      [
+        96,
+        83,
+        26
+      ]
+    ],
+    "pools": [
+      [
+        40,
+        52,
+        19,
+        22
+      ]
+    ],
+    "id": "24-dinh-thu-trang",
+    "seed": 104023,
+    "kind": "4x4",
+    "phase": "G"
+  },
+  {
+    "size": 4,
+    "index": 24,
+    "label": "Khu nhà vườn · Trăng",
+    "name": "25-khu-nha-vuon-trang",
+    "frame": [
+      -42.5,
+      113.5
+    ],
+    "blocks": [
+      [
+        7,
+        8,
+        34,
+        30,
+        3
+      ],
+      [
+        53,
+        8,
+        35,
+        30,
+        3
+      ],
+      [
+        7,
+        54,
+        34,
+        28,
+        3
+      ],
+      [
+        53,
+        54,
+        35,
+        28,
+        3
+      ]
+    ],
+    "porches": [],
+    "trees": [
+      [
+        46,
+        45,
+        22
+      ],
+      [
+        96,
+        17,
+        26
+      ],
+      [
+        96,
+        49,
+        26
+      ],
+      [
+        96,
+        83,
+        26
+      ]
+    ],
+    "pools": [],
+    "id": "25-khu-nha-vuon-trang",
+    "seed": 104024,
+    "kind": "4x4",
+    "phase": "G"
+  }
+]

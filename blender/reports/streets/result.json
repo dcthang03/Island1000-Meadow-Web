@@ -1,0 +1,54 @@
+[
+  {
+    "mobile": false,
+    "wide": true,
+    "fps": 163.42094511763344,
+    "redrawFps": 46.49000464887969,
+    "transfer": 5923903,
+    "memory": {
+      "usedSize": 4470336,
+      "totalSize": 6553600,
+      "embedderHeapUsedSize": 1479352,
+      "backingStorageSize": 927915
+    }
+  },
+  {
+    "mobile": false,
+    "wide": false,
+    "fps": 160.5995717346355,
+    "redrawFps": 109.49904188316019,
+    "transfer": 5923903,
+    "memory": {
+      "usedSize": 4658192,
+      "totalSize": 5505024,
+      "embedderHeapUsedSize": 1566784,
+      "backingStorageSize": 927989
+    }
+  },
+  {
+    "mobile": true,
+    "wide": true,
+    "fps": 111.1316910538222,
+    "redrawFps": 34.73126682297983,
+    "transfer": 5923903,
+    "memory": {
+      "usedSize": 4421592,
+      "totalSize": 6291456,
+      "embedderHeapUsedSize": 1841232,
+      "backingStorageSize": 927957
+    }
+  },
+  {
+    "mobile": true,
+    "wide": false,
+    "fps": 165.28925619834712,
+    "redrawFps": 73.44840249754714,
+    "transfer": 5923903,
+    "memory": {
+      "usedSize": 4684884,
+      "totalSize": 5505024,
+      "embedderHeapUsedSize": 1705688,
+      "backingStorageSize": 928009
+    }
+  }
+]

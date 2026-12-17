@@ -1,0 +1,2355 @@
+{
+ "id": "cottage",
+ "variant": "C",
+ "sourceHash": "5c63dd4158bfd625642120806d4ac61e10809797415c4b3acc47424e4e5f78d4",
+ "seconds": 3.684,
+ "settings": {
+  "camera": [
+   170.3375701904297,
+   -170.3375701904297,
+   144.3375701904297,
+   0.9553166031837463,
+   0.0,
+   0.7853981852531433,
+   79.19596099853516,
+   0.0,
+   0.30696049332618713
+  ],
+  "lens": "ORTHO",
+  "resolution": [
+   896,
+   1115,
+   10.0,
+   10.004343032836914
+  ],
+  "sun": [
+   4.400000095367432,
+   0.13962633907794952,
+   1.0,
+   0.8399999737739563,
+   0.6600000262260437,
+   0.5142108798027039,
+   -1.1984226944150578e-08,
+   -1.1975220441818237
+  ],
+  "world": [
+   0.7200000286102295,
+   0.8399999737739563,
+   1.0,
+   1.0,
+   0.8600000143051147
+  ],
+  "cycles": [
+   48,
+   100001,
+   5,
+   3,
+   true,
+   0.02500000037252903
+  ],
+  "color": [
+   "AgX",
+   "AgX - Medium High Contrast",
+   0.11999999731779099
+  ],
+  "materialNodes": {
+   "Ashlar": 7,
+   "Bark": 7,
+   "Boxwood": 7,
+   "Brass": 2,
+   "Brick0": 7,
+   "Bronze": 2,
+   "Chalk": 7,
+   "Cypress": 2,
+   "Earth": 2,
+   "Fruit": 2,
+   "Glazing": 7,
+   "Grass": 7,
+   "Iron": 2,
+   "Ivory": 7,
+   "Jasmine": 2,
+   "Lantern": 2,
+   "Laurel": 2,
+   "Lavender": 2,
+   "Leaf": 2,
+   "Limewash": 7,
+   "Mint": 2,
+   "Oak": 7,
+   "Olive": 2,
+   "Paver0": 7,
+   "Paver1": 7,
+   "Paver2": 7,
+   "Paver3": 7,
+   "Paver4": 7,
+   "Paver5": 7,
+   "Peach": 2,
+   "Quiet glass": 2,
+   "Rose": 2,
+   "Sage": 7,
+   "Sandstone": 7,
+   "Shadow": 2,
+   "Skylight": 7,
+   "Spring": 2,
+   "Teal": 7,
+   "Terracotta": 2,
+   "Tile0": 7,
+   "Tile1": 7,
+   "Tile2": 7,
+   "Tile3": 7,
+   "Tile4": 7,
+   "Tile5": 7,
+   "Travertine": 7,
+   "Walnut": 7,
+   "Zinc": 2
+  },
+  "aoNodes": 0,
+  "aoFastGI": false,
+  "scale": 0.25
+ },
+ "output": [
+  896,
+  1024
+ ],
+ "alpha": [
+  47,
+  427,
+  848,
+  980
+ ],
+ "meanDeltaVsApproved": [
+  1.4742050170898438,
+  1.588850838797433,
+  1.567553928920201,
+  0.23901912144252233
+ ],
+ "pngHash": "d383848777ac0b3f3be763a23de11c5ac5ef15f9b7395eb1022bd4500e022570",
+ "meshes": {
+  "Meadow": {
+   "group": "Ground and boundary",
+   "part": "Meadow",
+   "vertices": 8,
+   "sampleSpan": [
+    50.0,
+    50.0,
+    0.37
+   ],
+   "span": [
+    50.0,
+    50.0,
+    0.37
+   ],
+   "bevel": 0.085,
+   "coords": "8d1233ff12e22da6b695a6ee902f4d99819830c1e02b5ed8614a83dbb9443f59"
+  },
+  "Gatepost": {
+   "group": "Ground and boundary",
+   "part": "Gatepost",
+   "vertices": 16,
+   "sampleSpan": [
+    1.62,
+    1.620003,
+    3.42
+   ],
+   "span": [
+    10.52,
+    1.620003,
+    3.42
+   ],
+   "bevel": 0.09,
+   "coords": "84c9b96fadb908551806289cf861b51fbeaaa916a724e778143b69065a179e0f"
+  },
+  "Capstone": {
+   "group": "Ground and boundary",
+   "part": "Capstone",
+   "vertices": 16,
+   "sampleSpan": [
+    1.900999,
+    1.901001,
+    0.4
+   ],
+   "span": [
+    10.801,
+    1.901001,
+    0.4
+   ],
+   "bevel": 0.044,
+   "coords": "d1384e6d9ce12001ea071fe79e78eea1189951f65461c8bc960a8eba419b629e"
+  },
+  "Lantern foot": {
+   "group": "Ground and boundary",
+   "part": "Lantern foot",
+   "vertices": 24,
+   "sampleSpan": [
+    0.965925,
+    0.965927,
+    0.2
+   ],
+   "span": [
+    9.865926,
+    0.965927,
+    0.2
+   ],
+   "bevel": 0,
+   "coords": "42573e4fa28e883a274c1090d1c4d11f2ee625da34c6bb9309fe189abe836e43"
+  },
+  "Opaline lamp": {
+   "group": "Ground and boundary",
+   "part": "Opaline lamp",
+   "vertices": 24,
+   "sampleSpan": [
+    1.0432,
+    1.043198,
+    1.0
+   ],
+   "span": [
+    9.9432,
+    1.043198,
+    1.0
+   ],
+   "bevel": 0,
+   "coords": "137389be161f09f9042ca4396d659bfacbdc817144bd3476c8a7bfca012178ff"
+  },
+  "Lamp cage": {
+   "group": "Ground and boundary",
+   "part": "Lamp cage",
+   "vertices": 240,
+   "sampleSpan": [
+    0.228008,
+    0.098701,
+    1.012741
+   ],
+   "span": [
+    10.098007,
+    1.050865,
+    1.012875
+   ],
+   "bevel": 0,
+   "coords": "9c791dc8e614ae09d2e62f30c0da639eafc7418055ff2d7b8d272f4a1ed91c57"
+  },
+  "Lantern cap": {
+   "group": "Ground and boundary",
+   "part": "Lantern cap",
+   "vertices": 24,
+   "sampleSpan": [
+    1.332977,
+    1.332977,
+    0.51
+   ],
+   "span": [
+    10.232977,
+    1.332977,
+    0.51
+   ],
+   "bevel": 0,
+   "coords": "1ff2f6bd1e1e2961559d2194fd44db70bc5c244bc75e54636c7f2ac0899594b2"
+  },
+  "Lantern finial": {
+   "group": "Ground and boundary",
+   "part": "Lantern finial",
+   "vertices": 84,
+   "sampleSpan": [
+    0.127598,
+    0.067081,
+    0.028647
+   ],
+   "span": [
+    9.128253,
+    0.217079,
+    0.3
+   ],
+   "bevel": 0,
+   "coords": "e486a195e8b90f721aa4a22e0e89b660d18c7a4d832d5b8ef3fcb97299de1170"
+  },
+  "Garden wall": {
+   "group": "Ground and boundary",
+   "part": "Garden wall",
+   "vertices": 24,
+   "sampleSpan": [
+    6.3,
+    0.760002,
+    0.68
+   ],
+   "span": [
+    47.509998,
+    47.720001,
+    0.68
+   ],
+   "bevel": 0.09,
+   "coords": "3fa778ee6b3943aa031fdd5878523792f21bc0e3905ec72de9b053f69ca4dc65"
+  },
+  "Coping": {
+   "group": "Ground and boundary",
+   "part": "Coping",
+   "vertices": 24,
+   "sampleSpan": [
+    6.3,
+    0.887299,
+    0.1541
+   ],
+   "span": [
+    47.57365,
+    47.783649,
+    0.1541
+   ],
+   "bevel": 0.022,
+   "coords": "d3aafb77dbb204875ce665567d3ee2b7deb0380124193099ccca8b654e21a4a1"
+  },
+  "Fence pier": {
+   "group": "Ground and boundary",
+   "part": "Fence pier",
+   "vertices": 88,
+   "sampleSpan": [
+    1.16,
+    1.16,
+    2.52
+   ],
+   "span": [
+    48.290001,
+    48.5,
+    2.52
+   ],
+   "bevel": 0.065,
+   "coords": "b5661279973c92048e58dbfc4d89b4c502bef06b05d1f36501c5fca61c94a5c6"
+  },
+  "Capstone.001": {
+   "group": "Ground and boundary",
+   "part": "Capstone",
+   "vertices": 88,
+   "sampleSpan": [
+    1.42575,
+    1.425751,
+    0.35
+   ],
+   "span": [
+    48.555748,
+    48.765751,
+    0.35
+   ],
+   "bevel": 0.03575,
+   "coords": "03c12b5f2612997993582a25f508b7c86fc0d7f540c3e4c96aa705c151bb66a6"
+  },
+  "Wrought rail": {
+   "group": "Ground and boundary",
+   "part": "Wrought rail",
+   "vertices": 72,
+   "sampleSpan": [
+    6.52,
+    0.142998,
+    0.1235
+   ],
+   "span": [
+    47.311497,
+    47.5215,
+    1.1335
+   ],
+   "bevel": 0.01925,
+   "coords": "ce84b417ca97e6514de095fe2f933235403f080a7cf486ef7583c38ddedafa74"
+  },
+  "Iron baluster": {
+   "group": "Ground and boundary",
+   "part": "Iron baluster",
+   "vertices": 1056,
+   "sampleSpan": [
+    0.1183,
+    0.118301,
+    1.35
+   ],
+   "span": [
+    47.248299,
+    47.458302,
+    1.35
+   ],
+   "bevel": 0,
+   "coords": "cea13ec3afd630a70fc356b24923fcec241622ee2f35ade9377db7518414236a"
+  },
+  "Gilt finial": {
+   "group": "Ground and boundary",
+   "part": "Gilt finial",
+   "vertices": 924,
+   "sampleSpan": [
+    0.132595,
+    0.06971,
+    0.032849
+   ],
+   "span": [
+    47.361389,
+    44.885674,
+    0.344
+   ],
+   "bevel": 0,
+   "coords": "9269e067982e8f737d1c39a7e2ff2c03fed0db52c87ecf670b6231d3243a34af"
+  },
+  "Clipped shrub": {
+   "group": "Ground and boundary",
+   "part": "Clipped shrub",
+   "vertices": 1240,
+   "sampleSpan": [
+    1.11375,
+    0.7425,
+    0.154402
+   ],
+   "span": [
+    44.924999,
+    36.924999,
+    3.199732
+   ],
+   "bevel": 0,
+   "coords": "6af1d59f0cf5f9602c01d7294566620826eb7569615958d29a33f013a38fa729"
+  },
+  "Folded foliage": {
+   "group": "Ground and boundary",
+   "part": "Folded foliage",
+   "vertices": 14835,
+   "sampleSpan": [
+    1.133837,
+    0.787984,
+    0.770053
+   ],
+   "span": [
+    49.456306,
+    48.908199,
+    3.51572
+   ],
+   "bevel": 0,
+   "coords": "389300bb74c6718b45f727cc77ff4bb82bf05a6ce89cd42c00ebd950cc4ea91b"
+  },
+  "Footing": {
+   "group": "Masonry and cornices",
+   "part": "Footing",
+   "vertices": 8,
+   "sampleSpan": [
+    28.650002,
+    28.650002,
+    1.65
+   ],
+   "span": [
+    28.650002,
+    28.650002,
+    1.65
+   ],
+   "bevel": 0.1,
+   "coords": "1c2c68d95d8b525e9d3f269cbe2274efa2b7152e64e5c1a63aec44c41379f096"
+  },
+  "Water table": {
+   "group": "Masonry and cornices",
+   "part": "Water table",
+   "vertices": 8,
+   "sampleSpan": [
+    28.863148,
+    28.863148,
+    0.3216
+   ],
+   "span": [
+    28.863148,
+    28.863148,
+    0.3216
+   ],
+   "bevel": 0.0385,
+   "coords": "8ac25f9e2cbc556ff76c026d691ad78fc924fd59d649517fdadea86927a9e362"
+  },
+  "Floor slab": {
+   "group": "Masonry and cornices",
+   "part": "Floor slab",
+   "vertices": 8,
+   "sampleSpan": [
+    27.400002,
+    27.400002,
+    0.35
+   ],
+   "span": [
+    27.400002,
+    27.400002,
+    0.35
+   ],
+   "bevel": 0,
+   "coords": "4190f3e5f9677358e25dd59c49e057c0d49f94d40bceb0ac07a4d8ff403206ea"
+  },
+  "Wall leaf": {
+   "group": "Masonry and cornices",
+   "part": "Wall leaf",
+   "vertices": 32,
+   "sampleSpan": [
+    28.0,
+    1.0,
+    13.0
+   ],
+   "span": [
+    28.0,
+    28.0,
+    13.0
+   ],
+   "bevel": 0.035,
+   "coords": "5af2afed1a62d8b68776a875457f17c770ba29bd57d08120dcde6f89d70990d4"
+  },
+  "Entablature": {
+   "group": "Masonry and cornices",
+   "part": "Entablature",
+   "vertices": 24,
+   "sampleSpan": [
+    28.375198,
+    28.375198,
+    0.1742
+   ],
+   "span": [
+    29.085402,
+    29.085402,
+    0.7906
+   ],
+   "bevel": 0.0275,
+   "coords": "ba2f0ced89c1f4f97b761cb3a752d3dcd0d19f74cd95805026034e2bdc045783"
+  },
+  "Corner pilaster": {
+   "group": "Masonry and cornices",
+   "part": "Corner pilaster",
+   "vertices": 32,
+   "sampleSpan": [
+    0.595,
+    0.595,
+    13.0
+   ],
+   "span": [
+    28.595001,
+    28.595001,
+    13.0
+   ],
+   "bevel": 0.03575,
+   "coords": "c3d5bab8517e435b1cbb4153adf5737c1eec998ab6833530ea772942adeaca67"
+  },
+  "Gable wall": {
+   "group": "Roof and rainwater",
+   "part": "Gable wall",
+   "vertices": 6,
+   "sampleSpan": [
+    31.099998,
+    28.0,
+    8.99
+   ],
+   "span": [
+    31.099998,
+    28.0,
+    8.99
+   ],
+   "bevel": 0.045,
+   "coords": "ae84bcd83ca86b93c4336b629ffd4e114f89e31e5e16c5097d22e52199a9096c"
+  },
+  "Roof decking": {
+   "group": "Roof and rainwater",
+   "part": "Roof decking",
+   "vertices": 16,
+   "sampleSpan": [
+    15.55,
+    31.099998,
+    9.450001
+   ],
+   "span": [
+    31.099998,
+    31.099998,
+    9.450001
+   ],
+   "bevel": 0,
+   "coords": "b402477c8c5c92e1c15c3d4099228da5cc27055fe6eac0ca3c350e51997ccb0a"
+  },
+  "Pantiles": {
+   "group": "Roof and rainwater",
+   "part": "Pantiles",
+   "vertices": 5760,
+   "sampleSpan": [
+    1.367104,
+    0.548,
+    0.836855
+   ],
+   "span": [
+    31.099998,
+    31.099998,
+    9.000001
+   ],
+   "bevel": 0,
+   "coords": "cbc567ec6e5ef8749b567588c0a546305b6b34ff2ca9d0b41fb78e4310600043"
+  },
+  "Terracotta rolls": {
+   "group": "Roof and rainwater",
+   "part": "Terracotta rolls",
+   "vertices": 12528,
+   "sampleSpan": [
+    1.519021,
+    0.384005,
+    0.996927
+   ],
+   "span": [
+    31.268196,
+    30.346054,
+    9.160287
+   ],
+   "bevel": 0,
+   "coords": "ba26a03ce0a1af81dc5ec0332d14a7cd2b7efaacb9522245eaa496dc7834daec"
+  },
+  "Timber fascia": {
+   "group": "Roof and rainwater",
+   "part": "Timber fascia",
+   "vertices": 16,
+   "sampleSpan": [
+    0.338,
+    31.099998,
+    0.4745
+   ],
+   "span": [
+    31.438002,
+    31.099998,
+    0.4745
+   ],
+   "bevel": 0.033,
+   "coords": "998b58859e87a18f4ed9431beff83f84b9a6a5aa1ee4046d21e281fae604a803"
+  },
+  "Half round gutter": {
+   "group": "Roof and rainwater",
+   "part": "Half round gutter",
+   "vertices": 48,
+   "sampleSpan": [
+    0.330347,
+    31.099998,
+    0.330346
+   ],
+   "span": [
+    32.21035,
+    31.099998,
+    0.330346
+   ],
+   "bevel": 0,
+   "coords": "ce26185a4f25ca18146d7123835d63f108134b043db0a70e917c7780bb943574"
+  },
+  "Eave corbel": {
+   "group": "Roof and rainwater",
+   "part": "Eave corbel",
+   "vertices": 256,
+   "sampleSpan": [
+    1.65,
+    0.236801,
+    0.281599
+   ],
+   "span": [
+    31.25,
+    31.136799,
+    0.281599
+   ],
+   "bevel": 0.033,
+   "coords": "dcb5edd69080d39390eeac585a6504edb4fc25abee42f18723761667e9562ff0"
+  },
+  "Verge": {
+   "group": "Roof and rainwater",
+   "part": "Verge",
+   "vertices": 64,
+   "sampleSpan": [
+    15.802267,
+    0.505713,
+    9.388297
+   ],
+   "span": [
+    31.35227,
+    31.605713,
+    9.388297
+   ],
+   "bevel": 0,
+   "coords": "b382f0a467989b2a9c6788046d0c91dad82eb4f9e88bf85a6687afa7556f5a6c"
+  },
+  "Ridge caps": {
+   "group": "Roof and rainwater",
+   "part": "Ridge caps",
+   "vertices": 432,
+   "sampleSpan": [
+    0.69315,
+    1.796889,
+    0.693148
+   ],
+   "span": [
+    0.69315,
+    31.169109,
+    0.693148
+   ],
+   "bevel": 0,
+   "coords": "74f77edea17f14d88a59f70df02b32cb4d861f51a32c73445be788fae6edc2e1"
+  },
+  "Downpipe": {
+   "group": "Roof and rainwater",
+   "part": "Downpipe",
+   "vertices": 40,
+   "sampleSpan": [
+    0.304208,
+    0.304207,
+    12.75
+   ],
+   "span": [
+    29.464209,
+    0.304207,
+    12.75
+   ],
+   "bevel": 0,
+   "coords": "cb106f16d8f10693d358103a6d0380b605d1885d7986b91e682fe3dd44e3cc0b"
+  },
+  "Swan neck": {
+   "group": "Roof and rainwater",
+   "part": "Swan neck",
+   "vertices": 40,
+   "sampleSpan": [
+    1.54283,
+    0.310722,
+    1.331659
+   ],
+   "span": [
+    32.042831,
+    0.310722,
+    1.331659
+   ],
+   "bevel": 0,
+   "coords": "706f1ab61ce85aae017d7eb3d66c5cfde9756f529f06f9361e72a3a68b6b3314"
+  },
+  "Pipe collar": {
+   "group": "Roof and rainwater",
+   "part": "Pipe collar",
+   "vertices": 80,
+   "sampleSpan": [
+    0.410681,
+    0.410683,
+    0.24
+   ],
+   "span": [
+    29.570679,
+    0.410683,
+    6.239999
+   ],
+   "bevel": 0,
+   "coords": "6926d9607062e8e5aea597818b705f3e1dda5ad41ae60f083141656cc23c452a"
+  },
+  "Stack": {
+   "group": "Roof and rainwater",
+   "part": "Stack",
+   "vertices": 8,
+   "sampleSpan": [
+    3.25,
+    3.0,
+    10.000001
+   ],
+   "span": [
+    3.25,
+    3.0,
+    10.000001
+   ],
+   "bevel": 0.09,
+   "coords": "0904c90daf03053c52e64a6adfb7d3805795e9ac9908ac8b9e3260cdf221c0f5"
+  },
+  "Stack cornice": {
+   "group": "Roof and rainwater",
+   "part": "Stack cornice",
+   "vertices": 24,
+   "sampleSpan": [
+    3.44556,
+    3.15843,
+    0.3015
+   ],
+   "span": [
+    3.8284,
+    3.541271,
+    1.8815
+   ],
+   "bevel": 0.0385,
+   "coords": "df4f125165f43fdf052c5a507dbd6fc6c7b8de2d26d3a1979f91d6aae8e8636f"
+  },
+  "Flue pot": {
+   "group": "Roof and rainwater",
+   "part": "Flue pot",
+   "vertices": 96,
+   "sampleSpan": [
+    1.200001,
+    1.200001,
+    1.900002
+   ],
+   "span": [
+    2.84,
+    1.200001,
+    1.900002
+   ],
+   "bevel": 0,
+   "coords": "459275aad93e45e0631f7a058ea1c9ec7321d3357b3c1b5ab4594f948ef5b75b"
+  },
+  "Flue rim": {
+   "group": "Roof and rainwater",
+   "part": "Flue rim",
+   "vertices": 96,
+   "sampleSpan": [
+    1.378,
+    1.378,
+    0.390001
+   ],
+   "span": [
+    3.018,
+    1.378,
+    0.390001
+   ],
+   "bevel": 0,
+   "coords": "2aaf02ce57db3f181aeb2e735a8c551d97d7e3394561e4d7491866c8609cf626"
+  },
+  "Flue shadow": {
+   "group": "Roof and rainwater",
+   "part": "Flue shadow",
+   "vertices": 96,
+   "sampleSpan": [
+    0.98,
+    0.98,
+    0.030001
+   ],
+   "span": [
+    2.619999,
+    0.98,
+    0.030001
+   ],
+   "bevel": 0,
+   "coords": "e404f7b2cb4dff9ae6808148a6d0fd032c50bdd65d4bc032d34575e599be5b3d"
+  },
+  "Oak entrance": {
+   "group": "Casa Limone | entrance",
+   "part": "Oak entrance",
+   "vertices": 8,
+   "sampleSpan": [
+    4.799999,
+    0.390003,
+    5.98
+   ],
+   "span": [
+    4.799999,
+    0.390003,
+    5.98
+   ],
+   "bevel": 0.06,
+   "coords": "3ac6110c1308ddc1b59f131d5556604be35c72d6eb3dcf2f888e1e5a0cefa4eb"
+  },
+  "Portal": {
+   "group": "Casa Limone | entrance",
+   "part": "Portal",
+   "vertices": 16,
+   "sampleSpan": [
+    0.536,
+    0.845901,
+    5.98
+   ],
+   "span": [
+    5.872001,
+    0.845901,
+    5.98
+   ],
+   "bevel": 0.0275,
+   "coords": "348db471ee8c83a66dd2be06ecf0a4e2071964b858b4b0bbc7d5e7a218a46373"
+  },
+  "Raised panel": {
+   "group": "Casa Limone | entrance",
+   "part": "Raised panel",
+   "vertices": 48,
+   "sampleSpan": [
+    1.92,
+    0.16,
+    1.51
+   ],
+   "span": [
+    4.176001,
+    0.16,
+    4.896667
+   ],
+   "bevel": 0.07,
+   "coords": "aff8aa5f945e3cb4f298087872ad8f3934b798b6b949b7f842fab2f367a0349c"
+  },
+  "Recessed panel": {
+   "group": "Casa Limone | entrance",
+   "part": "Recessed panel",
+   "vertices": 48,
+   "sampleSpan": [
+    1.44,
+    0.07,
+    0.993333
+   ],
+   "span": [
+    3.695999,
+    0.07,
+    4.38
+   ],
+   "bevel": 0.04,
+   "coords": "b9492562e3fd2783c93c0d38c8b7e7277cc4b8addfed362b08dbbcf1e56b79a8"
+  },
+  "Door knob": {
+   "group": "Casa Limone | entrance",
+   "part": "Door knob",
+   "vertices": 84,
+   "sampleSpan": [
+    0.20203,
+    0.145344,
+    0.036287
+   ],
+   "span": [
+    1.241402,
+    0.470345,
+    0.38
+   ],
+   "bevel": 0,
+   "coords": "0e0d5b4b355bffded73411c7924c8dbff71433e8f94a2ef534c7d0c17c060d1a"
+  },
+  "Escutcheon": {
+   "group": "Casa Limone | entrance",
+   "part": "Escutcheon",
+   "vertices": 16,
+   "sampleSpan": [
+    0.36,
+    0.120003,
+    0.86
+   ],
+   "span": [
+    1.24,
+    0.120003,
+    0.86
+   ],
+   "bevel": 0.06,
+   "coords": "881775e6b12c339f0b189afbed7de96545b56a5a2bde175a53ae2523ccfd3744"
+  },
+  "Fanlight": {
+   "group": "Casa Limone | entrance",
+   "part": "Fanlight",
+   "vertices": 50,
+   "sampleSpan": [
+    4.799999,
+    0.299999,
+    2.4
+   ],
+   "span": [
+    4.799999,
+    0.299999,
+    2.4
+   ],
+   "bevel": 0,
+   "coords": "89d0b22827a575938bc54325c7bd476a82d6a5a72af40a93a162f91056742171"
+  },
+  "Arch voussoirs": {
+   "group": "Casa Limone | entrance",
+   "part": "Arch voussoirs",
+   "vertices": 160,
+   "sampleSpan": [
+    0.519348,
+    0.715,
+    0.452065
+   ],
+   "span": [
+    5.779599,
+    0.715,
+    2.8898
+   ],
+   "bevel": 0.01375,
+   "coords": "fd6ed6a884c1231628e9cd042a3db8dcc00a1fa06be04b7191be2edd320522f5"
+  },
+  "Keystone": {
+   "group": "Casa Limone | entrance",
+   "part": "Keystone",
+   "vertices": 8,
+   "sampleSpan": [
+    0.67,
+    0.777203,
+    0.8174
+   ],
+   "span": [
+    0.67,
+    0.777203,
+    0.8174
+   ],
+   "bevel": 0.022,
+   "coords": "4da73755369322dd01723afeddf2bc1beea455ea930f2f93cb96c4e4da328f34"
+  },
+  "Fanlight bars": {
+   "group": "Casa Limone | entrance",
+   "part": "Fanlight bars",
+   "vertices": 100,
+   "sampleSpan": [
+    2.134256,
+    0.109081,
+    1.296641
+   ],
+   "span": [
+    4.212717,
+    0.110622,
+    2.44832
+   ],
+   "bevel": 0,
+   "coords": "d9ad19ddee8958aee2bdd16745aaa2f5eb3548e8f1bc145e85d6823eadef0775"
+  },
+  "Sconce arm": {
+   "group": "Casa Limone | entrance",
+   "part": "Sconce arm",
+   "vertices": 40,
+   "sampleSpan": [
+    0.237045,
+    1.450001,
+    0.237045
+   ],
+   "span": [
+    7.897045,
+    1.450001,
+    0.237045
+   ],
+   "bevel": 0,
+   "coords": "0762b005dcc3120cd077f419f1048252e5e48b1b46a7fd67be830f05d3bc1ef8"
+  },
+  "Lantern foot.001": {
+   "group": "Casa Limone | entrance",
+   "part": "Lantern foot",
+   "vertices": 24,
+   "sampleSpan": [
+    0.965925,
+    0.965927,
+    0.2
+   ],
+   "span": [
+    8.625926,
+    0.965927,
+    0.2
+   ],
+   "bevel": 0,
+   "coords": "ef0bbee3c6dfbbe8a7507d43d06fc6053590bdf8ca6676b7ebaa1b870ee7406b"
+  },
+  "Opaline lamp.001": {
+   "group": "Casa Limone | entrance",
+   "part": "Opaline lamp",
+   "vertices": 24,
+   "sampleSpan": [
+    1.0432,
+    1.043198,
+    1.0
+   ],
+   "span": [
+    8.7032,
+    1.043198,
+    1.0
+   ],
+   "bevel": 0,
+   "coords": "697f691e992f497942e61c8b68c8a6d1a2d7266a14c5890f6fa63d207fe9404a"
+  },
+  "Lamp cage.001": {
+   "group": "Casa Limone | entrance",
+   "part": "Lamp cage",
+   "vertices": 240,
+   "sampleSpan": [
+    0.228009,
+    0.098701,
+    1.012741
+   ],
+   "span": [
+    8.858009,
+    1.050865,
+    1.012876
+   ],
+   "bevel": 0,
+   "coords": "834dc3ad39034c4f675143c82e8593fa47c6a8eece1ea7bfe3d7b0391315b5eb"
+  },
+  "Lantern cap.001": {
+   "group": "Casa Limone | entrance",
+   "part": "Lantern cap",
+   "vertices": 24,
+   "sampleSpan": [
+    1.332977,
+    1.332977,
+    0.51
+   ],
+   "span": [
+    8.992977,
+    1.332977,
+    0.51
+   ],
+   "bevel": 0,
+   "coords": "8add30617e88324751cb3dc0a4ddbd07edc17a9d4f33911dc0a864b6b93e90bb"
+  },
+  "Lantern finial.001": {
+   "group": "Casa Limone | entrance",
+   "part": "Lantern finial",
+   "vertices": 84,
+   "sampleSpan": [
+    0.127597,
+    0.067081,
+    0.028647
+   ],
+   "span": [
+    7.888253,
+    0.217079,
+    0.3
+   ],
+   "bevel": 0,
+   "coords": "754a51719f0c1b55880c762c84835e2b60de6eb951e394b5e5fd0ff1e4a9a51f"
+  },
+  "Reveal shadow": {
+   "group": "Casa Limone | entrance",
+   "part": "Reveal shadow",
+   "vertices": 16,
+   "sampleSpan": [
+    4.173599,
+    0.240002,
+    6.6
+   ],
+   "span": [
+    12.173599,
+    0.240002,
+    6.6
+   ],
+   "bevel": 0,
+   "coords": "f44de03428ab10af2067ce80d4f92e84c487dc6bf1812be3157b4040453d3404"
+  },
+  "Lower glazing": {
+   "group": "Casa Limone | entrance",
+   "part": "Lower glazing",
+   "vertices": 16,
+   "sampleSpan": [
+    4.0,
+    0.079998,
+    4.686
+   ],
+   "span": [
+    12.0,
+    0.079998,
+    4.686
+   ],
+   "bevel": 0,
+   "coords": "d66934d6eb31969601a7347a92e8d0a2cc5005a510989fc8d4765eea97cfd067"
+  },
+  "Clerestory": {
+   "group": "Casa Limone | entrance",
+   "part": "Clerestory",
+   "vertices": 16,
+   "sampleSpan": [
+    4.0,
+    0.079998,
+    1.914001
+   ],
+   "span": [
+    12.0,
+    0.079998,
+    1.914001
+   ],
+   "bevel": 0,
+   "coords": "5a60e761c4ba9b68d72c5a0d140d1a21208a4dd06bbd490c9851377d32f05b29"
+  },
+  "Stone jamb": {
+   "group": "Casa Limone | entrance",
+   "part": "Stone jamb",
+   "vertices": 32,
+   "sampleSpan": [
+    0.322401,
+    0.550499,
+    6.8
+   ],
+   "span": [
+    12.664803,
+    0.550499,
+    6.8
+   ],
+   "bevel": 0.03025,
+   "coords": "7023251590db1d62325181bf464443d766a79096d173d6db6c477c399617cc49"
+  },
+  "Window stile": {
+   "group": "Casa Limone | entrance",
+   "part": "Window stile",
+   "vertices": 32,
+   "sampleSpan": [
+    0.1364,
+    0.234901,
+    6.6
+   ],
+   "span": [
+    12.037201,
+    0.234901,
+    6.6
+   ],
+   "bevel": 0.01375,
+   "coords": "9f06c3c79b304338a0f748fc79b77a9d3e48db48ad3a169d23b440a3b4ffb43c"
+  },
+  "Sash rail": {
+   "group": "Casa Limone | entrance",
+   "part": "Sash rail",
+   "vertices": 64,
+   "sampleSpan": [
+    4.0,
+    0.134399,
+    0.0952
+   ],
+   "span": [
+    12.0,
+    0.134399,
+    6.6952
+   ],
+   "bevel": 0.0121,
+   "coords": "fff2181d5c1fa5f66f380b836f33e1e61ce051c559c563f50f7b48d73db88a17"
+  },
+  "Mullion": {
+   "group": "Casa Limone | entrance",
+   "part": "Mullion",
+   "vertices": 16,
+   "sampleSpan": [
+    0.128799,
+    0.139999,
+    6.6
+   ],
+   "span": [
+    8.128799,
+    0.139999,
+    6.6
+   ],
+   "bevel": 0.011,
+   "coords": "8db69d54ef56f4401fc83665b76425534b753f547226272a380885b10552d53a"
+  },
+  "Drip sill": {
+   "group": "Casa Limone | entrance",
+   "part": "Drip sill",
+   "vertices": 16,
+   "sampleSpan": [
+    5.349422,
+    1.067852,
+    0.2728
+   ],
+   "span": [
+    13.349422,
+    1.067852,
+    0.2728
+   ],
+   "bevel": 0.044,
+   "coords": "c8ea43e7b9086e80c771b92191220accd3fe1d315c3c5a64ec4c01301d66de59"
+  },
+  "Lintel": {
+   "group": "Casa Limone | entrance",
+   "part": "Lintel",
+   "vertices": 16,
+   "sampleSpan": [
+    5.035622,
+    0.722878,
+    0.31
+   ],
+   "span": [
+    13.035622,
+    0.722878,
+    0.31
+   ],
+   "bevel": 0.03575,
+   "coords": "88673666ae5dd5bed2506b4a43035da9654dda72ae50556e5af16539cf20fe52"
+  },
+  "Hinged shutter": {
+   "group": "Casa Limone | entrance",
+   "part": "Hinged shutter",
+   "vertices": 16,
+   "sampleSpan": [
+    1.820002,
+    0.34,
+    6.6
+   ],
+   "span": [
+    8.900002,
+    0.34,
+    6.6
+   ],
+   "bevel": 0.05,
+   "coords": "259048956ee6046fc2de62491d0025c94e77c05547bfd94f9bf05b988aacddd4"
+  },
+  "Louvre": {
+   "group": "Casa Limone | entrance",
+   "part": "Louvre",
+   "vertices": 256,
+   "sampleSpan": [
+    1.4,
+    0.1558,
+    0.1664
+   ],
+   "span": [
+    8.480001,
+    0.1558,
+    5.716401
+   ],
+   "bevel": 0.01925,
+   "coords": "b601aefd469bc266a2f5062652b572d7c643efa9c09d05134c13057a2dfa23e4"
+  },
+  "Shutter pintle": {
+   "group": "Casa Limone | entrance",
+   "part": "Shutter pintle",
+   "vertices": 32,
+   "sampleSpan": [
+    0.559999,
+    0.120003,
+    0.13
+   ],
+   "span": [
+    6.34,
+    0.120003,
+    5.67
+   ],
+   "bevel": 0,
+   "coords": "84037de9aa75450a50552999df0fac4a240ea0ea33cec0481168db04b760d4ce"
+  },
+  "Flower box": {
+   "group": "Casa Limone | entrance",
+   "part": "Flower box",
+   "vertices": 8,
+   "sampleSpan": [
+    4.82,
+    1.309998,
+    1.0
+   ],
+   "span": [
+    4.82,
+    1.309998,
+    1.0
+   ],
+   "bevel": 0.08,
+   "coords": "64afed84fb8bf1cefb06add02909784055598b981e85b6d05104471e8a7d3861"
+  },
+  "Rim": {
+   "group": "Casa Limone | entrance",
+   "part": "Rim",
+   "vertices": 8,
+   "sampleSpan": [
+    5.07,
+    1.492287,
+    0.2412
+   ],
+   "span": [
+    5.07,
+    1.492287,
+    0.2412
+   ],
+   "bevel": 0.0275,
+   "coords": "baf5a6b55b08927283f0f6a62b640f8da8e2c5d224f192e1d4b8facc27e6c2ca"
+  },
+  "Box strap": {
+   "group": "Casa Limone | entrance",
+   "part": "Box strap",
+   "vertices": 16,
+   "sampleSpan": [
+    0.121599,
+    1.75,
+    1.2
+   ],
+   "span": [
+    3.206398,
+    1.75,
+    1.2
+   ],
+   "bevel": 0.011,
+   "coords": "4d938c769b126696e3cce9c1cb0ed1b223750c5400340658c80a2d3a8fd00178"
+  },
+  "Clipped shrub.001": {
+   "group": "Casa Limone | entrance",
+   "part": "Clipped shrub",
+   "vertices": 434,
+   "sampleSpan": [
+    0.438749,
+    0.2925,
+    0.039541
+   ],
+   "span": [
+    25.6733,
+    7.7953,
+    3.333527
+   ],
+   "bevel": 0,
+   "coords": "d7f11794c3b3360e5b2c6c4bf3e9b66edee2fbfeaab0c9aa4ac331c9e040266e"
+  },
+  "Folded foliage.001": {
+   "group": "Casa Limone | entrance",
+   "part": "Folded foliage",
+   "vertices": 1880,
+   "sampleSpan": [
+    0.448822,
+    0.646072,
+    0.193014
+   ],
+   "span": [
+    26.491598,
+    8.858829,
+    3.450163
+   ],
+   "bevel": 0,
+   "coords": "44ca38d7e6734404e5cd6577bcf984208e48dd0487b8be846daa6318d28b6a01"
+  },
+  "Petals": {
+   "group": "Casa Limone | entrance",
+   "part": "Petals",
+   "vertices": 1960,
+   "sampleSpan": [
+    0.277128,
+    0.239998,
+    0.0675
+   ],
+   "span": [
+    25.392958,
+    7.973019,
+    2.676296
+   ],
+   "bevel": 0,
+   "coords": "fae8fdb4de087b44cf86ff00b78f1efd72454dce61616ab32a218fac6132b12a"
+  },
+  "Pollen": {
+   "group": "Casa Limone | entrance",
+   "part": "Pollen",
+   "vertices": 392,
+   "sampleSpan": [
+    0.181866,
+    0.157501,
+    0.0425
+   ],
+   "span": [
+    25.053478,
+    7.633736,
+    2.49391
+   ],
+   "bevel": 0,
+   "coords": "54914f8f85867d4d35a7337516dcb881e391abb261ac428ff29d1d486165233d"
+  },
+  "Gable vent": {
+   "group": "Casa Limone | entrance",
+   "part": "Gable vent",
+   "vertices": 192,
+   "sampleSpan": [
+    3.9016,
+    0.509998,
+    3.9016
+   ],
+   "span": [
+    3.9016,
+    0.689999,
+    3.9016
+   ],
+   "bevel": 0,
+   "coords": "7211f42e3cf8df6a81bbefe90442644b4485f85fafe73885af5e1778f79b3025"
+  },
+  "Vent blades": {
+   "group": "Casa Limone | entrance",
+   "part": "Vent blades",
+   "vertices": 40,
+   "sampleSpan": [
+    1.889999,
+    0.153603,
+    0.0832
+   ],
+   "span": [
+    2.450001,
+    0.153603,
+    1.883202
+   ],
+   "bevel": 0,
+   "coords": "5e1215d394794e4ed41817703bc199fe89f78ecfef1696a4621310f179313097"
+  },
+  "Stair riser": {
+   "group": "Casa Limone | entrance",
+   "part": "Stair riser",
+   "vertices": 24,
+   "sampleSpan": [
+    17.0,
+    5.349998,
+    1.61
+   ],
+   "span": [
+    18.16,
+    7.849998,
+    1.61
+   ],
+   "bevel": 0.055,
+   "coords": "0e0d0d7a21f635fa2ad0c56f2d208583ba5be372e7026994aebce1e27964dfc2"
+  },
+  "Stair nosing": {
+   "group": "Casa Limone | entrance",
+   "part": "Stair nosing",
+   "vertices": 24,
+   "sampleSpan": [
+    17.220001,
+    5.57,
+    0.1407
+   ],
+   "span": [
+    18.380001,
+    8.07,
+    1.2407
+   ],
+   "bevel": 0.0275,
+   "coords": "684219735addc2af30a74dd24abfdc6dbb2de68380c7d58a4f07480870ec8ac1"
+  },
+  "Pedestal": {
+   "group": "Casa Limone | entrance",
+   "part": "Pedestal",
+   "vertices": 16,
+   "sampleSpan": [
+    1.1172,
+    1.117203,
+    0.4154
+   ],
+   "span": [
+    16.617201,
+    1.117203,
+    0.4154
+   ],
+   "bevel": 0.04125,
+   "coords": "a7c87962da69c61bb418f42c4bc783a53a4f69b6b592d496c6fdf81d9295fec1"
+  },
+  "Abacus": {
+   "group": "Casa Limone | entrance",
+   "part": "Abacus",
+   "vertices": 16,
+   "sampleSpan": [
+    1.1172,
+    1.117203,
+    0.3484
+   ],
+   "span": [
+    16.617201,
+    1.117203,
+    0.3484
+   ],
+   "bevel": 0.03575,
+   "coords": "300b725f291dc7761533bfd7dde8b99fe66c975e75b318176823b750f25e7143"
+  },
+  "Column moulding": {
+   "group": "Casa Limone | entrance",
+   "part": "Column moulding",
+   "vertices": 480,
+   "sampleSpan": [
+    1.058399,
+    1.058403,
+    0.1943
+   ],
+   "span": [
+    16.558399,
+    1.058403,
+    8.91
+   ],
+   "bevel": 0,
+   "coords": "9cdc4542707676c64d1277a2bbc0d66824b2cae51e32bff2bf7c7b109670a061"
+  },
+  "Tapered limestone column": {
+   "group": "Casa Limone | entrance",
+   "part": "Tapered limestone column",
+   "vertices": 128,
+   "sampleSpan": [
+    0.784,
+    0.784004,
+    8.333799
+   ],
+   "span": [
+    16.284,
+    0.784004,
+    8.333799
+   ],
+   "bevel": 0,
+   "coords": "192ce46d491547cc829e144baca2cea6e861b31331c669b9a045753c7207eac4"
+  },
+  "Planter": {
+   "group": "Casa Limone | entrance",
+   "part": "Planter",
+   "vertices": 96,
+   "sampleSpan": [
+    1.940001,
+    1.940002,
+    1.3968
+   ],
+   "span": [
+    17.440001,
+    1.940002,
+    1.3968
+   ],
+   "bevel": 0,
+   "coords": "591733b40d5905323d0e2fbd626070b8e3b3e46f6298ae9d07ed5edd5d9fbaa0"
+  },
+  "Planter rim": {
+   "group": "Casa Limone | entrance",
+   "part": "Planter rim",
+   "vertices": 96,
+   "sampleSpan": [
+    2.114599,
+    2.114601,
+    0.33
+   ],
+   "span": [
+    17.614599,
+    2.114601,
+    0.33
+   ],
+   "bevel": 0,
+   "coords": "76d03f8f1a6f7da5806613758739e9eb9befbb83bc56e3ee83ac5b3ee73a07b8"
+  },
+  "Peat": {
+   "group": "Casa Limone | entrance",
+   "part": "Peat",
+   "vertices": 96,
+   "sampleSpan": [
+    1.8624,
+    1.862396,
+    0.06
+   ],
+   "span": [
+    17.3624,
+    1.862396,
+    0.06
+   ],
+   "bevel": 0,
+   "coords": "55a910907322efdf389f3a92aa7320be657f2d48f68364fc7898ea6f208752d6"
+  },
+  "Roof decking.001": {
+   "group": "Veranda",
+   "part": "Roof decking",
+   "vertices": 8,
+   "sampleSpan": [
+    19.599998,
+    6.639999,
+    2.67
+   ],
+   "span": [
+    19.599998,
+    6.639999,
+    2.67
+   ],
+   "bevel": 0,
+   "coords": "982bc4d33f8d67320b29eefd9eb365617282bc2ef3dbe99d14b863324373f9f4"
+  },
+  "Pantiles.001": {
+   "group": "Veranda",
+   "part": "Pantiles",
+   "vertices": 800,
+   "sampleSpan": [
+    0.148,
+    1.401039,
+    0.50787
+   ],
+   "span": [
+    19.599998,
+    6.639999,
+    2.219999
+   ],
+   "bevel": 0,
+   "coords": "5abd53e01b340508d746125a6c91ed3f4bc65199d20b9e6db0f751a2d5db8a63"
+  },
+  "Terracotta rolls.001": {
+   "group": "Veranda",
+   "part": "Terracotta rolls",
+   "vertices": 1710,
+   "sampleSpan": [
+    0.383217,
+    1.486515,
+    0.694991
+   ],
+   "span": [
+    19.643227,
+    6.724998,
+    2.407258
+   ],
+   "bevel": 0,
+   "coords": "8b1993b43d3d7cdbee4e31d78498db4bef8a7e2d4dcb703e7e3855601e60b334"
+  },
+  "Timber fascia.001": {
+   "group": "Veranda",
+   "part": "Timber fascia",
+   "vertices": 8,
+   "sampleSpan": [
+    19.599998,
+    0.338001,
+    0.474501
+   ],
+   "span": [
+    19.599998,
+    0.338001,
+    0.474501
+   ],
+   "bevel": 0.033,
+   "coords": "32a486311fa45e4aeb5d0327b57790c7d86a99e868761f4c1006add2c6a9e1d0"
+  },
+  "Half round gutter.001": {
+   "group": "Veranda",
+   "part": "Half round gutter",
+   "vertices": 24,
+   "sampleSpan": [
+    19.599998,
+    0.330345,
+    0.330346
+   ],
+   "span": [
+    19.599998,
+    0.330345,
+    0.330346
+   ],
+   "bevel": 0,
+   "coords": "0d2a74e5b5eba7d745b5fce4da49cc393e3209b7143239be9a36983d683c1175"
+  },
+  "Eave corbel.001": {
+   "group": "Veranda",
+   "part": "Eave corbel",
+   "vertices": 80,
+   "sampleSpan": [
+    0.236801,
+    1.650002,
+    0.281599
+   ],
+   "span": [
+    18.236799,
+    1.650002,
+    0.281599
+   ],
+   "bevel": 0.033,
+   "coords": "dc36478ba54af114916ba367dfbdc80b169ce5033a230f3a13c82e4f4688c0ac"
+  },
+  "Veranda beam": {
+   "group": "Veranda",
+   "part": "Veranda beam",
+   "vertices": 8,
+   "sampleSpan": [
+    19.049999,
+    0.595001,
+    0.6468
+   ],
+   "span": [
+    19.049999,
+    0.595001,
+    0.6468
+   ],
+   "bevel": 0.033,
+   "coords": "dda1947287978c76b9c63791f6780eef38189cdcabac48cf0c96e05eb3e4bc1d"
+  },
+  "Scalloped verge": {
+   "group": "Veranda",
+   "part": "Scalloped verge",
+   "vertices": 40,
+   "sampleSpan": [
+    0.345133,
+    6.749447,
+    2.530332
+   ],
+   "span": [
+    19.945133,
+    6.749447,
+    2.530332
+   ],
+   "bevel": 0,
+   "coords": "dff5ed4e6ec6b5647ca60604d8fd274a9c9cc49927f9e06a7dfadd24964bc2fa"
+  },
+  "Reveal shadow.001": {
+   "group": "Casa Limone | east",
+   "part": "Reveal shadow",
+   "vertices": 24,
+   "sampleSpan": [
+    0.240002,
+    4.3736,
+    7.099999
+   ],
+   "span": [
+    0.240002,
+    22.3736,
+    7.099999
+   ],
+   "bevel": 0,
+   "coords": "31434bb65d8673f588128ea6eb19a7cf9b8c2728973936904554733ae10d8b2a"
+  },
+  "Lower glazing.001": {
+   "group": "Casa Limone | east",
+   "part": "Lower glazing",
+   "vertices": 24,
+   "sampleSpan": [
+    0.079998,
+    4.200001,
+    5.040999
+   ],
+   "span": [
+    0.079998,
+    22.200001,
+    5.040999
+   ],
+   "bevel": 0,
+   "coords": "4957744893c4f3e4d8c59e47d2d3bb08cc61956ebcb79c2244b56ac5fcb67c33"
+  },
+  "Clerestory.001": {
+   "group": "Casa Limone | east",
+   "part": "Clerestory",
+   "vertices": 24,
+   "sampleSpan": [
+    0.079998,
+    4.200001,
+    2.059
+   ],
+   "span": [
+    0.079998,
+    22.200001,
+    2.059
+   ],
+   "bevel": 0,
+   "coords": "8d0cb444a5995b96adc67dba83d12e3faa4b19e2f30571b750f822ae867a3971"
+  },
+  "Stone jamb.001": {
+   "group": "Casa Limone | east",
+   "part": "Stone jamb",
+   "vertices": 48,
+   "sampleSpan": [
+    0.550499,
+    0.322399,
+    7.3
+   ],
+   "span": [
+    0.550499,
+    22.864799,
+    7.3
+   ],
+   "bevel": 0.03025,
+   "coords": "8a453ba22edcec6c59c92cb35c95f69b27cc5723c7ea5c39b5bbc58aa2568676"
+  },
+  "Window stile.001": {
+   "group": "Casa Limone | east",
+   "part": "Window stile",
+   "vertices": 48,
+   "sampleSpan": [
+    0.234901,
+    0.136398,
+    7.099999
+   ],
+   "span": [
+    0.234901,
+    22.237198,
+    7.099999
+   ],
+   "bevel": 0.01375,
+   "coords": "c09a62e9bd40be16331ca4bae019daa13917a5d3ac0a84ca74b8f43c71b3d490"
+  },
+  "Hinged shutter.001": {
+   "group": "Casa Limone | east",
+   "part": "Hinged shutter",
+   "vertices": 48,
+   "sampleSpan": [
+    0.34,
+    1.82,
+    7.099999
+   ],
+   "span": [
+    0.34,
+    27.099998,
+    7.099999
+   ],
+   "bevel": 0.05,
+   "coords": "a280ddecec8165e07bf15ed775251c654bada46109ca0ddeff838c18d0f0f691"
+  },
+  "Louvre.001": {
+   "group": "Casa Limone | east",
+   "part": "Louvre",
+   "vertices": 816,
+   "sampleSpan": [
+    0.1558,
+    1.4,
+    0.166399
+   ],
+   "span": [
+    0.1558,
+    26.68,
+    6.0864
+   ],
+   "bevel": 0.01925,
+   "coords": "09887bef855c33bfc7dd35734df4628caef088318c72fe25e16984a36f032100"
+  },
+  "Shutter pintle.001": {
+   "group": "Casa Limone | east",
+   "part": "Shutter pintle",
+   "vertices": 96,
+   "sampleSpan": [
+    0.120003,
+    0.560001,
+    0.13
+   ],
+   "span": [
+    0.120003,
+    24.540001,
+    6.17
+   ],
+   "bevel": 0,
+   "coords": "cce135dbfaccaddf5756a1226fbf93097e77af76b347a97451bee1c1045f6407"
+  },
+  "Sash rail.001": {
+   "group": "Casa Limone | east",
+   "part": "Sash rail",
+   "vertices": 96,
+   "sampleSpan": [
+    0.134399,
+    4.200001,
+    0.0952
+   ],
+   "span": [
+    0.134399,
+    22.200001,
+    7.195199
+   ],
+   "bevel": 0.0121,
+   "coords": "fd701f5295ebd5f1d5df524cd2ea9ae9afebe20da67dcd95aec6d7788191c2d1"
+  },
+  "Mullion.001": {
+   "group": "Casa Limone | east",
+   "part": "Mullion",
+   "vertices": 24,
+   "sampleSpan": [
+    0.139999,
+    0.128799,
+    7.099999
+   ],
+   "span": [
+    0.139999,
+    18.128799,
+    7.099999
+   ],
+   "bevel": 0.011,
+   "coords": "aa7048d1b372ff1283454397f07fd614a043a20343f964c3f545a91f0c03cf3d"
+  },
+  "Drip sill.001": {
+   "group": "Casa Limone | east",
+   "part": "Drip sill",
+   "vertices": 24,
+   "sampleSpan": [
+    1.067852,
+    5.53878,
+    0.2728
+   ],
+   "span": [
+    1.067852,
+    23.53878,
+    0.2728
+   ],
+   "bevel": 0.044,
+   "coords": "0e76884b0946eceefdd428e05596ffeed52bffe03b8d664fd5547904c9c765e3"
+  },
+  "Lintel.001": {
+   "group": "Casa Limone | east",
+   "part": "Lintel",
+   "vertices": 24,
+   "sampleSpan": [
+    0.722878,
+    5.22422,
+    0.31
+   ],
+   "span": [
+    0.722878,
+    23.22422,
+    0.31
+   ],
+   "bevel": 0.03575,
+   "coords": "42e2a4f09bdfa3f4f38f8c1c22bf8391448ad1f952ce2d11b73292bbb97503c4"
+  },
+  "Flower box.001": {
+   "group": "Casa Limone | east",
+   "part": "Flower box",
+   "vertices": 16,
+   "sampleSpan": [
+    1.309998,
+    5.02,
+    1.0
+   ],
+   "span": [
+    1.309998,
+    23.02,
+    1.0
+   ],
+   "bevel": 0.08,
+   "coords": "7b79741638ffe3f4399aa68783476b137b4cb74044d18bde2af07b34fdc45483"
+  },
+  "Rim.001": {
+   "group": "Casa Limone | east",
+   "part": "Rim",
+   "vertices": 16,
+   "sampleSpan": [
+    1.492287,
+    5.27,
+    0.2412
+   ],
+   "span": [
+    1.492287,
+    23.27,
+    0.2412
+   ],
+   "bevel": 0.0275,
+   "coords": "1045c12b4c0bc15ffc4de2f5ce89392c0a53b18a0b0d2c7784621e14f9ff1acf"
+  },
+  "Box strap.001": {
+   "group": "Casa Limone | east",
+   "part": "Box strap",
+   "vertices": 32,
+   "sampleSpan": [
+    1.75,
+    0.121599,
+    1.2
+   ],
+   "span": [
+    1.75,
+    21.3344,
+    1.2
+   ],
+   "bevel": 0.011,
+   "coords": "ff75553144cf97eae0e35bd37e67841be770baec24d5770e8f8f680607de78f6"
+  },
+  "Clipped shrub.002": {
+   "group": "Casa Limone | east",
+   "part": "Clipped shrub",
+   "vertices": 620,
+   "sampleSpan": [
+    0.2925,
+    0.438749,
+    0.049475
+   ],
+   "span": [
+    1.169998,
+    23.186001,
+    0.939651
+   ],
+   "bevel": 0,
+   "coords": "d4348f129d3cdd9fe69e2551f8819f5c295a8af243bb606dbcbdf783c7d39788"
+  },
+  "Folded foliage.002": {
+   "group": "Casa Limone | east",
+   "part": "Folded foliage",
+   "vertices": 2495,
+   "sampleSpan": [
+    0.409931,
+    0.847134,
+    0.414604
+   ],
+   "span": [
+    2.436558,
+    24.15266,
+    2.668337
+   ],
+   "bevel": 0,
+   "coords": "9ee5dbfc3521e8c074b26bbcbc71127a2b67cc3f8d13a7b52d9f6d4ae1ca3cbb"
+  },
+  "Petals.001": {
+   "group": "Casa Limone | east",
+   "part": "Petals",
+   "vertices": 1890,
+   "sampleSpan": [
+    0.239998,
+    0.277128,
+    0.0675
+   ],
+   "span": [
+    1.449253,
+    22.815163,
+    0.862624
+   ],
+   "bevel": 0,
+   "coords": "8602672fde068aeab4d9380d5897e0daf5c44822dee3eaaada7adffa33e378f9"
+  },
+  "Pollen.001": {
+   "group": "Casa Limone | east",
+   "part": "Pollen",
+   "vertices": 378,
+   "sampleSpan": [
+    0.157501,
+    0.181866,
+    0.0425
+   ],
+   "span": [
+    1.109966,
+    22.475683,
+    0.698437
+   ],
+   "bevel": 0,
+   "coords": "4b949d97ef9b3b221ea7e5ecb6c782a1efb97dc7eb52c45041d2576dece9358b"
+  },
+  "Honed flagstones": {
+   "group": "Orangery",
+   "part": "Honed flagstones",
+   "vertices": 176,
+   "sampleSpan": [
+    3.705,
+    2.455002,
+    0.188172
+   ],
+   "span": [
+    30.355,
+    38.955002,
+    0.219842
+   ],
+   "bevel": 0.063,
+   "coords": "83061abda588f6fdae27c67eb5d0f9c6520f568d9a1f45a09f4f525cfd211189"
+  },
+  "Orange trunk": {
+   "group": "Orangery",
+   "part": "Orange trunk",
+   "vertices": 20,
+   "sampleSpan": [
+    1.835274,
+    1.343056,
+    13.083611
+   ],
+   "span": [
+    1.835274,
+    1.343056,
+    13.083611
+   ],
+   "bevel": 0,
+   "coords": "676e1010bdc432ee1427e623a3ed95612e1799fc128afc34a9ade84baa0fe1e1"
+  },
+  "Orange bough": {
+   "group": "Orangery",
+   "part": "Orange bough",
+   "vertices": 220,
+   "sampleSpan": [
+    4.095253,
+    0.591911,
+    4.500129
+   ],
+   "span": [
+    6.585461,
+    6.530405,
+    11.587547
+   ],
+   "bevel": 0,
+   "coords": "46c665f49dcb0da585f3e14c49027ca24c3f83d6ad331cde18e87ce2fa3b76f5"
+  },
+  "Orange crown": {
+   "group": "Orangery",
+   "part": "Orange crown",
+   "vertices": 1386,
+   "sampleSpan": [
+    1.956497,
+    1.011822,
+    0.355228
+   ],
+   "span": [
+    11.235916,
+    10.585566,
+    12.282528
+   ],
+   "bevel": 0,
+   "coords": "12224fd1712b20ac1a666fc6fcf6fcaa2e7619e7373714310187c7aa5c4c85f7"
+  },
+  "Folded foliage.003": {
+   "group": "Orangery",
+   "part": "Folded foliage",
+   "vertices": 24430,
+   "sampleSpan": [
+    0.594456,
+    2.240612,
+    1.662725
+   ],
+   "span": [
+    44.652596,
+    41.342346,
+    21.42733
+   ],
+   "bevel": 0,
+   "coords": "2ba134dab143316e4bc36f5f265f63dbbabca705702c619560dd4aa2678c616f"
+  },
+  "Oranges": {
+   "group": "Orangery",
+   "part": "Oranges",
+   "vertices": 2871,
+   "sampleSpan": [
+    0.521198,
+    0.264618,
+    0.120086
+   ],
+   "span": [
+    10.574715,
+    10.580841,
+    11.632886
+   ],
+   "bevel": 0,
+   "coords": "658c81f6d95a1e539059491e0b0736107f4562e3fe027f466f8c4dc5cd157206"
+  },
+  "Bench foot": {
+   "group": "Orangery",
+   "part": "Bench foot",
+   "vertices": 64,
+   "sampleSpan": [
+    0.34,
+    0.34,
+    1.72
+   ],
+   "span": [
+    2.220001,
+    6.34,
+    1.72
+   ],
+   "bevel": 0,
+   "coords": "abe39889233ec6d92393e8d18bc413e507a42c25edc8967d97cfedc438c6edd9"
+  },
+  "Bench back": {
+   "group": "Orangery",
+   "part": "Bench back",
+   "vertices": 40,
+   "sampleSpan": [
+    0.761909,
+    0.295918,
+    2.642972
+   ],
+   "span": [
+    0.761909,
+    6.295918,
+    2.642972
+   ],
+   "bevel": 0,
+   "coords": "bc8165d3d9aa4758a38e07b755236ed001353ae28b28505bcc70a4e127f349c2"
+  },
+  "Seat slat": {
+   "group": "Orangery",
+   "part": "Seat slat",
+   "vertices": 32,
+   "sampleSpan": [
+    0.580002,
+    7.959999,
+    0.31
+   ],
+   "span": [
+    2.59,
+    7.959999,
+    0.31
+   ],
+   "bevel": 0.06,
+   "coords": "db9e1ae007d4122c703cf90f673bf89e81aee2107ee745d6e734835d5328e8b9"
+  },
+  "Back slat": {
+   "group": "Orangery",
+   "part": "Back slat",
+   "vertices": 24,
+   "sampleSpan": [
+    0.260002,
+    7.959999,
+    0.59
+   ],
+   "span": [
+    0.540001,
+    7.959999,
+    1.97
+   ],
+   "bevel": 0.06,
+   "coords": "dc6efed0b6b36eaceafb80636f49c5b8391124ddf474ed74c78da8b984b46082"
+  },
+  "Cypress trunk": {
+   "group": "Orangery",
+   "part": "Cypress trunk",
+   "vertices": 48,
+   "sampleSpan": [
+    0.88,
+    0.879999,
+    6.3
+   ],
+   "span": [
+    0.88,
+    0.879999,
+    6.3
+   ],
+   "bevel": 0,
+   "coords": "a34949c10792e84a1a3865ec1bc588a0fd39a79fb495a00064f84d4fa47a6b84"
+  },
+  "Clipped shrub.003": {
+   "group": "Orangery",
+   "part": "Clipped shrub",
+   "vertices": 1798,
+   "sampleSpan": [
+    1.2825,
+    0.855,
+    0.210672
+   ],
+   "span": [
+    42.351501,
+    40.168003,
+    13.8502
+   ],
+   "bevel": 0,
+   "coords": "ad8cefde49ee35aeccf49384bb98e8f68de348cce216de8e7735dcc28561d750"
+  },
+  "Hedge": {
+   "group": "Orangery",
+   "part": "Hedge",
+   "vertices": 8,
+   "sampleSpan": [
+    18.0,
+    1.68,
+    2.0
+   ],
+   "span": [
+    18.0,
+    1.68,
+    2.0
+   ],
+   "bevel": 0.32,
+   "coords": "ae94f0bcaf200756924d5c6cf2ca4004b734698ebdce5d9f4772d9ed427dffaf"
+  },
+  "Petals.002": {
+   "group": "Orangery",
+   "part": "Petals",
+   "vertices": 8960,
+   "sampleSpan": [
+    0.277128,
+    0.240002,
+    0.0675
+   ],
+   "span": [
+    42.450562,
+    40.296288,
+    1.987593
+   ],
+   "bevel": 0,
+   "coords": "dcfe7548fa29b6a529d332acf100e14476f8c73e08ce81d6df3a813e970bb9ad"
+  },
+  "Pollen.002": {
+   "group": "Orangery",
+   "part": "Pollen",
+   "vertices": 1792,
+   "sampleSpan": [
+    0.181866,
+    0.157501,
+    0.0425
+   ],
+   "span": [
+    42.11108,
+    39.957001,
+    1.796525
+   ],
+   "bevel": 0,
+   "coords": "25e0ed556c33cb871a99a3ff61523bceb91c80992afdf1c6b50da1e285d2c798"
+  },
+  "Planter.001": {
+   "group": "Orangery",
+   "part": "Planter",
+   "vertices": 48,
+   "sampleSpan": [
+    1.959999,
+    1.959999,
+    1.4112
+   ],
+   "span": [
+    1.959999,
+    1.959999,
+    1.4112
+   ],
+   "bevel": 0,
+   "coords": "63882735502085f70c25deb3ea0db6453d4ac17ddd918cca3e46744d303f93f5"
+  },
+  "Planter rim.001": {
+   "group": "Orangery",
+   "part": "Planter rim",
+   "vertices": 48,
+   "sampleSpan": [
+    2.136398,
+    2.1364,
+    0.33
+   ],
+   "span": [
+    2.136398,
+    2.1364,
+    0.33
+   ],
+   "bevel": 0,
+   "coords": "4747de2e8bc945103dbb0d75dfce32164a83353ac50cdf85780c77e15a6c91d9"
+  },
+  "Peat.001": {
+   "group": "Orangery",
+   "part": "Peat",
+   "vertices": 48,
+   "sampleSpan": [
+    1.881599,
+    1.881599,
+    0.06
+   ],
+   "span": [
+    1.881599,
+    1.881599,
+    0.06
+   ],
+   "bevel": 0,
+   "coords": "f2b991f85d7340fd9e5e9e6415c3c9a43e201513fe2dae6b990cea031c01abd3"
+  }
+ }
+}

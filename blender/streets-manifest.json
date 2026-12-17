@@ -1,0 +1,1972 @@
+{
+  "Y": {
+    "art_version": "architectural_realism_v1",
+    "seed": 435640,
+    "group": "bus",
+    "frame": [
+      44,
+      36,
+      22,
+      23,
+      8
+    ],
+    "model": "blender/models/streets/Y.blend",
+    "frames": {
+      "00-0.png": "658ad6a78f06d4dc7d14bc1f417fad7df29c86eb9631d79d3583603a8df51a87",
+      "16-0.png": "07d6dee91504780c9e6218e27f49743464a6661331c411b8d175ddab2deae0b5",
+      "00-3.png": "834c53559cd3a0028755ad5e12fa775a2842b0cd38863478ba22c1d59bc66fd6",
+      "00-0-lit.png": "15effe71370bd8eb1eb7782b6c03b91bd3479f3b74fdfb8bb9489ef3b7808ef8",
+      "16-0-lit.png": "abf1b21eae0edb6322e6554c102822a560845ee9a83bd66a67863309420f9277",
+      "00-3-lit.png": "cde43a5b7a30bbf754e30ed877f57e4f7865f5a94bba6c4d75300c6106c797e3",
+      "01-0.png": "b623d1782021f67a7021d355cea30d803f6d46b54f0960fb268495fafecb578d",
+      "02-0.png": "e2b32de00c9cdc1090b207a37a43c338babaa16fd4117fe5406bcddc42033694",
+      "03-0.png": "221d64d71a41480b6b91df0d1aba26a019daec48ae996c506651459f19e010cf",
+      "04-0.png": "44fc4ef22ebb215ee5e9686a04fb5a606800e7abc55e098129bdade8cc0b0ed6",
+      "05-0.png": "53904f620ffd4ffbb016cb4282a9071cdf0b3b5c22dac0cbfc28242444a607d7",
+      "06-0.png": "e2844a3d1fdd03f2b46e582bcf361be2e2e5a7b9737f0ed4e1a1e352b06d668f",
+      "07-0.png": "2272d764de4598172a2169be1066c6feeddbf7aa3bec4c98e51d04c91b8ee66d",
+      "08-0.png": "13b353c05530c3ecb560ab2163768aee249ea498ab15df8828c27894d409b628",
+      "09-0.png": "682c8f591addd2e100cf477ec75bf27aaf6c813033f4d7ebe4dea7ab0e7425a1",
+      "10-0.png": "5b3dd697d925df58c756308b991243283c29ff44949cc837f9a7cbb65ac84b3c",
+      "11-0.png": "b5ccf0105f175ed4b206412ac3496f40cb997d6ad0a1b70af18b2117ca019400",
+      "12-0.png": "14037dba3c64a4406d8197053d0e50044f8cd298cf81670d6593c9a27391bed8",
+      "13-0.png": "254cd439cdb0983dec1620679ea6cb628e7681314164679f9c7ecda69630dbe8",
+      "14-0.png": "2a3ae6d865f5e40496c8f7d25487883f5be60923c18735bcc6dc885cde016370",
+      "15-0.png": "8afa45980db488e1ef339206507166461bf62386acb5b5680c3d1898a64b8e33",
+      "17-0.png": "68a4927a0dda0f863583ce8fab631bca3792de88ef611815e7dccb5118a16f66",
+      "18-0.png": "1654b44de1759fdf2b35b62fb46d52cd0535c1f82681b2aa2ac72a7b8ed53a6f",
+      "19-0.png": "b3c821356cd3eaec24745f52cd416953c1e504c070673ba50b4d38b56c115cbb",
+      "20-0.png": "336479aaacde9001ffbd18f31f6753dff75b5e059087244fd37076a62bb4af35",
+      "21-0.png": "aaab5000b2b0255a0fc786c553cc09fb10da0d08c8045ddd677acad4e3e5df4f",
+      "22-0.png": "0cf754578827d8e7dd8e1fa5169ddcbfbdc18c9842547a71a2e14bd0c99a5e98",
+      "23-0.png": "8b0847824edeaf17274233d4920ee27ab6fd299488488177fcd866f8357c6f3d",
+      "24-0.png": "9a405a9ec0c3165c60680573577a3486c6559fcf51410abd994067e289e15e51",
+      "25-0.png": "fe6517f94a27d9fbf93c5c73febf803d283e447e0a6d8d5c151fa4f125fd253c",
+      "26-0.png": "df8c05c2087918f34ff7ebcd55bc0ecee906d25fca8a315d98adb282020fb354",
+      "27-0.png": "611729bfd426f3d1c44c11917e3711998783782884b8c49974e5f64cdda22fa5",
+      "28-0.png": "bc7cde23872ea72cfacaeee1e9a42f4418b87a52b27b412b5132190afa294a4c",
+      "29-0.png": "9164ebac69451e76fd697f77a8acd03c49829e32748973d1d5a8d58229eedb89",
+      "30-0.png": "a2615a63b7057852007bce585268fce1ffcc6c15b450142d6fc7b1c6ee1f0499",
+      "31-0.png": "588cf939bdc250d083a3802d2a21d68d3b8233087ad5e3a0cd8ea97c85d2885a",
+      "32-0.png": "a11fe63a288537f0057be4c8ee848944becd7e59d647fb8cbe4d67a3b085e634",
+      "33-0.png": "f5bc978d5cf9a71fd5068190f3484716c8fd80e183dce4445e3519b29072e824",
+      "34-0.png": "961ad9b71539437609cdbf9a638afead493720e0d9687176d940d6153a2ab163",
+      "35-0.png": "4c8e3c40c8a2ff88884fde6d949449fdcaf1e5a03332365e1c3e81a8ce78b2a4",
+      "36-0.png": "39e441dc782f469f2015b8be9dbcbdd56e8d689149cfd2008e268c17add17cac",
+      "37-0.png": "c4632baacfc9731762693b64cda741578ed4bb67ec46bfc1f9311af95aec4544",
+      "38-0.png": "799cdb4108e3706ba729e2c029ce92ecb4bd92a904a93d77a3e82b82bbc18dc3",
+      "39-0.png": "3dc07b5bb0a1dd79740dee5a29f3e3d5bc0a4364bbb7f521b3d0e6ab51d16147",
+      "40-0.png": "b849655fe7b7c45e6d74ca5d3a9edfd764b4fa319babd7c46518b086156f3cb0",
+      "41-0.png": "a596cc3ce2cc3e936becf51f9a8ac92a366825ed02110e3f9154e08e376653e6",
+      "42-0.png": "c4fe3ba51463fa302b00f4c90675446afb7845c77c4cdb2f0388e326a88cb5ef",
+      "43-0.png": "0f618e47ddae12bbb18f582bb54d2ccf42c344d551f2aa845211b56ad1f29ce8",
+      "44-0.png": "ba36c6766461c426198edb740dd0da95fddbe04df97fc5f1503d4f3e73e0b026",
+      "45-0.png": "5c8c85303e92beee14b757a931588dce7cb18e86c0cd283b732c3fb4c80452fe",
+      "46-0.png": "78e3ebda9338dba0e3e5224a1eb890fc50f920796742ae312c9486db83468c95",
+      "47-0.png": "5e97116b25ea501bb2095057d4cd5c3da08b41d7722230d1486ec4e9b926ea79",
+      "48-0.png": "022176f496a5b762bb6ef0efeb7061cb9d9cc94017ca39cf4cfc45729c4f66f2",
+      "49-0.png": "03b961326a7242256ce0d46dc76947c54dbd234b584fbb555244eb9c0332c361",
+      "50-0.png": "0d16e7c841c1d5de21a56d6d2c74abd8bb2e22d9f8d797fdeb66ede099881328",
+      "51-0.png": "7aa262aa9d3880fb56dbc81adcd5fdbc18e414a174bedadc2f170d9ad6647e32",
+      "52-0.png": "a6de9dc964ce38b48649b7eb2cc2926b9d77f33066997239637742f206108a4c",
+      "53-0.png": "865370d7379b9b4fd6bf6d380708136738b981defc291e1720dbe2b1bcf1f017",
+      "54-0.png": "7244a247fe13afaa1a5ecea68f311cc0e9af5c520d271d84ab037f9402c70c64",
+      "55-0.png": "f4bffde17774c29db464aa74071e5646c2ccfb10636b577f369ed6542599f3d6",
+      "56-0.png": "eabbdc8026416b7e280c7809d705c1193fead3abd929a0324fd7d5b1f376a6d8",
+      "57-0.png": "b8c817ac0438f120cd546f63230418282b433e5f09678a1b5d2f27dcf2745c4a",
+      "58-0.png": "a7832d8b0aa7ef167db6690b69f88419647e44074eb04ef9081299ef61fb66e1",
+      "59-0.png": "5368c5ed8939647b9f2d54b1c37bf0d48453f0b9efb8750c8bb6ddb22cb527c3",
+      "60-0.png": "81d251e93084bb9e82f40c7ca520ff39f0d84e24da4b255917b8839bc3de89c7",
+      "61-0.png": "c424f8dbe7bb616fee7bcda387a6f813f5bb361b78d83b31ecfa917a29765a5f",
+      "62-0.png": "42f784614cd66a81a1df43cb59615b5b6a1ad0dcb3d336e0c26ca9e854e57593",
+      "63-0.png": "74b08d45f2d9d8b8b8ef43431f463e35360ca02e7fe0dcaec7394c8510031d20",
+      "00-1.png": "5adfde26f03d7ee3afeb493523cdc19676c76610f209f569fb847192094c2bc9",
+      "00-2.png": "11cb6c178a524727ee117948fc78f5b02c3cff6e246e4d4d705b93f9ccb05278",
+      "16-1.png": "acf15c61d3856f3c340b2e72c1842d95cb7f507db456efff5e623f29fdefba10",
+      "16-2.png": "b1aee7cfc956befcd49e747ad1570b35013036c3786aad9b8805f9026b9dfe09",
+      "16-3.png": "ab3a0dcfcbc4930369652c385c899009261805ee1ccb1f403b1ef0f5aeb5eff2",
+      "32-1.png": "8a6a8afe06eaea2419cab31abc8cf8134bd5d3ca7dd76fdfc190a3ee41a756d7",
+      "32-2.png": "ec202bc2bd16c6c5b11e49e614e8d568ac72f3e29d34d96ed95ae9d6235327f6",
+      "32-3.png": "ca1efb60279af11404de7446823754bb1aca10d2c55c1e3552f64e0f52251085",
+      "48-1.png": "6fbf39b5cfe28cbc67672c7f311bdf049a7bcf7ac91b27b133796a8e0253017b",
+      "48-2.png": "fd5d2de8f68db46da96fa0cf10b8c74b1d84c8c7ad6ccf94e9221fa3e14f5636",
+      "48-3.png": "2237cdda98c903731aca28cb4b4d427a86ca6f115113200582c13c6bf0fb3f11",
+      "01-0-lit.png": "d009e4e096975c31f4836f0cacbdf5e85516e47011f6e95ac1e17d171a2e0a71",
+      "02-0-lit.png": "215483e1327a9252beced0ec1696927ce50210a5e5c16604ace6a9c8155a46c8",
+      "03-0-lit.png": "f829d441b713479c153368a51134cbb42cf05196426d1aa938555a494e351907",
+      "04-0-lit.png": "64aba6dfef83c4a7196a6ab66054de2abcddb6978f27833c8f5843a30c104f64",
+      "05-0-lit.png": "8b844197f76b0717a0d999308b2dfd8866de0811fbb9336e01ccfda03bc2abea",
+      "06-0-lit.png": "c666195d701343962ae6a34b4f2572e2589a009e90cf4c98032a14c0bd6469cf",
+      "07-0-lit.png": "3905dbac54040828261f01c5049f141974dc92954642a190e9d51451e09ca740",
+      "08-0-lit.png": "c27735594077096e883c289c9e2300678582e5c3bf0e0bd6bad72ce25c09fa03",
+      "09-0-lit.png": "648380108ea6405cb8387a75f30ca71c9a5dcc63e9bf7157e037424bf342507f",
+      "10-0-lit.png": "826e76c574e0fc2856d98a366e174070dafcc40540c633c84779f88b7ae9e804",
+      "11-0-lit.png": "c157e6ca117e0499f7e3733322b39764eaf4acfbd289919790b945b3b3821189",
+      "12-0-lit.png": "f2d9873fde10e31d37539b8c74efac6c803884e027f58045607f5f359b3eac27",
+      "13-0-lit.png": "3ca4a30b44327ce7d3d1ea77bc709a283c7415d213a90a477fea784223413a70",
+      "14-0-lit.png": "78283ea017bbdf18d1c3dc172994aca88be59a71fc12245e13d4dea27d006b25",
+      "15-0-lit.png": "eb2b46e8da8a73a538a4a77bd11e81c1a2514e32174747fcf7e9182da2dc0a3c",
+      "17-0-lit.png": "d8b58bbdb6460c4c785f54de76a00b367cd596c15eff4c0ec230aa698de220d6",
+      "18-0-lit.png": "5bb173de03890e0af865dde40580278222c5c39bc11df35ba101128a2b513be4",
+      "19-0-lit.png": "7f78f3d4fad4129a5d58476ed213240f2f951f7af89f30921bfa67a4765bd228",
+      "20-0-lit.png": "6cf127990e4822784926969bf7f9cb9ba9a1baaf808c4ae1897eb888a438e32f",
+      "21-0-lit.png": "c9e5841ba7babb6696d6ac89366a463ea82f1988692e102ce3bb3fcd16cdaf87",
+      "22-0-lit.png": "bc6ae3555791b32cfd05db5f9ac52ed4123c56e00c6e6b357fa1790cf744db75",
+      "23-0-lit.png": "42299f3e0c9c65c276a05199bbbba786772efe85a31c015cd0e7a607ccc75834",
+      "24-0-lit.png": "56fe107eecb09ebc50f17aefa20961d956499ab8b49baba8553aa4605b75a725",
+      "25-0-lit.png": "07411c29e5694b8f642637c7e0e10fd2a84cadefead224e95fc6ac96f659cecd",
+      "26-0-lit.png": "4712dac99ba8c31f98e4e0d180a60c1d6ff8be862668da3acc7fe91442c34f99",
+      "27-0-lit.png": "25c7af6d98b6ec42920c8d2b97c4580ba1be6b9a3b55be539f1ee63784cac34c",
+      "28-0-lit.png": "4f339014c2cee5176d8269200d6a506dca542a815765fd276fc988496e2ae883",
+      "29-0-lit.png": "4fb09bd7b74307ecce82e90a8819a350fe6007f84eb3e07c394df7e88aee8a94",
+      "30-0-lit.png": "9f9abd6566971f64e9ef7f0780a43d563bb480f829f68702e586512ff8830480",
+      "31-0-lit.png": "02a5536669bd9c2aa87443ed1c712580b2a6bb0d80310a89425eb5668185e5d8",
+      "32-0-lit.png": "d7efb62cb1ba79ca40437f0967a2ca16cc60ade8e0dcaa7aae92e5c4eca79e00",
+      "33-0-lit.png": "f3a30cda60fd0de03a1c0c5cd209423d3791f13fb175066fc5dc8412a439f1d7",
+      "34-0-lit.png": "cba9cb343f8c9adc555885bbd81c81379b8624767df7f29e26a5534c1befb8f7",
+      "35-0-lit.png": "fe22054664f96f5d627202755e1b330e9cde035fd879b9bbfd38b4d2ec840364",
+      "36-0-lit.png": "0b0257f17ff5c53b3ac3e0213dc37b93f1749039819f807dc189fa7cd60a4051",
+      "37-0-lit.png": "06169bbed742cb130449517ff65566b2ce003962c335419fe03ed1f436f37b12",
+      "38-0-lit.png": "9d65a474de154f380c53794de7ad3ae21400497d2fc39957094fd07ee2369b96",
+      "39-0-lit.png": "dba42de698e7d4303f1bc830be27c1757fbff451d6630cf680d2c154583e8a4c",
+      "40-0-lit.png": "4be87c8cb975489d7a715fb7d92b1f2ad24b23aaa7d6ab578251ff44af8a632e",
+      "41-0-lit.png": "fb692434613fd0d41db1049baf31c685ea9a27470ee44d06173aea0d099cdbbc",
+      "42-0-lit.png": "57c93ee44feb3d65cde93cd23c198df6a7b942558f209bd371b44cb5cc632770",
+      "43-0-lit.png": "c184ec5c8c03d44ae360f2cc3fa3a6dccd5f77cdaabaa70813640cd44dcaa1de",
+      "44-0-lit.png": "5b5eac59d17235c5c64bda3785cd5b451363c6a9fb1167c1e52fc657d582d976",
+      "45-0-lit.png": "03c3f115e3cc6d911a0dd69b37504cb10c7778a98926337031c62deb49a1a215",
+      "46-0-lit.png": "2d8f0f5127e198d7c731847d2a9a36688c30cb10c69f22a3b65c58202e330dbb",
+      "47-0-lit.png": "26e05c31fac72814fb4453aa45acdfbf5166da616775ed1ee8a8038d0d2e7d49",
+      "48-0-lit.png": "1db70943136f14d628ebc6c9eaeb418d10925535d8ccfb5420c7d5988b85d8f8",
+      "49-0-lit.png": "3a68a77caf460b9907ae23adac7b76c53c25e7228d9efda942c2a72427f184fa",
+      "50-0-lit.png": "d2ba7cfe2ca1a901a274eecc3ebebe644e1b5ba924cc565f75e8b5db0235452e",
+      "51-0-lit.png": "627e1e8b1999ed541e41c2ba7af4d31cbfc9fe4302ba585521d7c92bfdbd006e",
+      "52-0-lit.png": "dfc20b404ea49965abdc8711aa7ddf9fd1834b7e8871707433da412321dac052",
+      "53-0-lit.png": "b38243262b9ba51da7187782bfcf1dbd54e179ac21efc732a698b5f679a07e72",
+      "54-0-lit.png": "824c92369165bc4ba3f70eae554a8f15fa1810b9d5bee5c5e133df35023bb8df",
+      "55-0-lit.png": "55b6a5661b195114bb5f8b7e4f77ad91a4239c2666b051e8f53650ae75b01283",
+      "56-0-lit.png": "1874c85635e0a6f2d93e160f4d03f6de525dc3a06b63abcb1e25a81f04f69e66",
+      "57-0-lit.png": "a239201b23f38b2f66942960dbe6ff1d9d8dd1f6b711a0f24110f0ca67917068",
+      "58-0-lit.png": "5cd72160cfd08c3a9147a8545fef63eb3b1bd4faa2eddac2de17f6c312b0277e",
+      "59-0-lit.png": "cd03b8ebcbacf0ec8fc23eb795a11e8dfeb3550b361f9ec6f5b757520b96d5ad",
+      "60-0-lit.png": "04937084d5cf75247d1d1165c76f02294069153a64a71314e798893aa11f3b4b",
+      "61-0-lit.png": "dab33a435da3b4a12a4ada96b28639eb27b14cefd8e72e76600dcf467ccd20c6",
+      "62-0-lit.png": "1699d20301453bbe1286fc6f913319cfc59f15fb6499c409df6279e72731867f",
+      "63-0-lit.png": "3ec6ea2d23177f89d3a432df393bdd84dce5ac253858fa389bd1a98a6993c405",
+      "00-1-lit.png": "fcb489717ceea6fa12ff94e32d59a2daa6c12daf65d474b165b7306f870e2173",
+      "00-2-lit.png": "533ea9191a79c46b4a9a0be12b718637b1aa2b780e5d5243689cc5a21ec9d21c",
+      "16-1-lit.png": "76bca8b52050014b363135abcafe0ddc9261e705e68afbac664352c0eb779f20",
+      "16-2-lit.png": "5552327452d4e5bfae37abdf798d13f4e22e1faa01f11e02a5854d92b0096c08",
+      "16-3-lit.png": "de93708b4b78c26ad86e7ae3cf3fbd1a8722ccf76fc9780d4bc53e122a31dac7",
+      "32-1-lit.png": "d7efb62cb1ba79ca40437f0967a2ca16cc60ade8e0dcaa7aae92e5c4eca79e00",
+      "32-2-lit.png": "dbc7c3f8438b9ac49b17d7604cb1354d5d385c1ec49cec422c0654daa3898ac6",
+      "32-3-lit.png": "6b12b1e95451de877b434fbb68e08140502c314b6f2c6ece7f54a92aa1caa672",
+      "48-1-lit.png": "e6d23863ef3736628cc7fa0d4b92336350d07a313ff1c21bffdc67c4b7496e80",
+      "48-2-lit.png": "112d97fcd518dad27c4be45052cdd7911076f3680f126fce879bd13e65d69b82",
+      "48-3-lit.png": "31df06a0c52fb8f6f90685cbe432a5882b5dc93eae6278c72c6c09efc8514f6f"
+    },
+    "seconds": 45.67899999999999,
+    "vehicle": {
+      "length": 25.2,
+      "width": 7.6,
+      "height": 10.1,
+      "wheelbase": 14.2,
+      "front": 5.5,
+      "rear": 5.5,
+      "door": [
+        4.2,
+        3.8,
+        0
+      ],
+      "head": [
+        12.56,
+        2.71,
+        3.35
+      ],
+      "tail": [
+        -12.43,
+        2.9,
+        3.54
+      ],
+      "indicator": [
+        12.57,
+        3.3,
+        3.35
+      ],
+      "doorWidth": 3.26,
+      "tyre": 1.57,
+      "headings": 64
+    },
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "d74cdd0e420488927bcf2c5f076283cca26fcc2db71e1b6222d110590a344a02",
+    "projectionError": 2.384185791015625e-06
+  },
+  "E": {
+    "art_version": "architectural_realism_v1",
+    "seed": 438325,
+    "group": "bus",
+    "frame": [
+      44,
+      36,
+      22,
+      23,
+      8
+    ],
+    "model": "blender/models/streets/E.blend",
+    "frames": {
+      "00-0.png": "674b49073fd3d7c1f28dd296c91563e05e5dbd35908db0562b09ab397ea1cb48",
+      "16-0.png": "f39793465fbd8db0e497799573110362609eff4b27d17ce3a9d3d5f35ee51538",
+      "00-3.png": "43287748819d2620c722ab445ee766406138c02969f8712c33c58e04356acfb3",
+      "00-0-lit.png": "bf65c48c0586d0c3eb8e6934a66e29ad805315f132e21a1cb70c6590dce68320",
+      "16-0-lit.png": "5835658c3c48638fdfbf8fb2af48366481933a7475c31dd195ac2f7fcc43b4c9",
+      "00-3-lit.png": "a501ee8440aca3daa48eb61f1e185c942b8bfbc4a6bfc70ae760b31ddfa629e0",
+      "01-0.png": "def30e19534379babcf76aa220ccc9f14b750dae9a33e5b8d9e204d17792bd36",
+      "02-0.png": "e1099fbf78193445a2f4a8a410bff026435783218eb046d2e76a2678fecfbed0",
+      "03-0.png": "836a965c96062884333ace17371e201e3530abe0989a4147d49835fba31fb76e",
+      "04-0.png": "9c76f50a0fdc209f009b8fa8e7dc2cd3804bfcd551cda99dd76504453a1bf6a1",
+      "05-0.png": "060db622cebc014f9b8afd526b8543c0560063d5b539613000ee0ad517a1749d",
+      "06-0.png": "89ea58da33a4c1935ac84c5411048a7b44001bbab5205f5d0a64ab4783387c27",
+      "07-0.png": "a3e89703156d01946410970ea9670fde78de52a318c393fa0fcff46f8916805c",
+      "08-0.png": "a0d3703ed3e9db95dfe4f5eaa0ee22e02792ce4d1f8a530ae5d0590a405a9f93",
+      "09-0.png": "cf8fe823c79a6b03decbe2c8c67b2771c4a9a29be8c22218f3d66e559cb82e53",
+      "10-0.png": "dcf6f4de03736b8f16be9b7a9ab3c75c5d179a6e93603e67080d9e2f1a124b39",
+      "11-0.png": "5915155cd43983b6529a9f16b997d9a6e872eb5c7de6dedcb91015357e2cb070",
+      "12-0.png": "f13c23cdd15e6b4a2c882a09ce57bfdfa52e1b21f6346a1371ffa8a7a82e800f",
+      "13-0.png": "4e9dd52150264b883f1c8bb96d1a4e8682b2e91ad8e446bb6adbe2d9e8efedff",
+      "14-0.png": "fc5786f20a5f3354c604d76e89349d2120548c85810cb5c6a0446b67c12880ac",
+      "15-0.png": "e1c21e700264ae156f69b137c2638634f68f355be488982140a8c38566698424",
+      "17-0.png": "a6ca1664348f3d91675508f8cda6b9bcd31dbd8b830801880f25d1bc4d7145a5",
+      "18-0.png": "0b5a3a91dfa6be6537a284e14aeee41d33ce1e661d3d07d1a6769bdec9707a20",
+      "19-0.png": "26a99ed1c61b9def6622b56c5e20eb3e22c9e6c843b250c7dbcdff9b5e796948",
+      "20-0.png": "59ef90bf6a800b503f943fe9283189032d5b851f4dafb899be31ffe9df20f4ab",
+      "21-0.png": "1446b0e8a893d7d12caca0783556f81e65932c97de1dffe4a92456bffd425fa0",
+      "22-0.png": "63a8e6f6a32386493de8f98a65d7431b3b662d71e80f6c473d53e5bf20132d53",
+      "23-0.png": "233feded8010abe997bbe466c69ec6e652f77b187e116e1e3a8bc268d17c18e9",
+      "24-0.png": "65d0b6092bab39f45439f48f26e975f0200db1caa263d1f50f7d70ef3129bdaa",
+      "25-0.png": "b49bf426b5dc6cd101e23b155d1ea438b74f94fbec15f5ea5dd901c670bd50fd",
+      "26-0.png": "72f4c2c5cf3b2b73ab4610a84a133864d72f3c008f137e8cbf770ca08ca90da0",
+      "27-0.png": "23cf7af49a86247d9f1ba5176af3b59a955d0870d7f4ed49f9d21f482d9b5f99",
+      "28-0.png": "5c09142bd3b70810c9623242db160faa8dc65854f3ee7dc8875ba46cf2a663d2",
+      "29-0.png": "f64b492071d952e16564420933084959ffcac5f22a59ceb09414ecd105a8543a",
+      "30-0.png": "152be8325d8f148858fb6434c7e552a8a9fb2e7b19f79ddb944103a36238debe",
+      "31-0.png": "593a03596d7ed19ba3e86b6b80c24c49265da4d29cd7a74ebde73bc703bd3fec",
+      "32-0.png": "76d4a0de8da3c72493d68199b232e70d88d71cb327a8ff3262c75465af51107d",
+      "33-0.png": "fb825dfb4dee661ae31f2f615c5514bf41d3a2b10026e04dc2ce9f97f7cd80c4",
+      "34-0.png": "af09a7ee55d30afe14e8fd572520958b4716e5148118adcca8af847d887b2ce8",
+      "35-0.png": "b976e1bd0030476a008342853352947e298bfa409f431bfac83bd73bb43f07cd",
+      "36-0.png": "d51926d44abab78b96bd97289e8e10d4a5946a96fdcf4aa67ea5eb36518d524b",
+      "37-0.png": "981430c44ca3c18d78709a750d0fa05f12870cd2d4514710157748bf06defecb",
+      "38-0.png": "de3af360438960ef1afeabb967524ae6f8a1d651898da0ae963361509beadd73",
+      "39-0.png": "0a8a88f4e6900cb52874a1e23424f84116523e568296e5730e4055f81081b3de",
+      "40-0.png": "c49cc1e33f9a6b948efe539d31c7dcfea487650b2aef841082a419e45bebc471",
+      "41-0.png": "0f5dde1bdb891814d6c9a673c0101f3d2ba8483a01e6426c6a74cecbd860843d",
+      "42-0.png": "026220ecad1b063b2187f5fabd22d5860a1116726ac4a1010eb30673c2666206",
+      "43-0.png": "ffdc598caa82687360852361c6c17421a56200da54d81de62c48efa1e153c9fd",
+      "44-0.png": "20c0ae193ede0e4ca2816b79e48f18c56dbdb7195131191f9436e17d8ef307e2",
+      "45-0.png": "9840af116e79b7adeeab2fa3c6a46a77431c60179f16771e586e020ab2d3a98d",
+      "46-0.png": "82904eb7d327d7b60a5421fe9df512d6f62a5c91e529f1576dac69706cb10cce",
+      "47-0.png": "201652dc1d666b35312c75e732b2b789a8dd78e1775839ec86019f2f27859205",
+      "48-0.png": "b1a1ef2c3c9d23e5e195d26be7c0aab58288721b53724ab27979b3aaa3b8b131",
+      "49-0.png": "0e76943f350dcfc0bf36f82a39581b792e8f4ce5353ac8c32bf6623ccb88e837",
+      "50-0.png": "e83c43208570d3dbf762ff39edebc5bc718f6c9c20a2e4b2efa1e3751aa48ca6",
+      "51-0.png": "1d7cb9df77d19405e1878aa2d5b083fc9180a2c2c271e04f2f8d3a622db64230",
+      "52-0.png": "3c5e10c15dc62b6d06a4da0b05a91241110c8e49de3028e9c171a9cb7708b74d",
+      "53-0.png": "5c6c144151301cff2c18199dd77f916c84ac13b6430311f44ea95f8aa6dbeffd",
+      "54-0.png": "30ac695910ba1aedba159ff6aed26edae9ede37bb2148356bf3da2bb31648056",
+      "55-0.png": "5e3fdd92cbd34941b489b3543e1b844656e16a5be4a306debd05f21b4c5f1438",
+      "56-0.png": "6af24c1d38420c609cb8129bac1a9ae2f2637730ddaa97785acd627fc06953a7",
+      "57-0.png": "30fba78ac8efab1a39d06a9c978ea666aace254bc0cecc6cf04e10218a39cae6",
+      "58-0.png": "20cff228a1e9003edaef08a38efe103768658d6794660b771ff5e65583fcf055",
+      "59-0.png": "c71298e5719e0665f255703a4257de5ebf446a97df9b71b3752d7ca1a80023b7",
+      "60-0.png": "9a31d0b7636478f00af21b7fae8455b423880386cf309dcd5bc168ac929da696",
+      "61-0.png": "1117a639a73049d9a9090ce930cec93713862462382a183ea772c486784fad4f",
+      "62-0.png": "262772e7061a807e2ca99c9d0e45a0cb60f0c556d17147e9fcd96964a899931d",
+      "63-0.png": "646884626055ba15c4206bd383b3f03ca1e07fd11b134d30127c3d0edad85efc",
+      "00-1.png": "a6137aa2bd42307c2b9df4d05f5c137c800c0020a83ae7a03f13ec6d0d6ccaa0",
+      "00-2.png": "a8b1778054141201f6fd9f08ba201aec4e8d8fcb3bfdd3a05da6325a37c35d49",
+      "16-1.png": "7ffd94c937ef515ed2c2ba80b84f8f0b0d9099d9f155c2aa4b38c44309bf558a",
+      "16-2.png": "7a70cd87063f63595db5c039e6e789e312a2b45a2a1681d4238b4ff8c2cf70fd",
+      "16-3.png": "75ed2a683461e270772b44accd900364a2bc7ffeae8fc8400b804d154bb13964",
+      "32-1.png": "9c283973e508aa1ffedfe2b99792777d0af8aeb4b26fa7990bddf0527549e560",
+      "32-2.png": "f1906caf17e42a1bc1bdbe5ccdfea28904cdebcb30db5da1c9159008f09d4ecb",
+      "32-3.png": "884ceea21cf3c0861fec9f76f402089cf0d236fbb7100a7baf99aa6611d575a4",
+      "48-1.png": "480b3990ac0c95dc9afd7ecd0e02dddc164b72314ec346469c23afaa1d7bded8",
+      "48-2.png": "d61827d1921d7e7bcb55dee2f8f76b9454edc5998ee4e5b11761ddc2b73acdf7",
+      "48-3.png": "b80cead384bb8aed5be23ab59e0d79c51038bb445642f96beea4de2963bda58c",
+      "01-0-lit.png": "f4d3615aac6beae4553f226649560d401e5183854f657a343751cabd1d826145",
+      "02-0-lit.png": "38acabab34fe7dc58c8325fd482641bb13c2ddb8202b59a1a488aaaa7b6ca810",
+      "03-0-lit.png": "2d40ed5fcc815f11e989bd4aa08c56cd4ff9569e35edaae9c6da6729e5920664",
+      "04-0-lit.png": "c4ff96feb2cdf7fdda056e89f4ff636bbafcce414cde5d96180e09dd401e1f17",
+      "05-0-lit.png": "b52c6590be374bf58e1b2536eed78af49aad41dc50d60773dcf8572fadda4a85",
+      "06-0-lit.png": "8140ad103b46329056556746f99d2679178b27c90ee9776362189c263abe64f2",
+      "07-0-lit.png": "11a4e89f6f73ed0accd2b9944d8b6dd31452c8d035c8d34e973bca45832109e8",
+      "08-0-lit.png": "11863a067b856049123411caef56889f1afbe63ecefab2517edbab69af4fcae7",
+      "09-0-lit.png": "07eaa1b43c93ca5b83c812d0ff956594d690c0eaa78edbb3cc43404b76ade9ff",
+      "10-0-lit.png": "c40764e7a526aa091bfdf8cf09eee30a5b082593ff6b19214f138d61d9b766b9",
+      "11-0-lit.png": "b43ac97e90ee1dfcd7c4352d3714d3a6733f97408e62376f5da139658c120895",
+      "12-0-lit.png": "752f1986753ceaa4fcf87745f7d1aff797b2d693525619022489fa803bb6e6d1",
+      "13-0-lit.png": "60b875dce02ad484966bdb881babacff51b6a2dcf6c9e778bbf259e509e5ac5f",
+      "14-0-lit.png": "a212ca11bd069e347e7d68496d0b27d1cf845a2e2b383fc5ebb297377262f0a2",
+      "15-0-lit.png": "0e15702185ccc5697e760eaa435f32eb21715cd41a35ade688ddb65dd1d53a93",
+      "17-0-lit.png": "d382394517e5be678e45df25acd8b3397931ee62e2f59d0580f634e92b9c5e00",
+      "18-0-lit.png": "086cef0d2ac3d2c01b98252d21b7b12ea8050ac6b0978b60182c1af8328e4fbe",
+      "19-0-lit.png": "7726eb739a1515adb3978394f15ce684af3034d68e7ede3fde5719a565a10559",
+      "20-0-lit.png": "ffb59400927972869a476a2ef0ca13ffdae8448c2ad31d9a17ee14e2bd3b0142",
+      "21-0-lit.png": "a5c051b0d715937cae4ca08132081903660e05df85dc990156e9d22cb794431a",
+      "22-0-lit.png": "585a4c64462aaea36cb104f2385c686523366213e280a0545d7acd6009098b3a",
+      "23-0-lit.png": "6659a6ba140ae3abb860e5ca4fd5fcf3e96d9a427f7ff258bc338f56a6b290f7",
+      "24-0-lit.png": "8a9b2a7a41dc54078c7b5332ae909a39628372b89eeeed24f445d15e1c2c39e8",
+      "25-0-lit.png": "dd190268e05f95f46239dc9eb318621f16cf254318ce5256d9c6daed8ec48b1b",
+      "26-0-lit.png": "b32b482b0bfce74700394a2b0002a34f9aa4c649a68993733f7e122bfb156301",
+      "27-0-lit.png": "7de77cf213658a3fb7a267ca72d13b0797387f79be07ef749ab36690fb2d32fb",
+      "28-0-lit.png": "88b33b8c715532370e31d254be23d952a3abccc3f3c0e3dcd0c5b8de5ccdbf7c",
+      "29-0-lit.png": "8640443a15c2d4165bcd2485d8ead81e63c2fa4c53d2ea98d868a93e09e7ebe0",
+      "30-0-lit.png": "16fea2e81e35056e6a148a90dc4e6d85f88dd403e093deb4f5cb70054bc7c61e",
+      "31-0-lit.png": "7b7b8658199be03187682f108c69da35267bf6cd47f13d96f7c398fdd2fb4e42",
+      "32-0-lit.png": "c711916d0f6e188c1811e09d233c46a693b51efa050f7daf16285279230cd6f6",
+      "33-0-lit.png": "b89e9920083a20b42e932568b2b2de316b5b6d5b2531a87b43a097af57a7ea98",
+      "34-0-lit.png": "1070b951071fc75c20ab5ac1574afd66e3b6000291fdedf212ce345b0bb6ad9e",
+      "35-0-lit.png": "ea54d713370564e1d007f490622fceb4c22c89d2e7a9014903b4f84823564313",
+      "36-0-lit.png": "1537b2d61c430733d82af4fdac89edb591f1b4229402f2a0d6a19fc642743666",
+      "37-0-lit.png": "304b44234551aea5ffebe948edd3684586956f9f6fb53361196029859ea50384",
+      "38-0-lit.png": "54b617fb06a0061cd9e4578a98366c540c78176557edc5e748852130af4d76c8",
+      "39-0-lit.png": "5946fd085a18a161c098d688397d3925bdd88dc022987c6ceaad9d5d35f9633f",
+      "40-0-lit.png": "550968cb7ae96179ac8f56cae5e543ae652a05f17b9ff0ed3c5524d84a40627e",
+      "41-0-lit.png": "25998c53026e2d789e4818bbe1ff63549f16bbd60269e8f778a4236e85c8355b",
+      "42-0-lit.png": "700ad12011d063ba26ae4e9ada4ff1af1f2c56435efb2cef0c6dcaa019abf7f0",
+      "43-0-lit.png": "568d9b8c24b41ccf6b057217a03515fb5031ffd0284f28a96a704baaf67e1430",
+      "44-0-lit.png": "bedaadebd05f9b2a909c99be2d31b9277d0499ebc483f451a1bded236263f6f4",
+      "45-0-lit.png": "193383e12304f849741247c70fd7bbbde0590deac9403fb2ba69b974026eaa01",
+      "46-0-lit.png": "9e56df3039459eafaaa41066dd1fcc20d645a7b20e5af179ad7e1fc7a17bee7d",
+      "47-0-lit.png": "4de94e4b0904e5d47fece53254f02591386e6733723da0a9a297abac959a96ec",
+      "48-0-lit.png": "157c706be3845b4d9cb7e1390924d3afe672a0752c0ee3be94e7771566cf126e",
+      "49-0-lit.png": "4673f4f47d0fd48d2cca0a8c0b015ac09129a5fa26c9a9465522ce3bfd7c1c37",
+      "50-0-lit.png": "829ed138b6c15d2cbd31d57c28358010560e810db4b45741b8f489d9e9c7c126",
+      "51-0-lit.png": "4de02f4e5b68976e138b14493b3e0ba2565a4804eea88429aa91fa9b7077efe2",
+      "52-0-lit.png": "84d911a2623c9b9a42021bf70db5450267bfd67d293f855103fd6e5d3c042422",
+      "53-0-lit.png": "29129429e8297bf4923f9f331ff049b298a4a59b6363f79006cd901958f38a79",
+      "54-0-lit.png": "bda911f6f3419ad0ea1cc61b52e936fefe262c0b813170b83163e78c450a62f2",
+      "55-0-lit.png": "778d9de8552ac2752fd1a581d18f8bf358cb100afd8a985698c2ab143171c630",
+      "56-0-lit.png": "30ad90c2d799d73257f5539100fa25b0b338969dbb718ea43cea71aac3b0170a",
+      "57-0-lit.png": "237438ac8ba3e0a1258cb95445df29f154efefef6ecd307480aac1efe36d1f92",
+      "58-0-lit.png": "d5f59542553e3871baf4e2bdafcd9ffc2dc819af02686ab3a006b1d8e041ec49",
+      "59-0-lit.png": "eb81c7ea93dd2d6cb1e6d5205407b60760f6b64618650831b34331a138618d52",
+      "60-0-lit.png": "6687bed4e81ec8ba6020f499ce5f90fafd0a3399002967d6440c101dc3942ca1",
+      "61-0-lit.png": "4a1a43c737b130dd2db0a929642c29f9a2e6d9759793cf9d35a3d704e8e1107a",
+      "62-0-lit.png": "38a79150ee1ba08a7071e41f633be87c73127150852180078054fd6bf1e54cf7",
+      "63-0-lit.png": "4aba8ec2d841d5f1f60b654269d6f0dc9d70fb1af8d3b429f936406cd235bfff",
+      "00-1-lit.png": "70aa8000637ba81da2a05d49dcf79749f73f65e075adf1b51a153b1278fbf67e",
+      "00-2-lit.png": "4f07cb09e74af4718d0e6a12cd86fe8fed05c2f29b84f54eeedcec68205911d8",
+      "16-1-lit.png": "b3baec256ff6edfd80c64af4072680b779824aa14101ea0263021c4ecc6a7d4f",
+      "16-2-lit.png": "f60ce6e7c5821c347be23c56259eb5d545846fbf394bfef0608dff8fb24793c4",
+      "16-3-lit.png": "9e49e1d70594c0516d6febe954204777f2ae2d5639bca8a17b82f94c6d20fe09",
+      "32-1-lit.png": "2eebdd2fdf602366120b67b100cbf9e8a946bb71141312b128288e786e661d2a",
+      "32-2-lit.png": "5ef51a6df70c6a5e7c79b280c5016fb48df1bf59bf76de158bb4117e33f5ded2",
+      "32-3-lit.png": "58bed92ab634b0ef933e685eacf6df14a26f65b7175ba2e8bc26ec9fd93888b2",
+      "48-1-lit.png": "becb71ab652deb05e25f096b1a15300c301ac81efba2ad80ad8aab69ee7ba37e",
+      "48-2-lit.png": "c0e57e96e603ae12eb753118a1b6fa18ec1635560f0a6f8fba701c9f08c21883",
+      "48-3-lit.png": "8ba2b28f3dd856ada49b53af3203451026cb18fd103fa89398d412809b7f4929"
+    },
+    "seconds": 44.05299999999994,
+    "vehicle": {
+      "length": 22.4,
+      "width": 7.6,
+      "height": 9.6,
+      "wheelbase": 13.6,
+      "front": 4.4,
+      "rear": 4.4,
+      "door": [
+        0,
+        3.8,
+        0
+      ],
+      "head": [
+        11.2,
+        2.6,
+        2.3
+      ],
+      "tail": [
+        -11.2,
+        2.62,
+        2.5
+      ],
+      "indicator": [
+        11.14,
+        2.92,
+        2.36
+      ],
+      "doorWidth": 4.8,
+      "tyre": 1.46,
+      "headings": 64
+    },
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "83925feab0b64e0ffb8cfaab26b5ee567ddab508c5b65d6dd6db1a1681e12e6a",
+    "projectionError": 2.6226043701171875e-06
+  },
+  "lime": {
+    "art_version": "architectural_realism_v1",
+    "seed": 410888,
+    "group": "green",
+    "frame": [
+      76,
+      84,
+      38,
+      69,
+      4
+    ],
+    "model": "blender/models/streets/lime.blend",
+    "frames": {
+      "00-0.png": "1c56f87c2a57f49ccccadcf5fb82d615cac8f2f7bb05fc91cbf5f5f4750027cd"
+    },
+    "seconds": 2.336,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "30be9e8ce1da0d9d051cb1fe978f46a2158a49475944ef3c19600ffd7d4b9862",
+    "projectionError": 2.8300285350724153e-06
+  },
+  "stop0": {
+    "art_version": "architectural_realism_v1",
+    "seed": 481450,
+    "group": "street",
+    "frame": [
+      44,
+      40,
+      22,
+      27,
+      6
+    ],
+    "model": "blender/models/streets/stop0.blend",
+    "frames": {
+      "00-0.png": "755ef8243939f00973a95fdae0264cc20304843e5b535f3bbd467234b0d69f93"
+    },
+    "seconds": 0.756,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "5ee7385b9b315caa4f694bc5a7ac1925002180452c61f9f71eac186a908f0f06",
+    "projectionError": 1.373291016903977e-06
+  },
+  "street0": {
+    "art_version": "architectural_realism_v1",
+    "seed": 453923,
+    "group": "roads",
+    "frame": [
+      60,
+      36,
+      30,
+      18,
+      5
+    ],
+    "model": "blender/models/streets/street0.blend",
+    "frames": {
+      "00-0.png": "da4c130b4561fc5bc60e0d7f07af691d930aa9a607bd23127e055b1662e49ed3"
+    },
+    "seconds": 1.426,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "b32c53b9f194af8e1ae68cffc0525c7cceaf555440f14e8cb19998343bc89026",
+    "projectionError": 9.5367431640625e-07
+  },
+  "node15": {
+    "art_version": "architectural_realism_v1",
+    "seed": 440069,
+    "group": "roads",
+    "frame": [
+      112,
+      64,
+      56,
+      32,
+      4
+    ],
+    "model": "blender/models/streets/node15.blend",
+    "frames": {
+      "00-0.png": "ab0eeceeb2ef69433b68916bb2fdd09d62a0e0b0a40d682ca3ef4bb249b170ca"
+    },
+    "seconds": 1.838,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "8cdb8dce7ac74062c3c4747a2da97c0141cf4b4d79524a36356237c7d1daab6f",
+    "projectionError": 2.86102294921875e-06
+  },
+  "laurel": {
+    "art_version": "architectural_realism_v1",
+    "seed": 443811,
+    "group": "green",
+    "frame": [
+      76,
+      84,
+      38,
+      69,
+      4
+    ],
+    "model": "blender/models/streets/laurel.blend",
+    "frames": {
+      "00-0.png": "65ef9cef4d23eb834781c70830232d8992c516034bff2178e3ab9379d8447804"
+    },
+    "seconds": 0.807,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "8c7864575e4e3de3da4a301fcd3914df7a79227f7095a58fd0889c4d86616673",
+    "projectionError": 2.8300285350724153e-06
+  },
+  "flame": {
+    "art_version": "architectural_realism_v1",
+    "seed": 426693,
+    "group": "green",
+    "frame": [
+      76,
+      84,
+      38,
+      69,
+      4
+    ],
+    "model": "blender/models/streets/flame.blend",
+    "frames": {
+      "00-0.png": "5440b2913da560b612bdef2964421ae2b61144fa15b5dd20d72eb108aa102674"
+    },
+    "seconds": 0.844,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "56993cec3fa0f2d92703e7262ad742145ef7f45207a99bfcf005ba29067b3ab7",
+    "projectionError": 2.8300285350724153e-06
+  },
+  "plumeria": {
+    "art_version": "architectural_realism_v1",
+    "seed": 477260,
+    "group": "green",
+    "frame": [
+      76,
+      84,
+      38,
+      69,
+      4
+    ],
+    "model": "blender/models/streets/plumeria.blend",
+    "frames": {
+      "00-0.png": "acba944de20e6a5288f664bc1117e0b9e47b26ec7149f3409c9b92698cc2f6fc"
+    },
+    "seconds": 0.865,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "c578eb22566042e1e8c166a9dd7b5a4d06b707f364519a0256442a9e61ddf582",
+    "projectionError": 2.8300285350724153e-06
+  },
+  "almond": {
+    "art_version": "architectural_realism_v1",
+    "seed": 496107,
+    "group": "green",
+    "frame": [
+      76,
+      84,
+      38,
+      69,
+      4
+    ],
+    "model": "blender/models/streets/almond.blend",
+    "frames": {
+      "00-0.png": "20b824a7118fafe425e9a7c89af6560969e70733fce3572249ffa030ba1a6767"
+    },
+    "seconds": 0.795,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "7f8af191cc5ae41d0ae2d03ff6c804f061c874696c1bfc8c23ca11a98770bde3",
+    "projectionError": 2.8300285350724153e-06
+  },
+  "cypress": {
+    "art_version": "architectural_realism_v1",
+    "seed": 434106,
+    "group": "green",
+    "frame": [
+      76,
+      84,
+      38,
+      69,
+      4
+    ],
+    "model": "blender/models/streets/cypress.blend",
+    "frames": {
+      "00-0.png": "f35aabd8743d0c28f93643e8ae8d1714bc447a42d9c396cdbca29741f612de3e"
+    },
+    "seconds": 0.822,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "34b27aa0e6e7e075465258747ddaee3743941b12fa45e8dc7ed41dff5d8b6a81",
+    "projectionError": 2.8300285350724153e-06
+  },
+  "juniper": {
+    "art_version": "architectural_realism_v1",
+    "seed": 441123,
+    "group": "green",
+    "frame": [
+      76,
+      84,
+      38,
+      69,
+      4
+    ],
+    "model": "blender/models/streets/juniper.blend",
+    "frames": {
+      "00-0.png": "33eea83983311d7b5d28a9063e4ef2285287f6c3fe6a3da93cad195e5e4ddcfe"
+    },
+    "seconds": 0.796,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "79a3984af2486bfe3a85fd39b88386b2c674bfbbccef65a8f15e48b39f3ebcb8",
+    "projectionError": 2.8300285350724153e-06
+  },
+  "coconut": {
+    "art_version": "architectural_realism_v1",
+    "seed": 454126,
+    "group": "green",
+    "frame": [
+      76,
+      84,
+      38,
+      69,
+      4
+    ],
+    "model": "blender/models/streets/coconut.blend",
+    "frames": {
+      "00-0.png": "98b0124b2f7f876b7b05c60e52b56811a8c95463f029dd1b66d36996f677a6c4"
+    },
+    "seconds": 0.845,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "ae4b0ed2b6ff0530f6fedc7affbfe14f7f6f7ac4f21b1d6ae67fd8181a90ebb3",
+    "projectionError": 2.8300285350724153e-06
+  },
+  "fan": {
+    "art_version": "architectural_realism_v1",
+    "seed": 450687,
+    "group": "green",
+    "frame": [
+      76,
+      84,
+      38,
+      69,
+      4
+    ],
+    "model": "blender/models/streets/fan.blend",
+    "frames": {
+      "00-0.png": "8efb8e8909dd0d1497e2bdce03564786cc7476c0b19dc0e88c82494730a723e8"
+    },
+    "seconds": 0.864,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "982005834cf83ba8bb02d5d95b6218e08edea7da498dc69b49fced58dae68490",
+    "projectionError": 2.8300285350724153e-06
+  },
+  "jacaranda": {
+    "art_version": "architectural_realism_v1",
+    "seed": 442094,
+    "group": "green",
+    "frame": [
+      76,
+      84,
+      38,
+      69,
+      4
+    ],
+    "model": "blender/models/streets/jacaranda.blend",
+    "frames": {
+      "00-0.png": "e513f8182b20ac4b598c0d460c27135683b2f42070d9f46090ade9edd09bfa1b"
+    },
+    "seconds": 0.838,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "3748257990eb4fcfec809055135e63e27592cadac6409ee858ed708653c7b164",
+    "projectionError": 2.8300285350724153e-06
+  },
+  "elm": {
+    "art_version": "architectural_realism_v1",
+    "seed": 408591,
+    "group": "green",
+    "frame": [
+      76,
+      84,
+      38,
+      69,
+      4
+    ],
+    "model": "blender/models/streets/elm.blend",
+    "frames": {
+      "00-0.png": "257eb281d1dfd46ce8e16fb04c858f85b074f6690771803efe7af2486a61990e"
+    },
+    "seconds": 0.796,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "1043ac19871c0f7ad98dcf627052336fd020a13884045879e741262148abdac4",
+    "projectionError": 2.8300285350724153e-06
+  },
+  "pine": {
+    "art_version": "architectural_realism_v1",
+    "seed": 499971,
+    "group": "green",
+    "frame": [
+      76,
+      84,
+      38,
+      69,
+      4
+    ],
+    "model": "blender/models/streets/pine.blend",
+    "frames": {
+      "00-0.png": "f634934f2331bd0f93fd39cedbfca80c9cf4f7e548db6b90bc04222664d20d4b"
+    },
+    "seconds": 0.806,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "8baec9e7502a0341812096ae6c666754b95ac804030cf7709121f983aaad5f0f",
+    "projectionError": 2.8300285350724153e-06
+  },
+  "palm": {
+    "art_version": "architectural_realism_v1",
+    "seed": 401282,
+    "group": "green",
+    "frame": [
+      76,
+      84,
+      38,
+      69,
+      4
+    ],
+    "model": "blender/models/streets/palm.blend",
+    "frames": {
+      "00-0.png": "e57b91bcc760ca8f84d606500743dfb7df0b65b6c489e1f752bfa511d27b1ba7"
+    },
+    "seconds": 0.853,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "3955afc8bd6ec34ea1e7701118a4af0addf88d895e3ba8ba0fb9dbafd5d43a87",
+    "projectionError": 2.8300285350724153e-06
+  },
+  "hedge": {
+    "art_version": "architectural_realism_v1",
+    "seed": 460993,
+    "group": "green",
+    "frame": [
+      42,
+      34,
+      21,
+      24,
+      5
+    ],
+    "model": "blender/models/streets/hedge.blend",
+    "frames": {
+      "00-0.png": "c650537a94a2c3978aa50ecc4effa8c9cba9d00bd12c58590eb49f7c59f0c43d"
+    },
+    "seconds": 0.645,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "bf74f9b4ea5227f8eaef0e6d0850e59c09ee7a66cbea74c2186b427945008cce",
+    "projectionError": 1.3113021850585938e-06
+  },
+  "bougainvillea": {
+    "art_version": "architectural_realism_v1",
+    "seed": 494657,
+    "group": "green",
+    "frame": [
+      42,
+      34,
+      21,
+      24,
+      5
+    ],
+    "model": "blender/models/streets/bougainvillea.blend",
+    "frames": {
+      "00-0.png": "eb53b1a629287edf4a6f4686cfc00cd00a0b04c0f4d8394cbb449a3634f47d7b"
+    },
+    "seconds": 0.662,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "824fa103bdf8846abf6a487516b1250d1cf23c0611c49d1bccbbb8dcb6fd999f",
+    "projectionError": 1.3113021850585938e-06
+  },
+  "saltbush": {
+    "art_version": "architectural_realism_v1",
+    "seed": 441600,
+    "group": "green",
+    "frame": [
+      42,
+      34,
+      21,
+      24,
+      5
+    ],
+    "model": "blender/models/streets/saltbush.blend",
+    "frames": {
+      "00-0.png": "760eba50429fedc5f440c7045a16086e3de9aa3a3b4294b086377e2051a6452d"
+    },
+    "seconds": 0.643,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "7dd0dc2309a2049a01ad054abfe762c651c174ab26a4609290216dea8daffa5e",
+    "projectionError": 1.3113021850585938e-06
+  },
+  "grass": {
+    "art_version": "architectural_realism_v1",
+    "seed": 474171,
+    "group": "green",
+    "frame": [
+      42,
+      34,
+      21,
+      24,
+      5
+    ],
+    "model": "blender/models/streets/grass.blend",
+    "frames": {
+      "00-0.png": "87213c1ea8322a68895fd9fe0b6e99621d3de057357781e1d846cd0a1487f254"
+    },
+    "seconds": 0.594,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "5bf98be7fcac2b5dcdeb946e8a15a88a2b87730f2420ffda58e774edb2ccb322",
+    "projectionError": 1.3113021850585938e-06
+  },
+  "rock": {
+    "art_version": "architectural_realism_v1",
+    "seed": 476087,
+    "group": "green",
+    "frame": [
+      42,
+      34,
+      21,
+      24,
+      5
+    ],
+    "model": "blender/models/streets/rock.blend",
+    "frames": {
+      "00-0.png": "e4aab66d58ee4b6f797c9665784a02ceea2d2f40d555d4bac3569c66dceb07eb"
+    },
+    "seconds": 0.614,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "2476eb854ed7e86445966f2d3bc7b8b98a85ad065631b5dd4c277ed771098302",
+    "projectionError": 1.3113021850585938e-06
+  },
+  "planter": {
+    "art_version": "architectural_realism_v1",
+    "seed": 476516,
+    "group": "green",
+    "frame": [
+      42,
+      34,
+      21,
+      24,
+      5
+    ],
+    "model": "blender/models/streets/planter.blend",
+    "frames": {
+      "00-0.png": "36119790dcf02fffc25a6c03e07a0197f0304a7c0311957cd8f722625ed326ca"
+    },
+    "seconds": 0.65,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "9a50e613a30d0eb908ceb4ae9cc464506d021f856a505a1b545bd56356608e0f",
+    "projectionError": 1.3113021850585938e-06
+  },
+  "bin": {
+    "art_version": "architectural_realism_v1",
+    "seed": 449872,
+    "group": "green",
+    "frame": [
+      42,
+      34,
+      21,
+      24,
+      5
+    ],
+    "model": "blender/models/streets/bin.blend",
+    "frames": {
+      "00-0.png": "af09ca9f021756ee91284b02e40c706487aaacdb4a0bcb4af90ed04ab68ed316"
+    },
+    "seconds": 0.61,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "7ca6bf27b76cf7511c9c2812d66691df9cc004198fd00655acce342cf36292cc",
+    "projectionError": 1.3113021850585938e-06
+  },
+  "stop1": {
+    "art_version": "architectural_realism_v1",
+    "seed": 479033,
+    "group": "street",
+    "frame": [
+      44,
+      40,
+      22,
+      27,
+      6
+    ],
+    "model": "blender/models/streets/stop1.blend",
+    "frames": {
+      "00-0.png": "3d71d4e1529c34dfd1367bd0fbe1e9b9dcb2de14ed8652dc41226004b3d4bb18"
+    },
+    "seconds": 0.742,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "152447bbb128920b69de34c75375362d17a3102db471239711e3ebcaff30e131",
+    "projectionError": 1.373291016903977e-06
+  },
+  "stop2": {
+    "art_version": "architectural_realism_v1",
+    "seed": 426261,
+    "group": "street",
+    "frame": [
+      44,
+      40,
+      22,
+      27,
+      6
+    ],
+    "model": "blender/models/streets/stop2.blend",
+    "frames": {
+      "00-0.png": "8f254143bd92024cedcdb0dacca997e8165d82d5802e33bf0ee4ac07c51edd1f"
+    },
+    "seconds": 0.732,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "34f680c0edf04d1b2c09be8303578d5fece61bb3392e47e8fc44b604760b01f3",
+    "projectionError": 1.373291016903977e-06
+  },
+  "stop3": {
+    "art_version": "architectural_realism_v1",
+    "seed": 410285,
+    "group": "street",
+    "frame": [
+      44,
+      40,
+      22,
+      27,
+      6
+    ],
+    "model": "blender/models/streets/stop3.blend",
+    "frames": {
+      "00-0.png": "0c9554008ea50bbe17d13b68347d74614531611bbb3e0735530b1e1c0b82298d"
+    },
+    "seconds": 0.721,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "d2255442347c97676a42e2a8802d159d4c9db20deeffecb7110acfe32d5d8a1e",
+    "projectionError": 1.373291016903977e-06
+  },
+  "stop4": {
+    "art_version": "architectural_realism_v1",
+    "seed": 429873,
+    "group": "street",
+    "frame": [
+      44,
+      40,
+      22,
+      27,
+      6
+    ],
+    "model": "blender/models/streets/stop4.blend",
+    "frames": {
+      "00-0.png": "1f6ce1716188da12b2d8499302cc34940bc26490434c2c3442ced93ef1238c56"
+    },
+    "seconds": 0.737,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "7c286836479223b303344b6fff6113abff94cba0b948c1235b52106a69bac0c9",
+    "projectionError": 1.373291016903977e-06
+  },
+  "stop5": {
+    "art_version": "architectural_realism_v1",
+    "seed": 443181,
+    "group": "street",
+    "frame": [
+      44,
+      40,
+      22,
+      27,
+      6
+    ],
+    "model": "blender/models/streets/stop5.blend",
+    "frames": {
+      "00-0.png": "fec76ca6af1649d11066c8660f7c87b92f3e5adbcfadbd0148f1205bc5f29963"
+    },
+    "seconds": 0.717,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "30f70f63e521a0bf4b50baf6022363888c31ecc88de53d667d672802747da192",
+    "projectionError": 1.373291016903977e-06
+  },
+  "stop6": {
+    "art_version": "architectural_realism_v1",
+    "seed": 441390,
+    "group": "street",
+    "frame": [
+      44,
+      40,
+      22,
+      27,
+      6
+    ],
+    "model": "blender/models/streets/stop6.blend",
+    "frames": {
+      "00-0.png": "bceb398e7ba237b0704304e7f8686b0744f87df4b93c2f9dcbc01953fe3f818d"
+    },
+    "seconds": 0.743,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "6cdaa16715301a3b2033a98c75962d9bd2145cbf19177c613743157b9f49c53f",
+    "projectionError": 1.373291016903977e-06
+  },
+  "stop7": {
+    "art_version": "architectural_realism_v1",
+    "seed": 409199,
+    "group": "street",
+    "frame": [
+      44,
+      40,
+      22,
+      27,
+      6
+    ],
+    "model": "blender/models/streets/stop7.blend",
+    "frames": {
+      "00-0.png": "29bbd5e9e5d62270ae2ee0b749bf2e879ed4a324e55d8c2c1975acfb3ff8a7a4"
+    },
+    "seconds": 0.728,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "714665d43a91eebc94a59a5960e24e26ea08bb7a8665d51cc71f833804e7f587",
+    "projectionError": 1.373291016903977e-06
+  },
+  "stop8": {
+    "art_version": "architectural_realism_v1",
+    "seed": 424955,
+    "group": "street",
+    "frame": [
+      44,
+      40,
+      22,
+      27,
+      6
+    ],
+    "model": "blender/models/streets/stop8.blend",
+    "frames": {
+      "00-0.png": "cf825271e4f11e2519187ac9447ef1bd98ab72678cd551e1aa540b8c9fe4e8c2"
+    },
+    "seconds": 0.74,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "4c49cee315906d238897ae6cdf314d955b89c539e2ca324a970e2df6196a80f1",
+    "projectionError": 1.373291016903977e-06
+  },
+  "stop9": {
+    "art_version": "architectural_realism_v1",
+    "seed": 422623,
+    "group": "street",
+    "frame": [
+      44,
+      40,
+      22,
+      27,
+      6
+    ],
+    "model": "blender/models/streets/stop9.blend",
+    "frames": {
+      "00-0.png": "a67ee7c699fabd506636dd32412390af9f9ff2e3af1ba69a0bac41cc6526a4ac"
+    },
+    "seconds": 0.72,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "2f295f49b1bba331c4e80602c64655de0681cafc7936d1e6cbca477d004795a5",
+    "projectionError": 1.373291016903977e-06
+  },
+  "stop10": {
+    "art_version": "architectural_realism_v1",
+    "seed": 471686,
+    "group": "street",
+    "frame": [
+      44,
+      40,
+      22,
+      27,
+      6
+    ],
+    "model": "blender/models/streets/stop10.blend",
+    "frames": {
+      "00-0.png": "95be3c58f46ee5767b4e47575206fd4355a8807bac5b77e10e8fd8fbd3715da5"
+    },
+    "seconds": 0.722,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "282d31f433857978f840204888cf3e7ddac1161f775d22cb39066447f8f45bda",
+    "projectionError": 1.373291016903977e-06
+  },
+  "stop11": {
+    "art_version": "architectural_realism_v1",
+    "seed": 470908,
+    "group": "street",
+    "frame": [
+      44,
+      40,
+      22,
+      27,
+      6
+    ],
+    "model": "blender/models/streets/stop11.blend",
+    "frames": {
+      "00-0.png": "cce077926c5993bf1e014f296c5e8479154cb22707d59fee6b38f2976078cd07"
+    },
+    "seconds": 0.727,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "635e051512d687f8a0c456427bf012a0edf2722c5da88cc0c8b02e1bc5f85747",
+    "projectionError": 1.373291016903977e-06
+  },
+  "lamp": {
+    "art_version": "architectural_realism_v1",
+    "seed": 409221,
+    "group": "street",
+    "frame": [
+      36,
+      42,
+      18,
+      33,
+      5
+    ],
+    "model": "blender/models/streets/lamp.blend",
+    "frames": {
+      "00-0.png": "5fe536db3aa38666c776e6cceec8ba09376525bedc4f0bda14229c8be11528df"
+    },
+    "seconds": 0.623,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "890894c5328c7777bc9f74bdd3bd354c7df1353e668b7d419a03d1f394822e57",
+    "projectionError": 6.842613231583528e-07
+  },
+  "parkLamp": {
+    "art_version": "architectural_realism_v1",
+    "seed": 461172,
+    "group": "street",
+    "frame": [
+      36,
+      42,
+      18,
+      33,
+      5
+    ],
+    "model": "blender/models/streets/parkLamp.blend",
+    "frames": {
+      "00-0.png": "539f56c37de895a8e7b8846e6749fbaf8c8b1483f6da529b2fcf37309f25e490"
+    },
+    "seconds": 0.62,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "59c784eabfbaaf7bc193866e371c2c56be1b3911e60123712e4a6f3cb7a56da1",
+    "projectionError": 6.842613231583528e-07
+  },
+  "bench": {
+    "art_version": "architectural_realism_v1",
+    "seed": 482466,
+    "group": "street",
+    "frame": [
+      36,
+      42,
+      18,
+      33,
+      5
+    ],
+    "model": "blender/models/streets/bench.blend",
+    "frames": {
+      "00-0.png": "5db6b1cae008c53690d04a7ad7219b114b6038bc5ece06287e8dc55b36f9fd2f"
+    },
+    "seconds": 0.606,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "1829d03d085e37becb95a39da45b0be735359257a9e26f02e5fcbe4912d35e1c",
+    "projectionError": 6.842613231583528e-07
+  },
+  "benchY": {
+    "art_version": "architectural_realism_v1",
+    "seed": 476570,
+    "group": "street",
+    "frame": [
+      36,
+      42,
+      18,
+      33,
+      5
+    ],
+    "model": "blender/models/streets/benchY.blend",
+    "frames": {
+      "00-0.png": "482d0b714c73cfcb5cfab2cf9994669e4236c854062d19751721df7ce8a2c9e8"
+    },
+    "seconds": 0.625,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "b7e015416c8fc705abb6e943b7ee6f655d879516bdf77b943c3ab211af03dcb0",
+    "projectionError": 6.842613231583528e-07
+  },
+  "fountain": {
+    "art_version": "architectural_realism_v1",
+    "seed": 477311,
+    "group": "street",
+    "frame": [
+      106,
+      91,
+      53,
+      57,
+      5
+    ],
+    "model": "blender/models/streets/fountain.blend",
+    "frames": {
+      "00-0.png": "e0c079205a7ee3d9011ddc87d094f60215513831064b57deaf309fa440f821b9"
+    },
+    "seconds": 1.409,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "5576668044a9a15572dd8773b2978c839b4c703a71aeb5c0c216360aafb38557",
+    "projectionError": 2.384185791015625e-06
+  },
+  "gate": {
+    "art_version": "architectural_realism_v1",
+    "seed": 402657,
+    "group": "street",
+    "frame": [
+      148,
+      218,
+      74,
+      175,
+      5
+    ],
+    "model": "blender/models/streets/gate.blend",
+    "frames": {
+      "00-0.png": "82ab996e590be43239881a19d7d327472d599e019297a51a19b76726d23302be"
+    },
+    "seconds": 3.403,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "04cc09044987466a15a56bdc89bee8a444442a78eceec3570a868c6f73957688",
+    "projectionError": 4.887580871582031e-06
+  },
+  "beacon": {
+    "art_version": "architectural_realism_v1",
+    "seed": 469289,
+    "group": "street",
+    "frame": [
+      140,
+      208,
+      70,
+      165,
+      5
+    ],
+    "model": "blender/models/streets/beacon.blend",
+    "frames": {
+      "00-0.png": "6024cc514d269958d0672b8ec8695ac4b0f2172484a2bdc6f38973a3a94ed914"
+    },
+    "seconds": 3.133,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "e96024193cc4c53fb2c9d870f9871ada9783e868f650a32048cbcc5f95bfa759",
+    "projectionError": 2.1457672119140625e-06
+  },
+  "street1": {
+    "art_version": "architectural_realism_v1",
+    "seed": 490428,
+    "group": "roads",
+    "frame": [
+      60,
+      36,
+      30,
+      18,
+      5
+    ],
+    "model": "blender/models/streets/street1.blend",
+    "frames": {
+      "00-0.png": "2b34de059ebea2620717ada08630d4bad9790bd21f566f6cf396eca6df1baa7e"
+    },
+    "seconds": 0.693,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "a2c2ba1c76b084ef0db41cad2c32f09a16a09f18dc34d4cbe4b2bbf941b93fa8",
+    "projectionError": 9.5367431640625e-07
+  },
+  "street2": {
+    "art_version": "architectural_realism_v1",
+    "seed": 439599,
+    "group": "roads",
+    "frame": [
+      60,
+      36,
+      30,
+      18,
+      5
+    ],
+    "model": "blender/models/streets/street2.blend",
+    "frames": {
+      "00-0.png": "719c5f74d5ed13f360caafea6410cac76a33456d59d633d8e149e43baee1ffb9"
+    },
+    "seconds": 0.707,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "1594ef8fefa5486834b5aea9b560ea14a6d458835f66f8bee3779c9968ed5d8c",
+    "projectionError": 9.5367431640625e-07
+  },
+  "street3": {
+    "art_version": "architectural_realism_v1",
+    "seed": 470867,
+    "group": "roads",
+    "frame": [
+      60,
+      36,
+      30,
+      18,
+      5
+    ],
+    "model": "blender/models/streets/street3.blend",
+    "frames": {
+      "00-0.png": "baac1e422f8098eaefeb916b843b5052819fb6b09db857d6b9b96175625b5718"
+    },
+    "seconds": 0.678,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "9c9d2e357ba87a5fc3391f803e77a620acffedb27e6eddd5bb905876e7540fea",
+    "projectionError": 9.5367431640625e-07
+  },
+  "street4": {
+    "art_version": "architectural_realism_v1",
+    "seed": 471277,
+    "group": "roads",
+    "frame": [
+      60,
+      36,
+      30,
+      18,
+      5
+    ],
+    "model": "blender/models/streets/street4.blend",
+    "frames": {
+      "00-0.png": "92a2e869174e5484fc6a7fb4fee99f688849a99d1ec8924b2798f7572b0b0d54"
+    },
+    "seconds": 0.701,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "36f1c13dc20373aa078b2d5f7a1977a94ae1ef8ec7a8e3a5d0e2d309d4384e22",
+    "projectionError": 9.5367431640625e-07
+  },
+  "street5": {
+    "art_version": "architectural_realism_v1",
+    "seed": 413476,
+    "group": "roads",
+    "frame": [
+      60,
+      36,
+      30,
+      18,
+      5
+    ],
+    "model": "blender/models/streets/street5.blend",
+    "frames": {
+      "00-0.png": "4d3e2f322c7bb375f2860aa332b902958c2b211ef0b526ba985004280d0d3d61"
+    },
+    "seconds": 0.678,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "e3ae8e7b648d9d28f2e016d1cc36f02cf93edf77119a6d577ffb41d0e5520482",
+    "projectionError": 9.5367431640625e-07
+  },
+  "node1": {
+    "art_version": "architectural_realism_v1",
+    "seed": 443123,
+    "group": "roads",
+    "frame": [
+      112,
+      64,
+      56,
+      32,
+      4
+    ],
+    "model": "blender/models/streets/node1.blend",
+    "frames": {
+      "00-0.png": "90c6abfa354391f89cfc711fb2df1d0ab8ce8476256dbb9623f7f89952859c62"
+    },
+    "seconds": 0.906,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "b35d45c0ad71f7dfb451f9fc9f95bff0055ac09ddafcf3b79e33ef9f6616036f",
+    "projectionError": 2.86102294921875e-06
+  },
+  "node2": {
+    "art_version": "architectural_realism_v1",
+    "seed": 421706,
+    "group": "roads",
+    "frame": [
+      112,
+      64,
+      56,
+      32,
+      4
+    ],
+    "model": "blender/models/streets/node2.blend",
+    "frames": {
+      "00-0.png": "9432c38a900d2ed228acdf6bc323787d2afec811ed593700abf37b4070c3573f"
+    },
+    "seconds": 0.885,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "15e615fc39312e077d79b9e0c2e9a0f0952a029e4144d8965f6cf75fdf9e022d",
+    "projectionError": 2.86102294921875e-06
+  },
+  "node3": {
+    "art_version": "architectural_realism_v1",
+    "seed": 490097,
+    "group": "roads",
+    "frame": [
+      112,
+      64,
+      56,
+      32,
+      4
+    ],
+    "model": "blender/models/streets/node3.blend",
+    "frames": {
+      "00-0.png": "597c326d6ec8647fdae7f0bd936b2e9c8f78fdff72b6d6ac50c525cb198e44b5"
+    },
+    "seconds": 0.885,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "0779e7a44b0bde266344cbef33f5c3c16f692a944a337ac96868e64e35920f8b",
+    "projectionError": 2.86102294921875e-06
+  },
+  "node4": {
+    "art_version": "architectural_realism_v1",
+    "seed": 409910,
+    "group": "roads",
+    "frame": [
+      112,
+      64,
+      56,
+      32,
+      4
+    ],
+    "model": "blender/models/streets/node4.blend",
+    "frames": {
+      "00-0.png": "afec83d979bd934bcc1301ea6d8edbdcae17d46dd866bf452855f041b3f461cf"
+    },
+    "seconds": 0.869,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "2aa17d998f8425368267ba7dbd1aff9188d5729b348a2619c6bb3aa394a968af",
+    "projectionError": 2.86102294921875e-06
+  },
+  "node5": {
+    "art_version": "architectural_realism_v1",
+    "seed": 438624,
+    "group": "roads",
+    "frame": [
+      112,
+      64,
+      56,
+      32,
+      4
+    ],
+    "model": "blender/models/streets/node5.blend",
+    "frames": {
+      "00-0.png": "09dbcf115d4074a86416aa644cefe74c82dbd80fd1fbc29e75a625afcc0d6bff"
+    },
+    "seconds": 0.883,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "14ef7f419bf2eabff198d3b64460e29945798ae09c30c9993370c0ce3f85a89e",
+    "projectionError": 2.86102294921875e-06
+  },
+  "node6": {
+    "art_version": "architectural_realism_v1",
+    "seed": 415956,
+    "group": "roads",
+    "frame": [
+      112,
+      64,
+      56,
+      32,
+      4
+    ],
+    "model": "blender/models/streets/node6.blend",
+    "frames": {
+      "00-0.png": "d72962741a75eda58e5f0b52eaf241817673cc5084b9495c0a32d97c0de665fd"
+    },
+    "seconds": 0.898,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "afdb233697c7685980f9d0bd5ea45a57d9efcc54f341795c5a03a371e33afce4",
+    "projectionError": 2.86102294921875e-06
+  },
+  "node7": {
+    "art_version": "architectural_realism_v1",
+    "seed": 416286,
+    "group": "roads",
+    "frame": [
+      112,
+      64,
+      56,
+      32,
+      4
+    ],
+    "model": "blender/models/streets/node7.blend",
+    "frames": {
+      "00-0.png": "7c5fd28cfe87ea1c408be2611ee95d7c874f79e5b1a430e204d9e0af7fbd2d86"
+    },
+    "seconds": 0.916,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "28e16503c0b0ef5bd025beba1e621d2d0bed0359cc22b5953349b846e005d520",
+    "projectionError": 2.86102294921875e-06
+  },
+  "node8": {
+    "art_version": "architectural_realism_v1",
+    "seed": 436460,
+    "group": "roads",
+    "frame": [
+      112,
+      64,
+      56,
+      32,
+      4
+    ],
+    "model": "blender/models/streets/node8.blend",
+    "frames": {
+      "00-0.png": "757e35373715e44e50af145ef07ffae3029eebed6990deda046dc23aae11ab78"
+    },
+    "seconds": 0.869,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "491cacc7266db7385ddbee9dd2909ea7dfdd53d4a7246f1c9bc24ef6cd3372be",
+    "projectionError": 2.86102294921875e-06
+  },
+  "node9": {
+    "art_version": "architectural_realism_v1",
+    "seed": 497573,
+    "group": "roads",
+    "frame": [
+      112,
+      64,
+      56,
+      32,
+      4
+    ],
+    "model": "blender/models/streets/node9.blend",
+    "frames": {
+      "00-0.png": "779c932ff5be6c3be296e3ed3cc24ea251453d0deee477663af8a6ce0508d343"
+    },
+    "seconds": 0.896,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "d0c1b90061135927d4db97aefe7e13d07a7a4d7de2dd88f2ad876a60961c67f5",
+    "projectionError": 2.86102294921875e-06
+  },
+  "node10": {
+    "art_version": "architectural_realism_v1",
+    "seed": 446253,
+    "group": "roads",
+    "frame": [
+      112,
+      64,
+      56,
+      32,
+      4
+    ],
+    "model": "blender/models/streets/node10.blend",
+    "frames": {
+      "00-0.png": "0a03ecf5ba3455f3cd83932c66bfd3251dfde155ec84690feec104338012318a"
+    },
+    "seconds": 0.885,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "df735afbce594d8525a602cdbc87e643fefed3212e7c6111b0285f1152a722a5",
+    "projectionError": 2.86102294921875e-06
+  },
+  "node11": {
+    "art_version": "architectural_realism_v1",
+    "seed": 429924,
+    "group": "roads",
+    "frame": [
+      112,
+      64,
+      56,
+      32,
+      4
+    ],
+    "model": "blender/models/streets/node11.blend",
+    "frames": {
+      "00-0.png": "817884c1bc7af004f7e34157f9af5b70b52d26906217ec0151722537cf41fc19"
+    },
+    "seconds": 0.895,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "858d82d25c58410107a4c38a34a32c67388f2b98e0d27143efdfd1dc6ffb77af",
+    "projectionError": 2.86102294921875e-06
+  },
+  "node12": {
+    "art_version": "architectural_realism_v1",
+    "seed": 437257,
+    "group": "roads",
+    "frame": [
+      112,
+      64,
+      56,
+      32,
+      4
+    ],
+    "model": "blender/models/streets/node12.blend",
+    "frames": {
+      "00-0.png": "a70925a03cd8617991036627b1e49032e0ede6e62fb399667d2b557cb4a60ffe"
+    },
+    "seconds": 0.877,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "0a230eaf1bfed77ad0c7d4f4faff2487e55ed472b9dd9f81740c82d3360f6501",
+    "projectionError": 2.86102294921875e-06
+  },
+  "node13": {
+    "art_version": "architectural_realism_v1",
+    "seed": 425186,
+    "group": "roads",
+    "frame": [
+      112,
+      64,
+      56,
+      32,
+      4
+    ],
+    "model": "blender/models/streets/node13.blend",
+    "frames": {
+      "00-0.png": "a420dfa8831b2e1f3e2ca5a4e488d4b553fb0804140cef5e8083388b090160f2"
+    },
+    "seconds": 0.917,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "8598a3371bc6681b06c255136fa6e265d0abce4ec1e1950684217dbf5918a27c",
+    "projectionError": 2.86102294921875e-06
+  },
+  "node14": {
+    "art_version": "architectural_realism_v1",
+    "seed": 450339,
+    "group": "roads",
+    "frame": [
+      112,
+      64,
+      56,
+      32,
+      4
+    ],
+    "model": "blender/models/streets/node14.blend",
+    "frames": {
+      "00-0.png": "4df0a067e845662c3825d23bfa1895b21f04dc9773d284dfaf9727427f102a26"
+    },
+    "seconds": 0.89,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "e8ec581bcabb526ed2e4a21b400de73c23063a3675dcdcc24c819829acb6a138",
+    "projectionError": 2.86102294921875e-06
+  },
+  "path0": {
+    "art_version": "architectural_realism_v1",
+    "seed": 421924,
+    "group": "roads",
+    "frame": [
+      36,
+      24,
+      18,
+      12,
+      4
+    ],
+    "model": "blender/models/streets/path0.blend",
+    "frames": {
+      "00-0.png": "f6ce6ac57de482440ace13effc44de57752830083c53518866baab141fea4eb1"
+    },
+    "seconds": 0.553,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "2737f4c73cb30a61b73ef5e41b260cff2f4d0a6c2c3154e94048b1e0a71dd50d",
+    "projectionError": 1.010894775888005e-06
+  },
+  "path1": {
+    "art_version": "architectural_realism_v1",
+    "seed": 471258,
+    "group": "roads",
+    "frame": [
+      36,
+      24,
+      18,
+      12,
+      4
+    ],
+    "model": "blender/models/streets/path1.blend",
+    "frames": {
+      "00-0.png": "85d5b9d10b151fc83afe639f860d509383b59677b7b51ddfb07289a48d0ef5f8"
+    },
+    "seconds": 0.526,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "df6521f3ae4a48def6a03e586dc899dfa0076d0a5bc2885f71dfaf694ec1e2ac",
+    "projectionError": 1.010894775888005e-06
+  },
+  "path2": {
+    "art_version": "architectural_realism_v1",
+    "seed": 419375,
+    "group": "roads",
+    "frame": [
+      36,
+      24,
+      18,
+      12,
+      4
+    ],
+    "model": "blender/models/streets/path2.blend",
+    "frames": {
+      "00-0.png": "f16215af1da459805c5d33d674ff09434fdc896ef32b68d4335139121b942ad7"
+    },
+    "seconds": 0.534,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "cd5ed62aa67beae2db41ac404d0b370a6b960389359f78f22e0a3351055a3570",
+    "projectionError": 1.010894775888005e-06
+  },
+  "bay0": {
+    "art_version": "architectural_realism_v1",
+    "seed": 433544,
+    "group": "roads",
+    "frame": [
+      46,
+      28,
+      23,
+      14,
+      5
+    ],
+    "model": "blender/models/streets/bay0.blend",
+    "frames": {
+      "00-0.png": "60da87d72914ac97b5ae40dcaed90d8891cef9189a6abbaf7435538d95f9caa4"
+    },
+    "seconds": 0.601,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "c05933568832c5a3241c7032021c72d8b49b68587a2895584718eda6ecb10edb",
+    "projectionError": 7.724761967864424e-07
+  },
+  "bay1": {
+    "art_version": "architectural_realism_v1",
+    "seed": 493594,
+    "group": "roads",
+    "frame": [
+      46,
+      28,
+      23,
+      14,
+      5
+    ],
+    "model": "blender/models/streets/bay1.blend",
+    "frames": {
+      "00-0.png": "714bb18266279c298acfeef3538d1a41865583668552e9200204dc662990298f"
+    },
+    "seconds": 0.596,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "6c1d139fc69077adbe76e6b49c31a8e76f44f602fe2394b268cbd1f69c4aba6a",
+    "projectionError": 7.724761967864424e-07
+  },
+  "bay2": {
+    "art_version": "architectural_realism_v1",
+    "seed": 419743,
+    "group": "roads",
+    "frame": [
+      46,
+      28,
+      23,
+      14,
+      5
+    ],
+    "model": "blender/models/streets/bay2.blend",
+    "frames": {
+      "00-0.png": "f9fdfb1b4664ee090f53ce8e0b13fd29e540f5d28df2b28f0a62a7727cdd5075"
+    },
+    "seconds": 0.596,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "17e2cd5fcfde34c127946a4ec0f540578e0283aefae4d87b27f59f03a701e2b4",
+    "projectionError": 7.724761967864424e-07
+  },
+  "bay3": {
+    "art_version": "architectural_realism_v1",
+    "seed": 446629,
+    "group": "roads",
+    "frame": [
+      46,
+      28,
+      23,
+      14,
+      5
+    ],
+    "model": "blender/models/streets/bay3.blend",
+    "frames": {
+      "00-0.png": "341a7f3addc02983689f61b19dbc616f854a8def3fdc726b7a90eb16c59be2b8"
+    },
+    "seconds": 0.617,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "64d8a0b1258a3f3d6b87b642a89077f89327e1d6de28795198d17eaa26a1402c",
+    "projectionError": 7.724761967864424e-07
+  },
+  "short0": {
+    "art_version": "architectural_realism_v1",
+    "seed": 434292,
+    "group": "roads",
+    "frame": [
+      46,
+      27,
+      23,
+      14,
+      5
+    ],
+    "model": "blender/models/streets/short0.blend",
+    "frames": {
+      "00-0.png": "fd31db198891c10209e8ef6a7e03685473565439ddf0816919285090584e7de7"
+    },
+    "seconds": 0.591,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "411466d6e8357076e14f4dfe6af4e192161609bb880d81d375bab86187b63b71",
+    "projectionError": 3.564357751173475e-07
+  },
+  "short1": {
+    "art_version": "architectural_realism_v1",
+    "seed": 436716,
+    "group": "roads",
+    "frame": [
+      46,
+      27,
+      23,
+      14,
+      5
+    ],
+    "model": "blender/models/streets/short1.blend",
+    "frames": {
+      "00-0.png": "c4faf68fc17cb84fa9fe7953ecad003ff913f5d12ac3529c9fb0618a92127004"
+    },
+    "seconds": 0.595,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "0e232b089e3f6075e265b399acbfb3055ed5e55c04742713bc50387018662fbc",
+    "projectionError": 3.564357751173475e-07
+  },
+  "approach0": {
+    "art_version": "architectural_realism_v1",
+    "seed": 499232,
+    "group": "roads",
+    "frame": [
+      60,
+      36,
+      30,
+      18,
+      5
+    ],
+    "model": "blender/models/streets/approach0.blend",
+    "frames": {
+      "00-0.png": "b2350d0e952b151f3f40d45c42d33ccb93c0cfcb958580e208503ce733cdd4e5"
+    },
+    "seconds": 0.7,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "e6773bad692b6dadb10d6a12e4999a61337237f62b6a631ce0040a3d9cda8f3c",
+    "projectionError": 9.5367431640625e-07
+  },
+  "approach1": {
+    "art_version": "architectural_realism_v1",
+    "seed": 423428,
+    "group": "roads",
+    "frame": [
+      60,
+      36,
+      30,
+      18,
+      5
+    ],
+    "model": "blender/models/streets/approach1.blend",
+    "frames": {
+      "00-0.png": "e8eedd4f73c8c8b3733e373a204b63d39ad2b3678bd68289bdba27f87d857545"
+    },
+    "seconds": 0.811,
+    "render": "Rendered",
+    "test": "Verified",
+    "error": "",
+    "hash": "54ac6ad1b1f25be78b2a46b93efdc1c9793d96e0c519dba8d81864215c401a74",
+    "projectionError": 9.5367431640625e-07
+  }
+}

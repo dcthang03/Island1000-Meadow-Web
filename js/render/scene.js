@@ -36,7 +36,9 @@ function draw() {
   openSea(W, H);
   if (terrainReady) c.drawImage(terrain, -2800, -1650, 5600, 3100)
   oceanFade();
-  landscape()
+  scenery.length=0
+  if(streetsReady())promenade()
+  else if(!meadow)landscape()
   let objects = [], edges = new Map(), degree = new Map()
   plots = []
   if (!bounds) {
@@ -57,18 +59,22 @@ function draw() {
     }
     edges.set(from + '|' + to, {from, to, strip, length})
   }
-  pavement(edges, 12, '#c6bb97')
-  pavement(edges, 10, '#666662')
-  lanes()
-  for (const {strip, length, from, to} of edges.values()) {
-    for (let i = 24; i < length - 23; i += 13) strip(i, -.45, 5, .9, '#dcd9b699')
-    for (let id of [from, to]) if (degree.get(id) >= 3) {
-      for (let i = -8; i < 9; i += 3) strip(id === from ? 14 : length - 18, i, 4, 1.65, '#ddd9c9')
+  if(streetsReady())drawRoads(edges)
+  else {
+    pavement(edges, 12, '#c6bb97')
+    pavement(edges, 10, '#666662')
+    lanes()
+    for (const {strip, length, from, to} of edges.values()) {
+      for (let i = 24; i < length - 23; i += 13) strip(i, -.45, 5, .9, '#dcd9b699')
+      for (let id of [from, to]) if (degree.get(id) >= 3) {
+        for (let i = -8; i < 9; i += 3) strip(id === from ? 14 : length - 18, i, 4, 1.65, '#ddd9c9')
+      }
     }
   }
   lookout();
   commons();
-  lamps()
+  if(streetsReady())streetside()
+  else if(!meadow) lamps()
   for (const [pa, pb] of sites) {
     const id = plots.length + 1, t = rank[id] || 1, n = t < 3 ? 2 : 4, d = n * 27 - 2, span = side[t] * 27 - 2
     const offset = (135 - span) / 2, a = pa + offset, b = pb + offset, l = {a, b, n, d, id, pa, pb, span, t}
@@ -85,7 +91,15 @@ function draw() {
         homeShade(0, 0, n, homes[id]);
         c.restore()
       }
-      rect(a + 10, b + span - 2, 7, pb + 142 - b - span, '#cabc99')
+      // Cổng co giãn theo Tier. Mặt cắt nội thất luôn dùng kích thước cơ sở.
+      const custom = useBlenderHouses
+      const insideHome = custom && openLot?.id === id && level > 0
+      const gateScale = custom && !insideHome ? span / d : 1
+      const gateX = (insideHome ? openLot.a : a) + 10 * gateScale
+      const gateY = insideHome ? openLot.b + d : b + span
+      const walkLength=pb+142-gateY
+      rect(gateX, gateY-2, 7*gateScale, walkLength, '#cabc99')
+      if(streetsReady()&&visibleAt(pa-pb,(pa+pb+135)*.53,193))meadow.pavementTile(c,gateX,gateY-2,7*gateScale,walkLength,1)
     }
     if (showSites || active) for (let q of [0, 134]) {
       rect(pa + q, pb, 1, 135, '#ffefb2');
@@ -93,6 +107,7 @@ function draw() {
     }
   }
   commercialQuay()
+  if(streetsReady())shoreTrees()
   if (!fleet.length) populate(edges)
   startSprites(W, H)
   c = houses.getContext('2d')
@@ -121,6 +136,7 @@ function draw() {
   finishSprites()
   if (!ground.hidden) entrance()
   ambience(objects)
+  streetSigns()
   if (!phase) monumentNames()
   else {
     const tmp = c;
